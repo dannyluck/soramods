@@ -1,0 +1,79 @@
+/* ============================================================================
+   SHARED STYLES
+   ============================================================================ */
+
+:root {
+  --accent-primary: #ead8bf;
+  --accent-secondary: #C6D19F;
+  --dark: #0d0f14;
+  --surface: #11141b;
+  --border: #2a2f3d;
+  --text-primary: white;
+  --text-secondary: #9ca3af;
+  --text-muted: #6b7280;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+#blob-canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+}
+
+#glass-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  backdrop-filter: blur(80px) saturate(1.4);
+  pointer-events: none;
+}
+
+nav {
+  position: relative;
+  z-index: 10;
+}
+
+#content {
+  position: relative;
+  z-index: 2;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+#content.loaded {
+  opacity: 1;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3a3f4d;
+}

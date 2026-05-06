@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+        <!-- Podstawowe Open Graph (Discord, Facebook) -->
+    <meta property="og:title" content="hi sora's mods and fixes" />
+    <meta property="og:description" content="get all my mods and fixes here" />
+    <meta property="og:url" content="https://soramods.pl" />
+    <meta property="og:image" content="assets/snabbit.png" />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#C6D19F"> <!-- Kolor paska po boku embedu -->
+
+    <!-- Opcjonalnie dla X (dawniej Twitter) -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>hi sora's workshop</title>
+    <link rel="icon" type="image/png" href="assets/snabbit.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        accent: '#C6D19F', /* Moved accent color definition here for consistency */
+                        dark: '#0d0f14',
+                        surface: '#11141b',
+                    },
+                    fontFamily: {
+                        sans: ['Montserrat', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-dark text-gray-300 min-h-screen relative overflow-x-hidden overflow-hidden">
+
+<canvas id="blob-canvas"></canvas>
+<div id="glass-overlay"></div>
+    <nav class="sticky top-0 z-40 bg-surface/60 backdrop-blur-lg border-b border-white/5 px-8 flex items-center gap-2">
+        <span class="font-bold text-xl text-accent tracking-widest uppercase py-4 pr-6 border-r border-white/5 flex items-center">
+            <img src="assets/whiteblack.png" alt="SoraMods Logo" class="w-10 h-10 mr-2">
+            Sora<span class="text-white">Mods</span>
+        </span>
+        <ul class="flex">
+            <li><a href="index.html" class="block px-5 py-5 text-sm font-medium tracking-widest uppercase text-gray-300 hover:text-white hover:font-semibold hover:bg-white/5 transition">Homepage</a></li>
+            <li><a href="mods.html" class="block px-5 py-5 text-sm font-medium tracking-widest uppercase text-gray-300 hover:text-white hover:font-semibold hover:bg-white/5 transition">My Mods</a></li>
+            <li><a href="https://dannyluck.github.io/loadorder-db/" class="block px-5 py-5 text-sm font-medium tracking-widest uppercase text-gray-300 hover:text-white hover:font-semibold hover:bg-white/5 transition">Combo</a></li>
+            <li><a href="#" onclick="event.stopImmediatePropagation(); alert('soon ;pp'); return false;" class="block px-5 py-5 text-sm font-medium tracking-widest uppercase text-gray-300 hover:text-white hover:font-semibold hover:bg-white/5 transition">Contact</a></li>
+        </ul>
+    </nav>
+<div id="content">
+<main class="max-w-7xl mx-auto px-10">
+
+  <section class="flex items-center gap-16 min-h-screen">
+    
+    <div class="flex-1">
+      <p class="text-accent text-sm font-semibold tracking-widest uppercase mb-3">you're truly here</p>
+      <h1 class="text-5xl font-bold text-white mb-6">sora's workshop</h1>
+      <p class="text-gray-400 text-lg leading-relaxed">
+        Welcome to my corner of the web! This is where I showcase all my mods, projects, and combos. Dive in and explore everything I've created. I hope you find something cool! If you have any questions or just want to chat, feel free to hit up the contact page.
+      </p>
+    </div>
+
+    <div class="flex-1 flex justify-end items-center">
+    <img src="assets/logobig.png" alt="soramods-logo" class="object-contain">
+    </div>
+
+  </section>
+
+</main>
+<img src="assets/snabbit.png" alt="snabbit" class="fixed object-cover" style="transform: scaleX(-1);bottom: -5rem;left: -5rem;width: 16rem;mask-image: linear-gradient(to right, black 60%, transparent 100%);">
+</div>
+<script src="main.js"></script>
+<script src="blob-animation.js"></script>
+</body>
+</html>

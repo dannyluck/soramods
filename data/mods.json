@@ -1,0 +1,849 @@
+[
+    {
+        "title": "Kirov Map - Northern Open Spaces RC",
+        "category": "Connectors",
+        "version": "1.10",
+        "gameVersion": "1.58",
+        "image": "",
+        "description": "",
+        "images": [],
+        "versions": [
+            {
+                "label": "1.59",
+                "url": "https://soramods.pl/download/kirov-northern-spaces"
+            },
+            {
+                "label": "pre-1.59",
+                "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/russian-open-spaces-kirov-map-rc"
+            }
+        ]
+    },
+    {
+        "title": "Road to Aral",
+        "category": "Maps",
+        "version": "2.0-1.58",
+        "gameVersion": "1.58",
+        "image": "",
+        "description": "",
+        "images": [],
+        "versions": [
+            {
+                "label": "1.59",
+                "url": "https://soramods.pl/download/road-to-aral"
+            },
+            {
+                "label": "pre-1.59",
+                "url": "https://truckymods.io/euro-truck-simulator-2/maps/road-to-aral-fix"
+            }
+        ]
+    },
+    {
+        "title": "Carpathian Addon FIX",
+        "category": "Map Patches",
+        "version": "1.11",
+        "gameVersion": "1.58",
+        "image": "",
+        "description": "",
+        "images": [],
+        "versions": [
+            {
+                "label": "1.11",
+                "gameVersion": "1.58",
+                "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/carpathian-addon-fix"
+            }
+        ]
+    },
+    {
+        "title": "The Cold North Map",
+        "category": "Maps",
+        "version": "0.1-1.58",
+        "gameVersion": "1.58",
+        "image": "",
+        "description": "truth nuke",
+        "images": [],
+        "versions": [
+            {
+                "label": "0.1",
+                "gameVersion": "1.58",
+                "url": "https://truckymods.io/euro-truck-simulator-2/maps/the-cold-north-map"
+            }
+        ]
+    },
+    {
+        "title": "ScandinaviaMod FIX",
+        "category": "Map Patches",
+        "version": "1.6",
+        "gameVersion": "1.58",
+        "image": "",
+        "description": "",
+        "images": [],
+        "versions": [
+            {
+                "label": "1.6",
+                "gameVersion": "1.58",
+                "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/scandinaviamod-fix"
+            }
+        ]
+    },
+    {
+        "title": "ProMods - RusMap - Poland Rebuilding RC",
+        "category": "Connectors",
+        "version": "1.8",
+        "gameVersion": "1.58",
+        "image": "",
+        "description": "",
+        "images": [],
+        "versions": [
+            {
+                "label": "1.8",
+                "gameVersion": "1.58",
+                "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/promods-rusmap-poland-rebuilding-rc"
+            }
+        ]
+    },
+    {
+        "title": "Ireland Map FIX",
+        "category": "Map Patches",
+        "version": "1.8",
+        "gameVersion": "1.58",
+        "image": "",
+        "description": "",
+        "images": [],
+        "versions": [
+            {
+                "label": "1.8",
+                "gameVersion": "1.58",
+                "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/ireland-map-fix"
+            }
+        ]
+    },
+    {
+        "title": "Java Road Revolution - Southeast Asia FIX",
+        "category": "Map Patches",
+        "version": "1.5",
+        "gameVersion": "1.57",
+        "image": "",
+        "description": "",
+        "images": [],
+        "versions": [
+            {
+                "label": "1.5",
+                "gameVersion": "1.57",
+                "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/java-road-revolution-southeast-asia-rc"
+            }
+        ]
+    },
+    {
+        "title": "Southeast Asia FIX",
+        "category": "Map Patches",
+        "version": "1.5",
+        "gameVersion": "1.57",
+        "image": "",
+        "description": "",
+        "images": [],
+        "versions": [
+            {
+                "label": "1.5",
+                "gameVersion": "1.57",
+                "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/southeast-asia-fix"
+            }
+        ]
+    },
+    {
+        "title": "Russian Open Spaces",
+        "category": "Maps",
+        "version": "13.9",
+        "gameVersion": "1.58",
+        "image": "",
+        "description": "",
+        "images": [],
+        "versions": [
+            {
+                "label": "13.9",
+                "gameVersion": "1.58",
+                "url": "https://truckymods.io/euro-truck-simulator-2/maps/russian-open-spaces"
+            }
+        ]
+    },
+    {
+        "title": "Sibir Map - Northern Open Spaces RC",
+        "category": "Connectors",
+        "version": "1.8",
+        "gameVersion": "1.58",
+        "image": "",
+        "description": "",
+        "images": [],
+        "versions": [
+            {
+                "label": "1.8",
+                "gameVersion": "1.58",
+                "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/sibir-map-russian-open-spaces-rc"
+            }
+        ]
+    },
+    {
+        "title": "MedMap - Italy Map Project FIX",
+        "category": "Map Patches",
+        "version": "1.4",
+        "gameVersion": "1.58",
+        "image": "",
+        "description": "",
+        "images": [],
+        "versions": [
+            {
+                "label": "1.4",
+                "gameVersion": "1.58",
+                "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/medmap-italy-map-project-rc"
+            }
+        ]
+    },
+    {
+        "title": "Southeast Asia - Beyond FIX",
+        "category": "Map Patches",
+        "version": "1.5",
+        "gameVersion": "1.57",
+        "image": "",
+        "description": "",
+        "images": [],
+        "versions": [
+            {
+                "label": "1.5",
+                "gameVersion": "1.57",
+                "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/southeast-asia-beyond-rc"
+            }
+        ]
+    },
+    {
+        "title": "Iberia Map RW FIX",
+        "category": "Map Patches",
+        "version": "N/A",
+        "gameVersion": "N/A",
+        "image": "",
+        "description": "",
+        "images": [],
+        "versions": [
+            {
+                "label": "N/A",
+                "gameVersion": "N/A",
+                "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/iberia-map-rw-fix"
+            }
+        ]
+    },
+    {
+        "title": "Republic of Kazakhstan FIX",
+        "category": "Map Patches",
+        "version": "N/A",
+        "gameVersion": "N/A",
+        "image": "",
+        "description": "",
+        "images": [],
+        "versions": [
+            {
+                "label": "N/A",
+                "gameVersion": "N/A",
+                "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/map-of-the-republic-of-kazakhstan-fix"
+            }
+        ]
+    },
+    {
+        "title": "SFIGC",
+        "category": "Maps",
+        "version": "N/A",
+        "gameVersion": "N/A",
+        "image": "",
+        "description": "",
+        "images": [],
+        "versions": [
+            {
+                "label": "N/A",
+                "gameVersion": "N/A",
+                "url": "https://truckymods.io/euro-truck-simulator-2/maps/sfigc"
+            }
+        ]
+    },
+    {
+        "title": "Africa Extended",
+        "category": "Maps",
+        "version": "1.3-1.59",
+        "gameVersion": "1.59",
+        "image": "assets/localmod/africa_Extended/image1.png",
+        "description": "",
+        "images": [
+            "assets/localmod/africa_Extended/image1.png",
+            "assets/localmod/africa_Extended/image2.png",
+            "assets/localmod/africa_Extended/image3.png"
+        ],
+        "versions": [
+            {
+                "label": "1.3-1.59",
+                "gameVersion": "1.59",
+                "url": "https://mods.to/IJcp69fb9b204a30b"
+            },
+            {
+                "label": "pre-1.59",
+                "gameVersion": "pre-1.59",
+                "url": "https://truckymods.io/euro-truck-simulator-2/maps/africa-extended"
+            }
+        ]
+    },
+    {
+        "title": "Rhineland Map - ProMods RC",
+        "category": "Connectors",
+        "version": "N/A",
+        "gameVersion": "N/A",
+        "image": "",
+        "description": "",
+        "images": [],
+        "versions": [
+            {
+                "label": "N/A",
+                "gameVersion": "N/A",
+                "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/rhinelandmap-promods-rc"
+            }
+        ]
+    },
+    {
+        "title": "Off the Grid Russia - Northern Open Spaces RC",
+        "category": "Connectors",
+        "version": "N/A",
+        "gameVersion": "N/A",
+        "image": "",
+        "description": "",
+        "images": [],
+        "versions": [
+            {
+                "label": "N/A",
+                "gameVersion": "N/A",
+                "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/russian-open-spaces-off-the-grid-russia-rc"
+            }
+        ]
+    },
+    {
+        "title": "Latvia Rebuild",
+        "category": "Maps",
+        "version": "N/A",
+        "gameVersion": "N/A",
+        "image": "",
+        "description": "",
+        "images": [],
+        "versions": [
+            {
+                "label": "N/A",
+                "gameVersion": "N/A",
+                "url": "https://truckymods.io/euro-truck-simulator-2/maps/latvia-rebuild"
+            }
+        ]
+    },
+    {
+        "title": "Projekt Česko - ProMods RC",
+        "category": "Connectors",
+        "version": "N/A",
+        "gameVersion": "N/A",
+        "image": "",
+        "description": "",
+        "images": [],
+        "versions": [
+            {
+                "label": "N/A",
+                "gameVersion": "N/A",
+                "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/projekt-cesko-promods-rc"
+            }
+        ]
+    },
+    {
+        "title": "Ukraine Expansion FIX",
+        "category": "Map Patches",
+        "version": "N/A",
+        "gameVersion": "N/A",
+        "image": "",
+        "description": "",
+        "images": [],
+        "versions": [
+            {
+                "label": "N/A",
+                "gameVersion": "N/A",
+                "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/ukraine-expansion-fix"
+            }
+        ]
+    },
+    {
+        "title": "Projekt Česko - ProMods - Poland Rebuilding RC",
+        "category": "Connectors",
+        "version": "N/A",
+        "gameVersion": "N/A",
+        "image": "",
+        "description": "",
+        "images": [],
+        "versions": [
+            {
+                "label": "N/A",
+                "gameVersion": "N/A",
+                "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/projekt-cesko-promods-poland-rebuilding-rc"
+            }
+        ]
+    },
+    {
+        "title": "ProMods Addon - Emden",
+        "category": "Maps",
+        "version": "N/A",
+        "gameVersion": "N/A",
+        "image": "",
+        "description": "",
+        "images": [],
+        "versions": [
+            {
+                "label": "N/A",
+                "gameVersion": "N/A",
+                "url": "https://truckymods.io/euro-truck-simulator-2/maps/promods-addon-emden"
+            }
+        ]
+    },
+    {
+        "title": "Południowa Polska",
+        "category": "Maps",
+        "version": "N/A",
+        "gameVersion": "N/A",
+        "image": "",
+        "description": "",
+        "images": [],
+        "versions": [
+            {
+                "label": "N/A",
+                "gameVersion": "N/A",
+                "url": "https://truckymods.io/euro-truck-simulator-2/maps/poludniowa-polska"
+            }
+        ]
+    },
+    {
+        "title": "West Africa",
+        "category": "Maps",
+        "version": "N/A",
+        "gameVersion": "N/A",
+        "image": "",
+        "description": "",
+        "images": [],
+        "versions": [
+            {
+                "label": "N/A",
+                "gameVersion": "N/A",
+                "url": "https://truckymods.io/euro-truck-simulator-2/maps/west-africa"
+            }
+        ]
+    },
+    {
+        "title": "Antarctica Map",
+        "category": "Maps",
+        "version": "N/A",
+        "gameVersion": "N/A",
+        "image": "",
+        "description": "",
+        "images": [],
+        "versions": [
+            {
+                "label": "N/A",
+                "gameVersion": "N/A",
+                "url": "https://truckymods.io/euro-truck-simulator-2/maps/antarctica-map"
+            }
+        ]
+    },
+    {
+        "title": "Northern Open Spaces",
+        "category": "Maps",
+        "version": "N/A",
+        "gameVersion": "N/A",
+        "image": "",
+        "description": "",
+        "images": [],
+        "versions": [
+            {
+                "label": "N/A",
+                "gameVersion": "N/A",
+                "url": "https://truckymods.io/euro-truck-simulator-2/maps/northern-open-spaces"
+            }
+        ]
+    },
+    {
+        "title": "Ural Map - Northern Open Spaces RC",
+        "category": "Connectors",
+        "version": "N/A",
+        "gameVersion": "N/A",
+        "image": "",
+        "description": "",
+        "images": [],
+        "versions": [
+            {
+                "label": "N/A",
+                "gameVersion": "N/A",
+                "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/ural-map-northern-open-spaces-rc"
+            }
+        ]
+    },
+    {
+        "title": "3 in 1 Northern Open Spaces RC",
+        "category": "Connectors",
+        "version": "N/A",
+        "gameVersion": "N/A",
+        "image": "",
+        "description": "",
+        "images": [],
+        "versions": [
+            {
+                "label": "N/A",
+                "gameVersion": "N/A",
+                "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/3-in-1-northern-open-spaces-rc"
+            }
+        ]
+    },
+    {
+        "title": "SJMap - ProMods FIX",
+        "category": "Map Patches",
+        "version": "N/A",
+        "gameVersion": "N/A",
+        "image": "",
+        "description": "",
+        "images": [],
+        "versions": [
+            {
+                "label": "N/A",
+                "gameVersion": "N/A",
+                "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/sjmap-promods-fix"
+            }
+        ]
+    },
+    {
+        "title": "Australia Tasmania map FIX",
+        "category": "Map Patches",
+        "version": "N/A",
+        "gameVersion": "N/A",
+        "image": "",
+        "description": "",
+        "images": [],
+        "versions": [
+            {
+                "label": "N/A",
+                "gameVersion": "N/A",
+                "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/australia-tasmania-map-fix"
+            }
+        ]
+    },
+    {
+        "title": "Canada Map FIX",
+        "category": "Map Patches",
+        "version": "N/A",
+        "gameVersion": "N/A",
+        "image": "",
+        "description": "",
+        "images": [],
+        "versions": [
+            {
+                "label": "N/A",
+                "gameVersion": "N/A",
+                "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/canada-map-fix"
+            }
+        ]
+    },
+    {
+        "title": "Gukovo map",
+        "category": "Maps",
+        "version": "N/A",
+        "gameVersion": "N/A",
+        "image": "",
+        "description": "",
+        "images": [],
+        "versions": [
+            {
+                "label": "N/A",
+                "gameVersion": "N/A",
+                "url": "https://truckymods.io/euro-truck-simulator-2/maps/gukovo-map"
+            }
+        ]
+    },
+    {
+        "title": "Truck Dream Road FIX",
+        "category": "Map Patches",
+        "version": "N/A",
+        "gameVersion": "N/A",
+        "image": "",
+        "description": "",
+        "images": [],
+        "versions": [
+            {
+                "label": "N/A",
+                "gameVersion": "N/A",
+                "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/truck-dream-road-fix-890381"
+            }
+        ]
+    },
+    {
+        "title": "West Africa - RIW RC",
+        "category": "Connectors",
+        "version": "N/A",
+        "gameVersion": "N/A",
+        "image": "",
+        "description": "",
+        "images": [],
+        "versions": [
+            {
+                "label": "N/A",
+                "gameVersion": "N/A",
+                "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/west-africa-riw-rc-912075"
+            }
+        ]
+    },
+    {
+        "title": "El Enclaves - RIW RC",
+        "category": "Connectors",
+        "version": "N/A",
+        "gameVersion": "N/A",
+        "image": "",
+        "description": "",
+        "images": [],
+        "versions": [
+            {
+                "label": "N/A",
+                "gameVersion": "N/A",
+                "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/el-enclaves-riw-rc-496682"
+            }
+        ]
+    },
+    {
+        "title": "Slovensko+ - Ukraine Expansion RC",
+        "category": "Connectors",
+        "version": "N/A",
+        "gameVersion": "N/A",
+        "image": "",
+        "description": "",
+        "images": [],
+        "versions": [
+            {
+                "label": "N/A",
+                "gameVersion": "N/A",
+                "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/slovensko-ukraine-expansion-rc-754482"
+            }
+        ]
+    },
+    {
+        "title": "Bear Island",
+        "category": "Maps",
+        "version": "N/A",
+        "gameVersion": "N/A",
+        "image": "",
+        "description": "",
+        "images": [],
+        "versions": [
+            {
+                "label": "N/A",
+                "gameVersion": "N/A",
+                "url": "https://truckymods.io/euro-truck-simulator-2/maps/bear-island-742207"
+            }
+        ]
+    },
+    {
+        "title": "Projekt Česko - Slovensko+ RC",
+        "category": "Connectors",
+        "version": "N/A",
+        "gameVersion": "N/A",
+        "image": "",
+        "description": "",
+        "images": [],
+        "versions": [
+            {
+                "label": "N/A",
+                "gameVersion": "N/A",
+                "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/projekt-cesko-slovensko-rc-131236"
+            }
+        ]
+    },
+    {
+        "title": "Maldives Map",
+        "category": "Maps",
+        "version": "N/A",
+        "gameVersion": "N/A",
+        "image": "",
+        "description": "",
+        "images": [],
+        "versions": [
+            {
+                "label": "N/A",
+                "gameVersion": "N/A",
+                "url": "https://truckymods.io/euro-truck-simulator-2/maps/maldives-map-448388"
+            }
+        ]
+    },
+    {
+        "title": "Africa Extended - RIW RC",
+        "category": "Connectors",
+        "version": "N/A",
+        "gameVersion": "N/A",
+        "image": "",
+        "description": "",
+        "images": [],
+        "versions": [
+            {
+                "label": "N/A",
+                "gameVersion": "N/A",
+                "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/africa-extended-riw-rc-814535"
+            }
+        ]
+    },
+    {
+        "title": "Roads of Chunghwa FIX",
+        "category": "Map Patches",
+        "version": "N/A",
+        "gameVersion": "N/A",
+        "image": "",
+        "description": "",
+        "images": [],
+        "versions": [
+            {
+                "label": "N/A",
+                "gameVersion": "N/A",
+                "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/roads-of-chunghwa-fix-740772"
+            }
+        ]
+    },
+    {
+        "title": "Roads of Chunghwa - Truck Dream Road RC",
+        "category": "Connectors",
+        "version": "N/A",
+        "gameVersion": "N/A",
+        "image": "",
+        "description": "",
+        "images": [],
+        "versions": [
+            {
+                "label": "N/A",
+                "gameVersion": "N/A",
+                "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/roads-of-chunghwa-truck-dream-road-rc-523835"
+            }
+        ]
+    },
+    {
+        "title": "Roads of Chunghwa - Beyond RC",
+        "category": "Connectors",
+        "version": "N/A",
+        "gameVersion": "N/A",
+        "image": "",
+        "description": "",
+        "images": [],
+        "versions": [
+            {
+                "label": "N/A",
+                "gameVersion": "N/A",
+                "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/roads-of-chunghwa-beyond-rc-138069"
+            }
+        ]
+    },
+    {
+        "title": "Syria - a ProMods Addon",
+        "category": "Maps",
+        "version": "N/A",
+        "gameVersion": "N/A",
+        "image": "",
+        "description": "",
+        "images": [],
+        "versions": [
+            {
+                "label": "N/A",
+                "gameVersion": "N/A",
+                "url": "https://truckymods.io/euro-truck-simulator-2/maps/syria-a-promods-addon-438195"
+            }
+        ]
+    },
+    {
+        "title": "Senj West Balkans Map Add-on",
+        "category": "Maps",
+        "version": "N/A",
+        "gameVersion": "N/A",
+        "image": "",
+        "description": "",
+        "images": [],
+        "versions": [
+            {
+                "label": "N/A",
+                "gameVersion": "N/A",
+                "url": "https://truckymods.io/euro-truck-simulator-2/maps/senj-west-balkans-map-add-on-783611"
+            }
+        ]
+    },
+    {
+        "title": "Großwilfersdorf Map Add-on for Promods",
+        "category": "Maps",
+        "version": "N/A",
+        "gameVersion": "N/A",
+        "image": "",
+        "description": "",
+        "images": [],
+        "versions": [
+            {
+                "label": "N/A",
+                "gameVersion": "N/A",
+                "url": "https://truckymods.io/euro-truck-simulator-2/maps/grosswilfersdorf-map-add-on-for-promods-144331"
+            }
+        ]
+    },
+    {
+        "title": "Northern Cyprus Addon",
+        "category": "Maps",
+        "version": "N/A",
+        "gameVersion": "N/A",
+        "image": "",
+        "description": "",
+        "images": [],
+        "versions": [
+            {
+                "label": "N/A",
+                "gameVersion": "N/A",
+                "url": "https://truckymods.io/euro-truck-simulator-2/maps/northern-cyprus-addon-966470"
+            }
+        ]
+    },
+    {
+        "title": "Rhineland Map - Strasbourg Rework RC",
+        "category": "Connectors",
+        "version": "N/A",
+        "gameVersion": "N/A",
+        "image": "",
+        "description": "",
+        "images": [],
+        "versions": [
+            {
+                "label": "N/A",
+                "gameVersion": "N/A",
+                "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/rhineland-map-a4-rework-strasbourg-metz-451147"
+            }
+        ]
+    },
+    {
+        "title": "Project Comoros",
+        "category": "Maps",
+        "version": "N/A",
+        "gameVersion": "N/A",
+        "image": "",
+        "description": "",
+        "images": [],
+        "versions": [
+            {
+                "label": "N/A",
+                "gameVersion": "N/A",
+                "url": "https://truckymods.io/euro-truck-simulator-2/maps/project-comoros-614028"
+            }
+        ]
+    },
+    {
+        "title": "RoExtended - Donbass Map - ProMods - Project Chernozemye - Project Russia Connector",
+        "category": "Map Patches",
+        "version": "N/A",
+        "gameVersion": "N/A",
+        "image": "",
+        "description": "",
+        "images": [],
+        "versions": [
+            {
+                "label": "N/A",
+                "gameVersion": "N/A",
+                "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/roextended-donbass-map-promods-project-chernozemye-project-russia-connector-556069"
+            }
+        ]
+    }
+]
