@@ -1,5 +1,7 @@
 // Mods page specific logic
 let allMods = [];
+let currentCategory = 'all';
+let searchQuery = '';
 let currentImageIndex = 0;
 let currentImages = [];
 let imageAutoAdvanceInterval = null;
@@ -8,22 +10,42 @@ let imageAutoAdvanceInterval = null;
 fetch('data/mods.json')
   .then(r => r.json())
   .then(data => {
-    allMods = data;
-    renderMods(allMods);
+    // Filter out mods without images globally if that is the desired default behavior
+    allMods = data.filter(mod => mod.image && mod.image.trim() !== "");
+    updateDisplay();
   });
 
 function filterMods(btn, category) {
   document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
   btn.classList.add('active');
-  const filtered = category === 'all' ? allMods : allMods.filter(m => m.category === category);
+  currentCategory = category;
+  updateDisplay();
+}
+
+function handleSearch(e) {
+  searchQuery = e.target.value.toLowerCase();
+  updateDisplay();
+}
+
+function updateDisplay() {
+  const filtered = allMods.filter(m => {
+    const matchesCategory = currentCategory === 'all' || m.category === currentCategory;
+    const matchesSearch = m.title.toLowerCase().includes(searchQuery);
+    return matchesCategory && matchesSearch;
+  });
   renderMods(filtered);
 }
 
 function renderMods(mods) {
   const placeholder = 'https://placehold.co/600x400/11141b/6b7280?text=No+Image';
+  const grid = document.getElementById('mods-grid');
 
-  document.getElementById('mods-grid').innerHTML = mods
-    .filter(mod => mod.image && mod.image.trim() !== "")
+  if (mods.length === 0) {
+    grid.innerHTML = `<div class="col-span-full py-20 text-center text-gray-500 italic">No mods found matching your criteria...</div>`;
+    return;
+  }
+
+  grid.innerHTML = mods
     .map(mod => {
     const globalIndex = allMods.indexOf(mod);
     const modImg = (mod.image && mod.image.trim() !== "") ? mod.image : placeholder;

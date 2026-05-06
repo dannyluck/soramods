@@ -221,6 +221,13 @@
       <p class="text-accent text-sm font-semibold tracking-widest uppercase mb-2">Projects</p>
       <h1 class="text-4xl font-bold text-white mb-8">Mod list</h1>
 
+      <div class="mb-8 max-w-md">
+        <div class="relative">
+          <input type="text" oninput="handleSearch(event)" placeholder="Search mods by name..." 
+            class="w-full bg-surface border border-gray-800 rounded-lg px-4 py-3 text-sm focus:border-accent outline-none transition text-white">
+        </div>
+      </div>
+
       <div class="flex gap-2 mb-8 flex-wrap" id="filters">
         <button onclick="filterMods(this, 'all')" class="filter-btn active px-4 py-2 text-xs font-semibold tracking-widest uppercase border border-gray-700 rounded hover:border-accent transition">All</button>
         <button onclick="filterMods(this, 'Maps')" class="filter-btn px-4 py-2 text-xs font-semibold tracking-widest uppercase border border-gray-700 rounded hover:border-accent transition">Maps</button>
