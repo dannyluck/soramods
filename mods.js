@@ -65,8 +65,8 @@ function openPanel(index) {
   const imgs = (mod.images && mod.images.length > 0) ? mod.images : [(mod.image && mod.image.trim() !== "") ? mod.image : placeholder];
   currentImages = imgs;
   currentImageIndex = 0;
-  mainImg.src = imgs[0];
   mainImg.onerror = function() { this.onerror = null; this.src = placeholder; };
+  mainImg.src = imgs[0];
 
   document.getElementById('panel-thumbs').innerHTML = imgs.map((src, i) => `
     <img src="${(src && src.trim() !== "") ? src : placeholder}" class="panel-thumb ${i === 0 ? 'active' : ''}"

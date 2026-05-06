@@ -146,9 +146,11 @@ nav {
 
 /* Lazy loading for images */
 img[loading="lazy"] {
-    opacity: 0;
     transition: opacity 0.3s ease-in-out;
+    background: #0d0f14; /* Show a dark background while loading */
 }
-img[loading="lazy"].loaded {
-    opacity: 1;
+
+/* Optional: slightly dim images until they are fully loaded */
+img[loading="lazy"]:not(.loaded) {
+    opacity: 0.5;
 }
