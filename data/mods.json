@@ -267,7 +267,7 @@
         "version": "1.3-1.59",
         "gameVersion": "1.59",
         "image": "assets/localmod/africa_extended/image1.png",
-        "description": "",
+        "description": "Adaptation of Africa Extended to new game versions.",
         "images": [
             "assets/localmod/africa_extended/image1.png",
             "assets/localmod/africa_extended/image2.png",
@@ -417,15 +417,18 @@
     {
         "title": "West Africa",
         "category": "Maps",
-        "version": "N/A",
-        "gameVersion": "N/A",
-        "image": "",
-        "description": "",
-        "images": [],
+        "version": "0.03-1.59",
+        "gameVersion": "1.59",
+        "image": "assets/localmod/west_africa/image3.png",
+        "description": "The map contains small portion of Ghana, Mauritania and Equatorial Guinea.",
+        "images": ["assets/localmod/west_africa/image3.png", "assets/localmod/west_africa/image2.png", "assets/localmod/west_africa/image1.png"],
         "versions": [
             {
-                "label": "N/A",
-                "gameVersion": "N/A",
+                "label": "0.03-1.59",
+                "url": "https://mods.to/DAPU69fccb695dcf6"
+            },
+            {
+                "label": "pre-1.59",
                 "url": "https://truckymods.io/euro-truck-simulator-2/maps/west-africa"
             }
         ]
