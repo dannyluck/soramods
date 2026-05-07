@@ -756,15 +756,18 @@
     {
         "title": "Senj West Balkans Map Add-on",
         "category": "Maps",
-        "version": "N/A",
-        "gameVersion": "N/A",
-        "image": "",
-        "description": "",
-        "images": [],
+        "version": "1.4",
+        "gameVersion": "1.59",
+        "image": "assets/localmod/senj/image1.png",
+        "description": "Gives the scenery town of Senj a function",
+        "images": ["assets/localmod/senj/image1.png", "assets/localmod/senj/image2.png", "assets/localmod/senj/image3.png"],
         "versions": [
             {
-                "label": "N/A",
-                "gameVersion": "N/A",
+                "label": "1.59",
+                "url": "https://mods.to/ErQI69fcd23971e1b"
+            },
+            {
+                "label": "pre-1.59",
                 "url": "https://truckymods.io/euro-truck-simulator-2/maps/senj-west-balkans-map-add-on-783611"
             }
         ]
