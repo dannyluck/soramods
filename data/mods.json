@@ -516,15 +516,24 @@
     {
         "title": "Australia Tasmania map FIX",
         "category": "Map Patches",
-        "version": "N/A",
-        "gameVersion": "N/A",
-        "image": "",
-        "description": "",
-        "images": [],
+        "version": "1.5",
+        "gameVersion": "1.59",
+        "image": "assets/localmod/australiatasmaniafix/image3.png",
+        "description": "Fixes all of the issues for Australia Tasmania map and re-positions it",
+        "images": ["assets/localmod/australiatasmaniafix/image3.png", "assets/localmod/australiatasmaniafix/image2.png", "assets/localmod/australiatasmaniafix/image1.png"],
+        "dependencies": [
+            {
+                "title": "Australia Tasmania map",
+                "url": "https://modsfire.com/gV29197I57Wqoc3"
+            }
+        ],
         "versions": [
             {
-                "label": "N/A",
-                "gameVersion": "N/A",
+                "label": "1.5",
+                "url": "https://mods.to/9YX169fce5b6496d0"
+            },
+            {
+                "label": "pre-1.59",
                 "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/australia-tasmania-map-fix"
             }
         ]
@@ -532,15 +541,24 @@
     {
         "title": "Canada Map FIX",
         "category": "Map Patches",
-        "version": "N/A",
-        "gameVersion": "N/A",
-        "image": "",
-        "description": "",
-        "images": [],
+        "version": "1.5",
+        "gameVersion": "1.59",
+        "image": "assets/localmod/canadamapfix/image1.png",
+        "description": "Fixes and repositions Canada Map",
+        "images": ["assets/localmod/canadamapfix/image1.png", "assets/localmod/canadamapfix/image2.png", "assets/localmod/canadamapfix/image3.png"],
+        "dependencies": [
+            {
+                "title": "Canada Map v0.2.5",
+                "url": "https://sharemods.com/pty43cgsjllj/Canada_map_v0.2.5-1.42_.rar.html"
+            }
+        ],
         "versions": [
             {
-                "label": "N/A",
-                "gameVersion": "N/A",
+                "label": "1.5",
+                "url": "https://mods.to/7Go569fcd72be1c42"
+            },
+            {
+                "label": "pre-1.59",
                 "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/canada-map-fix"
             }
         ]
@@ -763,8 +781,8 @@
         "images": ["assets/localmod/senj/image1.png", "assets/localmod/senj/image2.png", "assets/localmod/senj/image3.png"],
         "versions": [
             {
-                "label": "1.59",
-                "url": "https://mods.to/ErQI69fcd23971e1b"
+                "label": "1.4-1.59",
+                "url": "https://mods.to/Sizn69fcdf946e657"
             },
             {
                 "label": "pre-1.59",
@@ -823,15 +841,18 @@
     {
         "title": "Project Comoros",
         "category": "Maps",
-        "version": "N/A",
-        "gameVersion": "N/A",
-        "image": "",
-        "description": "",
-        "images": [],
+        "version": "1.0-1.59",
+        "gameVersion": "1.59",
+        "image": "assets/localmod/projectcomoros/image1.png",
+        "description": "Explore the beautiful Indian Ocean island, Comoros.",
+        "images": ["assets/localmod/projectcomoros/image1.png", "assets/localmod/projectcomoros/image2.png", "assets/localmod/projectcomoros/image3.png"],
         "versions": [
             {
-                "label": "N/A",
-                "gameVersion": "N/A",
+                "label": "1.0-1.59",
+                "url": "https://mods.to/EOHT69fcde7e3fbc7"
+            },
+            {
+                "label": "pre-1.59",
                 "url": "https://truckymods.io/euro-truck-simulator-2/maps/project-comoros-614028"
             }
         ]

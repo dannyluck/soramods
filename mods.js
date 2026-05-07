@@ -96,6 +96,21 @@ function openPanel(index) {
       onerror="this.onerror=null;this.src='${placeholder}';">
   `).join('');
 
+  // Handle Dependencies
+  const depSection = document.getElementById('panel-dependencies-section');
+  const depList = document.getElementById('panel-dependencies');
+  if (mod.dependencies && mod.dependencies.length > 0) {
+    depSection.style.display = 'block';
+    depList.innerHTML = mod.dependencies.map(dep => `
+      <div style="display: flex; align-items: center; justify-content: space-between; padding: 10px 14px; border-radius: 6px; background: rgba(248, 113, 113, 0.05); border: 1px dashed rgba(248, 113, 113, 0.3); gap: 16px;">
+        <span style="font-size: 13px; font-weight: 600; color: #e5e7eb;">${dep.title}</span>
+        <a href="${dep.url}" target="_blank" class="text-accent hover:underline text-xs font-bold uppercase tracking-widest">Download</a>
+      </div>
+    `).join('');
+  } else {
+    depSection.style.display = 'none';
+  }
+
   let versions = mod.versions && mod.versions.length ? mod.versions : [];
   if (versions.length === 0 && mod.url) {
     versions = [{ label: (mod.version || '1.59') + ' (latest)', url: mod.url }];
@@ -105,7 +120,7 @@ function openPanel(index) {
     <div style="display: flex; align-items: center; justify-content: space-between; padding: 10px 14px; border-radius: 6px; background: #0d0f14; border: 1px solid #2a2f3d; gap: 16px;">
         <div>
         <span style="font-size: 13px; font-weight: 600; color: #e5e7eb;">${v.label || 'Version ' + (v.gameVersion || '1.59')}</span>
-        ${(v.gameVersion || mod.gameVersion) && v.label !== 'pre-1.59' ? `<span style="font-size: 12px; color: #6b7280; margin-left: 10px;">for ETS ${v.gameVersion || mod.gameVersion}</span>` : ''}
+        ${(v.gameVersion || mod.gameVersion) && v.label !== 'pre-1.59' ? `<span style="font-size: 12px; color: #6b7280; margin-left: 10px;"> ${v.gameVersion || mod.gameVersion}</span>` : ''}
         </div>
         <a href="${v.url || '#'}" target="_blank" class="${i === 0 ? 'version-btn-primary' : 'version-btn-secondary'} ${v.url ? '' : 'pointer-events-none opacity-50'}" style="white-space: nowrap; padding: 7px 14px; border-radius: 6px; text-decoration: none; font-size: 13px; font-weight: 600;">
         Download

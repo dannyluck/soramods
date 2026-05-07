@@ -154,3 +154,13 @@ img[loading="lazy"] {
 img[loading="lazy"]:not(.loaded) {
     opacity: 0.5;
 }
+
+@keyframes giggle {
+    0%, 100% { transform: translate(0, 0) rotate(0deg); }
+    25% { transform: translate(2px, -2px) rotate(1deg); }
+    50% { transform: translate(-2px, 2px) rotate(-1deg); }
+    75% { transform: translate(2px, 2px) rotate(1deg); }
+}
+.giggle-hover:hover {
+    animation: giggle 0.3s infinite;
+}
