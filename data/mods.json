@@ -138,6 +138,12 @@
         "category": "Map Patches",
         "version": "1.6",
         "gameVersion": "1.59",
+        "dependencies": [
+            {
+                "title": "Southeast Asia",
+                "url": "https://vk.com/seasiamap"
+            }
+        ],
         "image": "assets/localmod/southeastasiafix/image1.png",
         "description": "Fixes most of the bugs in Southeast Asia.",
         "images": ["assets/localmod/southeastasiafix/image1.png", "assets/localmod/southeastasiafix/image2.png", "assets/localmod/southeastasiafix/image3.png"],
