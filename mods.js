@@ -99,9 +99,9 @@ function openPanel(index) {
   if (mod.dependencies && mod.dependencies.length > 0) {
     depSection.style.display = 'block';
     depList.innerHTML = mod.dependencies.map(dep => `
-      <div style="display: flex; align-items: center; justify-content: space-between; padding: 10px 14px; border-radius: 6px; background: rgba(248, 113, 113, 0.05); border: 1px dashed rgba(248, 113, 113, 0.3); gap: 16px;">
-        <span style="font-size: 13px; font-weight: 600; color: #e5e7eb;">${dep.title}</span>
-        <a href="${dep.url}" target="_blank" class="text-accent hover:underline text-xs font-bold uppercase tracking-widest">Download</a>
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between p-3 sm:px-4 sm:py-2.5 rounded-lg bg-red-500/5 border border-dashed border-red-500/30 gap-2 sm:gap-4">
+        <span class="text-[13px] font-semibold text-gray-200 break-words">${dep.title}</span>
+        <a href="${dep.url}" target="_blank" class="text-accent hover:underline text-xs font-bold uppercase tracking-widest self-start sm:self-auto">Download</a>
       </div>
     `).join('');
   } else {
@@ -114,11 +114,11 @@ function openPanel(index) {
   }
 
   document.getElementById('panel-versions').innerHTML = versions.map((v, i) => `
-    <div style="display: flex; align-items: center; justify-content: space-between; padding: 10px 14px; border-radius: 6px; background: #0d0f14; border: 1px solid #2a2f3d; gap: 16px;">
-        <div>
-          <span style="font-size: 13px; font-weight: 600; color: #e5e7eb;">${v.label || 'Latest Version'}</span>
+    <div class="flex flex-col sm:flex-row sm:items-center justify-between p-3 sm:px-4 sm:py-2.5 rounded-lg bg-[#0d0f14] border border-[#2a2f3d] gap-3 sm:gap-4">
+        <div class="flex-1">
+          <span class="text-[13px] font-semibold text-gray-200">${v.label || 'Latest Version'}</span>
         </div>
-        <a href="${v.url || '#'}" target="_blank" class="${i === 0 ? 'version-btn-primary' : 'version-btn-secondary'} ${v.url ? '' : 'pointer-events-none opacity-50'}" style="white-space: nowrap; padding: 7px 14px; border-radius: 6px; text-decoration: none; font-size: 13px; font-weight: 600;">
+        <a href="${v.url || '#'}" target="_blank" class="${i === 0 ? 'version-btn-primary' : 'version-btn-secondary'} ${v.url ? '' : 'pointer-events-none opacity-50'} text-center" style="white-space: nowrap; padding: 7px 14px; border-radius: 6px; text-decoration: none; font-size: 13px; font-weight: 600;">
         Download
         </a>
     </div>
