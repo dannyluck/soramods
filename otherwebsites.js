@@ -34,7 +34,7 @@ function renderWebsites(websites) {
           ${category}
           <div class="h-px bg-white/5 flex-1"></div>
         </h2>
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
           ${sites.map(website => {
             const isModal = website.isModal === true;
             const websiteIcon = (website.icon && website.icon.trim() !== "") ? website.icon : placeholderIcon;
@@ -43,8 +43,8 @@ function renderWebsites(websites) {
             
             return `
               <a href="${hrefAttr}" ${clickAction} target="${isModal ? '_self' : '_blank'}" rel="noopener noreferrer" class="block bg-surface border border-gray-800 rounded-lg overflow-hidden hover:border-accent transition group cursor-pointer p-4">
-                <div class="flex items-center mb-3">
-                  <img src="${websiteIcon}" alt="${website.name || 'Website'} Icon" class="w-12 h-12 object-contain mr-4 flex-shrink-0 rounded" onerror="this.onerror=null;this.src='${placeholderIcon}';">
+                <div class="flex items-center mb-3 min-w-0">
+                  <img src="${websiteIcon}" alt="${website.name || 'Website'} Icon" class="w-10 h-10 sm:w-12 sm:h-12 object-contain mr-3 sm:mr-4 flex-shrink-0 rounded" onerror="this.onerror=null;this.src='${placeholderIcon}';">
                   <h2 class="text-white font-semibold text-lg leading-snug group-hover:text-accent transition">${website.name || 'Untitled Website'}</h2>
                 </div>
                 <p class="text-gray-400 text-sm leading-relaxed">${website.description || 'No description provided.'}</p>
@@ -66,9 +66,9 @@ function openWebsitePanel(index) {
   
   const linksContainer = document.getElementById('panel-website-links');
   linksContainer.innerHTML = (site.links || []).map(link => `
-    <a href="${link.url}" target="_blank" class="link-item flex items-center justify-between p-4 rounded-lg text-white font-medium hover:text-accent group">
-      <span>${link.title}</span>
-      <span class="text-xs opacity-0 group-hover:opacity-100 transition">&rarr;</span>
+    <a href="${link.url}" target="_blank" class="link-item flex items-center justify-between p-3 sm:p-4 rounded-lg text-white font-medium hover:text-accent group transition-all">
+      <span class="text-sm sm:text-base truncate mr-4">${link.title}</span>
+      <span class="text-xs opacity-0 group-hover:opacity-100 transition-opacity flex-shrink-0">&rarr;</span>
     </a>
   `).join('');
 

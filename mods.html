@@ -22,90 +22,11 @@
       }
     }
   </script>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
   <style>
-    /* Kontener strony */
-    #content {
-      opacity: 0;
-      transition: opacity 0.3s ease;
-    }
-    #content.loaded {
-      opacity: 1;
-    }
-
-    /* Tło i Canvas */
-    #blob-canvas {
-      position: fixed;
-      top: 0; left: 0;
-      width: 100%; height: 100%;
-      z-index: 0;
-      pointer-events: none;
-    }
-    #glass-overlay {
-      position: fixed;
-      top: 0; left: 0;
-      width: 100%; height: 100%;
-      z-index: 1;
-      backdrop-filter: blur(80px) saturate(1.4);
-      pointer-events: none;
-    }
-
-    /* Nawigacja */
-    nav {
-      position: relative;
-      z-index: 10;
-    }
-    #content {
-      position: relative;
-      z-index: 2;
-    }
-
-    /* --- ANIMACJA MODALA --- */
-    #mod-panel {
-      display: none;
-      position: fixed;
-      inset: 0;
-      z-index: 50;
-      background: rgba(0, 0, 0, 0);
-      align-items: center;
-      justify-content: center;
-      transition: background 0.4s ease, backdrop-filter 0.4s ease;
-      backdrop-filter: blur(0px);
-    }
-
-    #mod-panel.open {
-      background: rgba(0, 0, 0, 0.7);
-      backdrop-filter: blur(8px);
-    }
-
-    #mod-panel-inner {
-      background: #11141b;
-      border: 1px solid #2a2f3d;
-      border-radius: 12px;
-      width: 90%;
-      max-width: 960px;
-      height: 85vh;
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-      position: relative;
-      
-      /* Start animacji */
-      opacity: 0;
-      transform: scale(0.85) translateY(30px);
-      transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.3s ease;
-    }
-
-    #mod-panel.open #mod-panel-inner {
-      opacity: 1;
-      transform: scale(1) translateY(0);
-    }
-
-    /* --- RESZTA STYLI --- */
-    #panel-main-img {
-      transition: opacity 0.3s ease;
-    }
-
     .panel-thumb {
       height: 70px;
       aspect-ratio: 16/9;
@@ -203,22 +124,44 @@
     </div>
   </div>
 
-  <nav class="sticky top-0 z-40 bg-surface/60 backdrop-blur-lg border-b border-white/5 px-8 flex items-center gap-2">
-    <span class="font-bold text-xl text-accent tracking-widest uppercase py-4 pr-6 border-r border-white/5 flex items-center">
+  <nav class="sticky top-0 z-40 bg-surface/60 backdrop-blur-lg border-b border-white/5 px-4 md:px-8 flex items-center justify-between md:justify-start gap-2">
+    <div class="flex items-center">
+      <span class="font-bold text-lg md:text-xl text-accent tracking-widest uppercase py-4 pr-4 md:pr-6 border-r border-white/5 flex items-center">
       <img src="assets/whiteblack.png" alt="SoraMods Logo" class="w-10 h-10 mr-2">
       Sora<span class="text-white">Mods</span>
     </span>
-    <ul class="flex">
+    </div>
+
+    <!-- Hamburger Button -->
+    <button id="menu-toggle" class="md:hidden p-2 text-gray-300 hover:text-white transition-colors focus:outline-none" aria-label="Toggle Menu">
+      <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+      </svg>
+    </button>
+
+    <!-- Desktop Links -->
+    <ul class="hidden md:flex flex-1">
       <li><a href="index.html" class="block px-5 py-5 text-sm font-medium tracking-widest uppercase text-gray-300 hover:text-white hover:font-semibold hover:bg-white/5 transition">Homepage</a></li>
       <li><a href="mods.html" class="block px-5 py-5 text-sm font-medium tracking-widest uppercase text-gray-300 hover:text-white hover:font-semibold hover:bg-white/5 transition">My Mods</a></li>
       <li><a href="https://dannyluck.github.io/loadorder-db/" class="block px-5 py-5 text-sm font-medium tracking-widest uppercase text-gray-300 hover:text-white hover:font-semibold hover:bg-white/5 transition">Combo</a></li>
       <li><a href="#" onclick="event.stopImmediatePropagation(); alert('WIP'); return false;" class="block px-5 py-5 text-sm font-medium tracking-widest uppercase text-gray-300 hover:text-white hover:font-semibold hover:bg-white/5 transition">Contact</a></li>
       <li><a href="otherwebsites.html" class="block px-5 py-5 text-sm font-medium tracking-widest uppercase text-gray-300 hover:text-white hover:font-semibold hover:bg-white/5 transition">Other websites</a></li>
     </ul>
+
+    <!-- Mobile Dropdown -->
+    <div id="mobile-menu" class="hidden md:hidden">
+      <ul class="flex flex-col">
+        <li><a href="index.html" class="block px-8 py-4 text-sm font-medium tracking-widest uppercase text-gray-300 hover:text-accent hover:bg-white/5 transition">Homepage</a></li>
+        <li><a href="mods.html" class="block px-8 py-4 text-sm font-medium tracking-widest uppercase text-gray-300 hover:text-accent hover:bg-white/5 transition">My Mods</a></li>
+        <li><a href="https://dannyluck.github.io/loadorder-db/" class="block px-8 py-4 text-sm font-medium tracking-widest uppercase text-gray-300 hover:text-accent hover:bg-white/5 transition">Combo</a></li>
+        <li><a href="#" onclick="event.stopImmediatePropagation(); alert('WIP'); return false;" class="block px-8 py-4 text-sm font-medium tracking-widest uppercase text-gray-300 hover:text-accent hover:bg-white/5 transition">Contact</a></li>
+        <li><a href="otherwebsites.html" class="block px-8 py-4 text-sm font-medium tracking-widest uppercase text-gray-300 hover:text-accent hover:bg-white/5 transition">Other websites</a></li>
+      </ul>
+    </div>
   </nav>
 
   <div id="content">
-    <main class="max-w-7xl mx-auto px-8 py-12">
+    <main class="max-w-7xl mx-auto px-6 md:px-8 py-12">
       <p class="text-accent text-sm font-semibold tracking-widest uppercase mb-2">Projects</p>
       <h1 class="text-4xl font-bold text-white mb-8">Mod list</h1>
 

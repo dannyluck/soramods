@@ -29,10 +29,29 @@
     pointer-events: none;
 }
 
-/* Navbar Positioning */
+/* Navbar & Responsive Dropdown */
 nav {
     position: relative;
     z-index: 10;
+}
+
+#mobile-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: #0d0f14;
+    border-bottom: 1px solid #2a2f3d;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.5);
+    transition: opacity 0.2s ease, transform 0.2s ease;
+    transform-origin: top;
+    pointer-events: none;
+}
+
+#mobile-menu:not(.hidden) {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
 }
 
 /* Content Positioning */
