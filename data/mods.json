@@ -136,15 +136,20 @@
     {
         "title": "Southeast Asia FIX",
         "category": "Map Patches",
-        "version": "1.5",
-        "gameVersion": "1.57",
-        "image": "",
-        "description": "",
-        "images": [],
+        "version": "1.6",
+        "gameVersion": "1.59",
+        "image": "assets/localmod/southeastasiafix/image1.png",
+        "description": "Fixes most of the bugs in Southeast Asia.",
+        "images": ["assets/localmod/southeastasiafix/image1.png", "assets/localmod/southeastasiafix/image2.png", "assets/localmod/southeastasiafix/image3.png"],
         "versions": [
             {
-                "label": "1.5",
-                "gameVersion": "1.57",
+                "label": "1.6",
+                "gameVersion": "1.59",
+                "url": "https://mods.to/8KQB69ff7ac1aee94"
+            },
+            {
+                "label": "pre-1.59",
+                "gameVersion": "pre-1.59",
                 "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/southeast-asia-fix"
             }
         ]
