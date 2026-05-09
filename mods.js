@@ -110,13 +110,18 @@ function openPanel(index) {
 
   let versions = mod.versions && mod.versions.length ? mod.versions : [];
   if (versions.length === 0 && mod.url) {
-    versions = [{ label: (mod.version || '1.59') + ' (latest)', url: mod.url }];
+    versions = [{ 
+      label: (mod.version && mod.version !== 'N/A' ? `v${mod.version}` : 'Latest Version'), 
+      url: mod.url,
+      gameVersion: mod.gameVersion 
+    }];
   }
 
   document.getElementById('panel-versions').innerHTML = versions.map((v, i) => `
     <div class="flex flex-col sm:flex-row sm:items-center justify-between p-3 sm:px-4 sm:py-2.5 rounded-lg bg-[#0d0f14] border border-[#2a2f3d] gap-3 sm:gap-4">
         <div class="flex-1">
           <span class="text-[13px] font-semibold text-gray-200">${v.label || 'Latest Version'}</span>
+          ${v.gameVersion && v.gameVersion !== 'N/A' ? `<span class="block text-[10px] text-gray-500 font-medium uppercase tracking-wider mt-0.5">Compatible with ${v.gameVersion}</span>` : ''}
         </div>
         <a href="${v.url || '#'}" target="_blank" class="${i === 0 ? 'version-btn-primary' : 'version-btn-secondary'} ${v.url ? '' : 'pointer-events-none opacity-50'} text-center" style="white-space: nowrap; padding: 7px 14px; border-radius: 6px; text-decoration: none; font-size: 13px; font-weight: 600;">
         Download

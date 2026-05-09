@@ -243,15 +243,26 @@
     {
         "title": "Republic of Kazakhstan FIX",
         "category": "Map Patches",
-        "version": "N/A",
-        "gameVersion": "N/A",
-        "image": "",
-        "description": "",
-        "images": [],
+        "version": "1.7",
+        "gameVersion": "1.59",
+        "dependencies": [
+            {
+                "title": "Republic of Kazakhstan",
+                "url": "https://sharemods.com/gmrogvge2nby/Map_of_the_Republic_of_Kazakhstan_v_0.8.7z.html"
+            }
+        ],
+        "image": "assets/localmod/rokfix/image1.png",
+        "description": "Ports, fixes and makes the map compatbile with newer game versions",
+        "images": ["assets/localmod/rokfix/image1.png", "assets/localmod/rokfix/image2.png", "assets/localmod/rokfix/image3.png"],
         "versions": [
             {
-                "label": "N/A",
-                "gameVersion": "N/A",
+                "label": "1.7",
+                "gameVersion": "1.59",
+                "url": "https://mods.to/ELCI69ff8bc98a2b0"
+            },
+            {
+                "label": "pre-1.59",
+                "gameVersion": "pre-1.59",
                 "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/map-of-the-republic-of-kazakhstan-fix"
             }
         ]
@@ -287,12 +298,10 @@
         "versions": [
             {
                 "label": "1.3-1.59",
-                "gameVersion": "1.59",
                 "url": "https://mods.to/IJcp69fb9b204a30b"
             },
             {
                 "label": "pre-1.59",
-                "gameVersion": "pre-1.59",
                 "url": "https://truckymods.io/euro-truck-simulator-2/maps/africa-extended"
             }
         ]
@@ -447,15 +456,18 @@
     {
         "title": "Antarctica Map",
         "category": "Maps",
-        "version": "N/A",
-        "gameVersion": "N/A",
-        "image": "",
-        "description": "",
-        "images": [],
+        "version": "0.8-1.59",
+        "gameVersion": "1.59",
+        "image": "assets/localmod/antarctica/image1.png",
+        "description": "The map currently is based around the Ross Ice Shelf at the bottom of Antarctica.",
+        "images": ["assets/localmod/antarctica/image1.png", "assets/localmod/antarctica/image2.png", "assets/localmod/antarctica/image3.png"],
         "versions": [
             {
-                "label": "N/A",
-                "gameVersion": "N/A",
+                "label": "0.8-1.59",
+                "url": "https://mods.to/1vhY69ff8e0c3bfa0"
+            },
+            {
+                "label": "pre-1.59",
                 "url": "https://truckymods.io/euro-truck-simulator-2/maps/antarctica-map"
             }
         ]
@@ -609,15 +621,28 @@
     {
         "title": "West Africa - RIW RC",
         "category": "Connectors",
-        "version": "N/A",
-        "gameVersion": "N/A",
-        "image": "",
-        "description": "",
-        "images": [],
+        "version": "1.2",
+        "gameVersion": "1.59",
+        "image": "assets/localmod/riwwestafrica/image1.png",
+        "dependencies": [
+            {
+                "title": "West Africa",
+                "url": "https://mods.to/DAPU69fccb695dcf6"
+            },
+            {
+                "title": "Road into Wilderness",
+                "url": "https://truckymods.io/euro-truck-simulator-2/maps/road-into-wilderness"
+            }
+        ],
+        "description": "Connects and merges West Africa with RIW",
+        "images": ["assets/localmod/riwwestafrica/image1.png", "assets/localmod/riwwestafrica/image2.png", "assets/localmod/riwwestafrica/image3.png"],
         "versions": [
             {
-                "label": "N/A",
-                "gameVersion": "N/A",
+                "label": "1.2",
+                "url": "https://mods.to/fTMN69ff930242e5e"
+            },
+            {
+                "label": "pre-1.59",
                 "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/west-africa-riw-rc-912075"
             }
         ]
@@ -705,15 +730,28 @@
     {
         "title": "Africa Extended - RIW RC",
         "category": "Connectors",
-        "version": "N/A",
-        "gameVersion": "N/A",
-        "image": "",
-        "description": "",
-        "images": [],
+        "version": "1.1",
+        "gameVersion": "1.59",
+        "dependencies": [
+            {
+                "title": "Africa Extended",
+                "url": "https://mods.to/IJcp69fb9b204a30b"
+            },
+            {
+                "title": "Road into Wilderness",
+                "url": "https://truckymods.io/euro-truck-simulator-2/maps/road-into-wilderness"
+            }
+        ],
+        "image": "assets/localmod/africariwrc/image1.png",
+        "description": "Connects Africa Extended with RIW",
+        "images": ["assets/localmod/africariwrc/image1.png", "assets/localmod/africariwrc/image2.png", "assets/localmod/africariwrc/image3.png"],
         "versions": [
             {
-                "label": "N/A",
-                "gameVersion": "N/A",
+                "label": "1.1",
+                "url": "https://mods.to/gc4g69ff967832db2"
+            },
+            {
+                "label": "pre-1.59",
                 "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/africa-extended-riw-rc-814535"
             }
         ]
