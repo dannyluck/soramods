@@ -59,9 +59,8 @@ function renderMods(mods) {
       </div>
       <div class="p-4">
         <h2 class="text-white font-semibold text-sm leading-snug mb-3 group-hover:text-accent transition">${mod.title || 'Untitled Mod'}</h2>
-        <div class="flex justify-between text-sm text-gray-400">
-          <span>${mod.version || ''}</span>
-          <span class="text-yellow-600">${mod.gameVersion || ''}</span>
+        <div class="flex justify-end text-sm">
+          <span class="text-accent font-semibold tracking-wider">${mod.gameVersion && mod.gameVersion !== 'N/A' ? mod.gameVersion : ''}</span>
         </div>
       </div>
     </div>
@@ -80,8 +79,6 @@ function openPanel(index) {
   document.getElementById('panel-category').textContent = mod.category || 'Uncategorized';
   document.getElementById('panel-title').textContent = mod.title || 'Untitled Mod';
   document.getElementById('panel-description').textContent = mod.description || '';
-  document.getElementById('panel-version').textContent = mod.version || 'N/A';
-  document.getElementById('panel-game').textContent = mod.gameVersion ? 'for ETS2 ' + mod.gameVersion : '';
 
   const mainImg = document.getElementById('panel-main-img');
   const imgs = (mod.images && mod.images.length > 0) ? mod.images : [(mod.image && mod.image.trim() !== "") ? mod.image : placeholder];
@@ -119,8 +116,7 @@ function openPanel(index) {
   document.getElementById('panel-versions').innerHTML = versions.map((v, i) => `
     <div style="display: flex; align-items: center; justify-content: space-between; padding: 10px 14px; border-radius: 6px; background: #0d0f14; border: 1px solid #2a2f3d; gap: 16px;">
         <div>
-        <span style="font-size: 13px; font-weight: 600; color: #e5e7eb;">${v.label || 'Version ' + (v.gameVersion || '1.59')}</span>
-        ${(v.gameVersion || mod.gameVersion) && v.label !== 'pre-1.59' ? `<span style="font-size: 12px; color: #6b7280; margin-left: 10px;"> ${v.gameVersion || mod.gameVersion}</span>` : ''}
+          <span style="font-size: 13px; font-weight: 600; color: #e5e7eb;">${v.label || 'Latest Version'}</span>
         </div>
         <a href="${v.url || '#'}" target="_blank" class="${i === 0 ? 'version-btn-primary' : 'version-btn-secondary'} ${v.url ? '' : 'pointer-events-none opacity-50'}" style="white-space: nowrap; padding: 7px 14px; border-radius: 6px; text-decoration: none; font-size: 13px; font-weight: 600;">
         Download

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <!-- Podstawowe Open Graph (Discord, Facebook) -->
+    <meta property="og:title" content="hi sora's other websites" />
+    <meta property="og:description" content="Check out other cool websites!" />
+    <meta property="og:url" content="https://soramods.pl/otherwebsites.html" />
+    <meta property="og:image" content="assets/snabbit.png" />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#ebd9be"> <!-- Kolor paska po boku embedu -->
+
+    <!-- Opcjonalnie dla X (dawniej Twitter) -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>hi sora's other websites</title>
+    <link rel="icon" type="image/png" href="assets/snabbit.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        accent: '#ebd9be',
+                        dark: '#0d0f14',
+                        surface: '#11141b',
+                    },
+                    fontFamily: {
+                        sans: ['Montserrat', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        #content {
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+        #content.loaded { opacity: 1; }
+
+        /* Popup Styles */
+        #website-panel {
+            display: none;
+            position: fixed;
+            inset: 0;
+            z-index: 50;
+            background: rgba(0, 0, 0, 0);
+            align-items: center;
+            justify-content: center;
+            transition: background 0.4s ease, backdrop-filter 0.4s ease;
+            backdrop-filter: blur(0px);
+        }
+        #website-panel.open {
+            background: rgba(0, 0, 0, 0.7);
+            backdrop-filter: blur(8px);
+        }
+        #website-panel-inner {
+            background: #11141b;
+            border: 1px solid #2a2f3d;
+            border-radius: 12px;
+            width: 90%;
+            max-width: 500px;
+            max-height: 70vh;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            opacity: 0;
+            transform: scale(0.85) translateY(30px);
+            transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.3s ease;
+        }
+        #website-panel.open #website-panel-inner {
+            opacity: 1;
+            transform: scale(1) translateY(0);
+        }
+        .link-item {
+            background: #0d0f14;
+            border: 1px solid #2a2f3d;
+            transition: all 0.2s;
+        }
+        .link-item:hover { border-color: #ebd9be; }
+    </style>
+</head>
+<body class="bg-dark text-gray-300 min-h-screen relative overflow-x-hidden">
+
+<canvas id="blob-canvas"></canvas>
+<div id="glass-overlay"></div>
+
+    <!-- website detail panel -->
+    <div id="website-panel" onclick="closeWebsitePanelOnBackdrop(event)">
+        <div id="website-panel-inner">
+            <button class="close-btn" onclick="closeWebsitePanel()">✕</button>
+            <div class="custom-scroll" style="padding: 32px; overflow-y: auto; flex: 1;">
+                <h2 id="panel-website-title" class="text-white text-2xl font-bold mb-2"></h2>
+                <p id="panel-website-desc" class="text-gray-400 text-sm mb-6"></p>
+                <div id="panel-website-links" class="flex flex-direction-column gap-3 flex-col"></div>
+            </div>
+        </div>
+    </div>
+
+    <nav class="sticky top-0 z-40 bg-surface/60 backdrop-blur-lg border-b border-white/5 px-8 flex items-center gap-2">
+        <span class="font-bold text-xl text-accent tracking-widest uppercase py-4 pr-6 border-r border-white/5 flex items-center">
+            <img src="assets/whiteblack.png" alt="SoraMods Logo" class="w-10 h-10 mr-2">
+            Sora<span class="text-white">Mods</span>
+        </span>
+        <ul class="flex">
+            <li><a href="index.html" class="block px-5 py-5 text-sm font-medium tracking-widest uppercase text-gray-300 hover:text-white hover:font-semibold hover:bg-white/5 transition">Homepage</a></li>
+            <li><a href="mods.html" class="block px-5 py-5 text-sm font-medium tracking-widest uppercase text-gray-300 hover:text-white hover:font-semibold hover:bg-white/5 transition">My Mods</a></li>
+            <li><a href="https://dannyluck.github.io/loadorder-db/" class="block px-5 py-5 text-sm font-medium tracking-widest uppercase text-gray-300 hover:text-white hover:font-semibold hover:bg-white/5 transition">Combo</a></li>
+            <li><a href="#" onclick="event.stopImmediatePropagation(); alert('soon ;pp'); return false;" class="block px-5 py-5 text-sm font-medium tracking-widest uppercase text-gray-300 hover:text-white hover:font-semibold hover:bg-white/5 transition">Contact</a></li>
+            <li><a href="otherwebsites.html" class="block px-5 py-5 text-sm font-medium tracking-widest uppercase text-gray-300 hover:text-white hover:font-semibold hover:bg-white/5 transition">Other websites</a></li>
+        </ul>
+    </nav>
+
+<div id="content">
+    <main class="max-w-7xl mx-auto px-8 py-12">
+        <p class="text-accent text-sm font-semibold tracking-widest uppercase mb-2">Community</p>
+        <h1 class="text-4xl font-bold text-white mb-8">Other cool websites</h1>
+
+        <div id="websites-container" class="space-y-16">
+            <!-- Website sections will be injected here by JavaScript -->
+        </div>
+    </main>
+</div>
+
+<script src="main.js"></script>
+<script src="blob-animation.js"></script>
+<script src="otherwebsites.js"></script>
+</body>
+</html>

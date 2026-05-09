@@ -97,12 +97,12 @@ nav {
     opacity: 0.7;
 }
 .panel-thumb:hover, .panel-thumb.active {
-    border-color: var(--accent-color, #C6D19F); /* Use CSS variable for accent */
+    border-color: var(--accent-color, #2596be); /* Use CSS variable for accent */
     opacity: 1;
 }
 
 .version-btn-primary {
-    background: var(--accent-color, #C6D19F);
+    background: var(--accent-color, #2596be);
     color: #0d0f14;
     transition: background 0.2s;
 }
@@ -115,7 +115,7 @@ nav {
     transition: all 0.2s;
 }
 .version-btn-secondary:hover {
-    border-color: var(--accent-color, #C6D19F);
+    border-color: var(--accent-color, #2596be);
     color: white;
 }
 
@@ -135,8 +135,8 @@ nav {
 .close-btn:hover { color: white; border-color: #6b7280; }
 
 .filter-btn.active {
-    border-color: var(--accent-color, #C6D19F);
-    color: var(--accent-color, #C6D19F);
+    border-color: var(--accent-color, #2596be);
+    color: var(--accent-color, #2596be);
 }
 
 /* Custom Scrollbar */
