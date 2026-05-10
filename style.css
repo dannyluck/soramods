@@ -169,13 +169,13 @@ img[loading="lazy"] {
     background: #0d0f14; /* Show a dark background while loading */
 }
 
-/* Optional: slightly dim images until they are fully loaded */
-img[loading="lazy"]:not(.loaded) {
-    opacity: 0.5;
-}
 
 img[loading="lazy"].loaded {
     background: transparent;
+}
+
+img[loading="lazy"]:not(.loaded) {
+    opacity: 0.5;
 }
 
 @keyframes giggle {
