@@ -36,6 +36,11 @@ function updateDisplay() {
   renderMods(filtered);
 }
 
+function getWebpSrc(src) {
+  if (!src || src.startsWith('http')) return null; // zewnętrzne URL bez WebP
+  return src.replace(/\.(png|jpg|jpeg)$/i, '.webp');
+}
+
 function renderMods(mods) {
   const placeholder = 'https://placehold.co/600x400/11141b/6b7280?text=No+Image';
   const grid = document.getElementById('mods-grid');
@@ -49,10 +54,14 @@ function renderMods(mods) {
     .map(mod => {
     const globalIndex = allMods.indexOf(mod);
     const modImg = (mod.image && mod.image.trim() !== "") ? mod.image : placeholder;
+    const modImgWebp = getWebpSrc(modImg);
     return `
     <div onclick="openPanel(${globalIndex})" class="bg-surface border border-gray-800 rounded-lg overflow-hidden hover:border-accent transition group cursor-pointer">
       <div class="relative">
-        <img src="${modImg}" alt="${mod.title || 'Mod'}" class="w-full h-52 object-cover" decoding="async" loading="lazy" onerror="this.onerror=null;this.src='${placeholder}';this.classList.add('loaded');" onload="this.classList.add('loaded')">
+        <picture>
+          ${modImgWebp ? `<source srcset="${modImgWebp}" type="image/webp">` : ''}
+          <img src="${modImg}" alt="${mod.title || 'Mod'}" class="w-full h-52 object-cover" decoding="async" loading="lazy" width="600" height="208" onerror="this.onerror=null;this.src='${placeholder}';this.classList.add('loaded');" onload="this.classList.add('loaded')">
+        </picture>
         <span class="absolute top-2 left-2 bg-black bg-opacity-70 text-accent text-xs font-semibold tracking-widest uppercase px-2 py-1 rounded">
           ${mod.category || 'Uncategorized'}
         </span>
@@ -87,11 +96,16 @@ function openPanel(index) {
   mainImg.onerror = function() { this.onerror = null; this.src = placeholder; };
   mainImg.src = imgs[0];
 
-  document.getElementById('panel-thumbs').innerHTML = imgs.map((src, i) => `
-    <img src="${(src && src.trim() !== "") ? src : placeholder}" class="panel-thumb ${i === 0 ? 'active' : ''}"
-      onclick="setMainImg(this, '${src}')"
-      onerror="this.onerror=null;this.src='${placeholder}';">
-  `).join('');
+  document.getElementById('panel-thumbs').innerHTML = imgs.map((src, i) => {
+    const webp = getWebpSrc(src);
+    return `
+    <picture>
+      ${webp ? `<source srcset="${(webp && webp.trim() !== "") ? webp : ''}" type="image/webp">` : ''}
+      <img src="${(src && src.trim() !== "") ? src : placeholder}" class="panel-thumb ${i === 0 ? 'active' : ''}"
+        onclick="setMainImg(this, '${src}')"
+        onerror="this.onerror=null;this.src='${placeholder}';">
+    </picture>`;
+  }).join('');
 
   // Handle Dependencies
   const depSection = document.getElementById('panel-dependencies-section');

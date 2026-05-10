@@ -2,14 +2,14 @@
     {
         "name": "TruckyMods.io",
         "url": "https://truckymods.io/",
-        "icon": "assets/icons/truckymods.png",
+        "icon": "assets/icons/truckymods.webp",
         "description": "A popular platform for Euro Truck Simulator 2 and American Truck Simulator mods.",
         "category": "Hosting & Community"
     },
     {
         "name": "SCS Software Blog",
         "url": "https://blog.scssoft.com/",
-        "icon": "assets/icons/scs.png",
+        "icon": "assets/icons/scs.webp",
         "description": "Official news and updates from the developers of ETS2 and ATS.",
         "category": "Blogs"
     },
@@ -30,49 +30,49 @@
     {
         "name": "ProMods Blog",
         "url": "https://blog.promods.net/",
-        "icon": "assets/icons/promods.png",
+        "icon": "assets/icons/promods.webp",
         "description": "Official updates and development news from the ProMods team.",
         "category": "Blogs"
     },
     {
         "name": "ProMods",
         "url": "https://www.promods.net/",
-        "icon": "assets/icons/promods.png",
+        "icon": "assets/icons/promods.webp",
         "description": "The leading community-made map expansion for Euro Truck Simulator 2.",
         "category": "Forums"
     },
     {
         "name": "SCS Software Forum",
         "url": "https://forum.scssoft.com/",
-        "icon": "assets/icons/scs.png",
+        "icon": "assets/icons/scs.webp",
         "description": "The official discussion board for Euro Truck Simulator 2 and American Truck Simulator news and modding.",
         "category": "Forums"
     },
     {
         "name": "truck-sim.club",
         "url": "https://truck-sim.club/",
-        "icon": "assets/icons/trucksimclub.png",
+        "icon": "assets/icons/trucksimclub.webp",
         "description": "A major Russian community forum dedicated to truck simulators and mod development.",
         "category": "Forums"
     },
     {
         "name": "RoExtended Forum",
         "url": "https://roextended.ro/forum/",
-        "icon": "assets/icons/roextended.png",
+        "icon": "assets/icons/roextended.webp",
         "description": "The official community hub for the Romania Extended map project and associated mods.",
         "category": "Forums"
     },
     {
         "name": "TerraMaps",
         "url": "https://terramaps.net/",
-        "icon": "assets/icons/terramaps.png",
+        "icon": "assets/icons/terramaps.webp",
         "description": "Map expansions adding regions outside of Europe and a dedicated community forum for Euro Truck Simulator 2 and American Truck Simulator.",
         "category": "Forums"
     },
     {
         "name": "LyonziLeonid5's Workshop",
         "url": "https://lyonzyileonid5.github.io/",
-        "icon": "assets/icons/leonid.png",
+        "icon": "assets/icons/leonid.webp",
         "description": "A collection of high-quality map projects and community mods.",
         "category": "Hosting & Community"
     },
@@ -86,7 +86,7 @@
     {
         "name": "leobmods.net",
         "url": "https://www.leobmods.net/",
-        "icon": "assets/salty.png",
+        "icon": "assets/salty.webp",
         "description": "A hub for various community modifications and useful modding resources.",
         "category": "Hosting & Community"
     },
@@ -100,7 +100,7 @@
     {
         "name": "VKontakte mod groups",
         "url": "#",
-        "icon": "assets/icons/vk.png",
+        "icon": "assets/icons/vk.webp",
         "description": "A collection of various Russian communities hosting exclusive ETS2/ATS mods and map projects.",
         "category": "Hosting & Community",
         "isModal": true,

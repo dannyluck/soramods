@@ -9,16 +9,20 @@ fetch('otherwebsites.json')
     renderWebsites(allWebsites);
   });
 
+function getWebpSrc(src) {
+  if (!src || src.startsWith('http')) return null;
+  return src.replace(/\.(png|jpg|jpeg)$/i, '.webp');
+}
+
 function renderWebsites(websites) {
   const container = document.getElementById('websites-container');
-  const placeholderIcon = 'https://placehold.co/64x64/11141b/6b7280?text=Icon'; // Placeholder if icon is missing
+  const placeholderIcon = 'https://placehold.co/64x64/11141b/6b7280?text=Icon';
 
   if (!websites || websites.length === 0) {
     container.innerHTML = `<div class="py-20 text-center text-gray-500 italic">No other websites to display.</div>`;
     return;
   }
 
-  // Group by category
   const grouped = websites.reduce((acc, site) => {
     const cat = site.category || 'Hosting & Community';
     if (!acc[cat]) acc[cat] = [];
@@ -26,7 +30,6 @@ function renderWebsites(websites) {
     return acc;
   }, {});
 
-  // Generate HTML for each category section
   container.innerHTML = Object.entries(grouped)
     .map(([category, sites]) => `
       <section>
@@ -38,13 +41,17 @@ function renderWebsites(websites) {
           ${sites.map(website => {
             const isModal = website.isModal === true;
             const websiteIcon = (website.icon && website.icon.trim() !== "") ? website.icon : placeholderIcon;
+            const iconWebp = getWebpSrc(websiteIcon);
             const clickAction = isModal ? `onclick="event.preventDefault(); openWebsitePanel(${allWebsites.indexOf(website)})"` : "";
             const hrefAttr = isModal ? "#" : website.url;
             
             return `
               <a href="${hrefAttr}" ${clickAction} target="${isModal ? '_self' : '_blank'}" rel="noopener noreferrer" class="block bg-surface border border-gray-800 rounded-lg overflow-hidden hover:border-accent transition group cursor-pointer p-4">
                 <div class="flex items-center mb-3 min-w-0">
-                  <img src="${websiteIcon}" alt="${website.name || 'Website'} Icon" class="w-10 h-10 sm:w-12 sm:h-12 object-contain mr-3 sm:mr-4 flex-shrink-0 rounded" onerror="this.onerror=null;this.src='${placeholderIcon}';">
+                  <picture class="flex-shrink-0 mr-3 sm:mr-4">
+                    ${iconWebp ? `<source srcset="${iconWebp}" type="image/webp">` : ''}
+                    <img src="${websiteIcon}" alt="${website.name || 'Website'} Icon" class="w-10 h-10 sm:w-12 sm:h-12 object-contain rounded" loading="lazy" width="48" height="48" onload="this.classList.add('loaded')" onerror="this.onerror=null;this.src='${placeholderIcon}';this.classList.add('loaded');">
+                  </picture>
                   <h2 class="text-white font-semibold text-lg leading-snug group-hover:text-accent transition">${website.name || 'Untitled Website'}</h2>
                 </div>
                 <p class="text-gray-400 text-sm leading-relaxed">${website.description || 'No description provided.'}</p>

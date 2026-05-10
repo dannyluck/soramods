@@ -36,6 +36,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <!-- Preload navbar logo (critical, always visible) -->
+    <link rel="preload" as="image" href="assets/whiteblack.webp" type="image/webp">
 </head>
 <body class="bg-dark text-gray-300 min-h-screen relative overflow-x-hidden">
 
@@ -44,7 +46,10 @@
     <nav class="sticky top-0 z-40 bg-surface/60 backdrop-blur-lg border-b border-white/5 px-4 md:px-8 flex items-center justify-between md:justify-start gap-2">
         <div class="flex items-center">
             <span class="font-bold text-lg md:text-xl text-accent tracking-widest uppercase py-4 pr-4 md:pr-6 border-r border-white/5 flex items-center">
-            <img src="assets/whiteblack.png" alt="SoraMods Logo" class="w-10 h-10 mr-2">
+            <picture>
+              <source srcset="assets/whiteblack.webp" type="image/webp">
+              <img src="assets/whiteblack.png" alt="SoraMods Logo" class="w-10 h-10 mr-2" width="40" height="40">
+            </picture>
             Sora<span class="text-white">Mods</span>
         </span>
         </div>
@@ -90,15 +95,27 @@
     </div>
 
     <div class="flex-1 flex justify-center lg:justify-end items-center">
-      <img src="assets/logobig.png" alt="soramods-logo" class="w-full max-w-sm md:max-w-md lg:max-w-none object-contain">
+      <picture>
+        <source srcset="assets/logobig.webp" type="image/webp">
+        <img src="assets/logobig.png" alt="soramods-logo" class="w-full max-w-sm md:max-w-md lg:max-w-none object-contain" loading="lazy" width="600" height="600" onload="this.classList.add('loaded')" onerror="this.classList.add('loaded')">
+      </picture>
     </div>
 
   </section>
 
 </main>
-<img src="assets/snabbit.png" alt="snabbit" class="fixed object-cover pointer-events-none hidden sm:block" style="transform: scaleX(-1);bottom: -5rem;left: -5rem;width: 16rem;mask-image: linear-gradient(to right, black 60%, transparent 100%); -webkit-mask-image: linear-gradient(to right, black 60%, transparent 100%);">
+<picture class="fixed object-cover pointer-events-none hidden sm:block" style="transform: scaleX(-1);bottom: -5rem;left: -5rem;width: 16rem;mask-image: linear-gradient(to right, black 60%, transparent 100%); -webkit-mask-image: linear-gradient(to right, black 60%, transparent 100%);">
+  <source srcset="assets/snabbit.webp" type="image/webp">
+  <img src="assets/snabbit.png" alt="snabbit" loading="lazy" width="256" height="256" style="width:100%;height:100%;object-fit:cover;" onload="this.classList.add('loaded')" onerror="this.classList.add('loaded')">
+</picture>
 <a href="https://leobmods.net" target="_blank" class="fixed z-50 hidden sm:block" style="transform: scaleX(-1);bottom: -5rem; right: -5rem;">
-    <img src="assets/salty.png" alt="salty" class="object-cover giggle-hover" style="width: 16rem; mask-image: linear-gradient(to left, black 60%, transparent 100%); -webkit-mask-image: linear-gradient(to left, black 60%, transparent 100%);" onmouseover="this.src='assets/salty-happy.png'" onmouseout="this.src='assets/salty.png'">
+    <picture>
+      <source srcset="assets/salty.webp" type="image/webp">
+      <img src="assets/salty.png" alt="salty" class="object-cover giggle-hover" loading="lazy" width="256" height="256" style="width: 16rem; mask-image: linear-gradient(to left, black 60%, transparent 100%); -webkit-mask-image: linear-gradient(to left, black 60%, transparent 100%);"
+        onload="this.classList.add('loaded')" onerror="this.classList.add('loaded')"
+        onmouseover="this.parentElement.querySelector('source').srcset='assets/salty-happy.webp'; this.src='assets/salty-happy.png'"
+        onmouseout="this.parentElement.querySelector('source').srcset='assets/salty.webp'; this.src='assets/salty.png'">
+    </picture>
 </a>
 
 </div>

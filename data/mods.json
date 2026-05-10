@@ -144,9 +144,9 @@
                 "url": "https://vk.com/seasiamap"
             }
         ],
-        "image": "assets/localmod/southeastasiafix/image1.png",
+        "image": "assets/localmod/southeastasiafix/image1.webp",
         "description": "Fixes most of the bugs in Southeast Asia.",
-        "images": ["assets/localmod/southeastasiafix/image1.png", "assets/localmod/southeastasiafix/image2.png", "assets/localmod/southeastasiafix/image3.png"],
+        "images": ["assets/localmod/southeastasiafix/image1.webp", "assets/localmod/southeastasiafix/image2.webp", "assets/localmod/southeastasiafix/image3.webp"],
         "versions": [
             {
                 "label": "1.6",
@@ -251,9 +251,9 @@
                 "url": "https://sharemods.com/gmrogvge2nby/Map_of_the_Republic_of_Kazakhstan_v_0.8.7z.html"
             }
         ],
-        "image": "assets/localmod/rokfix/image1.png",
+        "image": "assets/localmod/rokfix/image1.webp",
         "description": "Ports, fixes and makes the map compatbile with newer game versions",
-        "images": ["assets/localmod/rokfix/image1.png", "assets/localmod/rokfix/image2.png", "assets/localmod/rokfix/image3.png"],
+        "images": ["assets/localmod/rokfix/image1.webp", "assets/localmod/rokfix/image2.webp", "assets/localmod/rokfix/image3.webp"],
         "versions": [
             {
                 "label": "1.7",
@@ -288,12 +288,12 @@
         "category": "Maps",
         "version": "1.3-1.59",
         "gameVersion": "1.59",
-        "image": "assets/localmod/africa_extended/image1.png",
+        "image": "assets/localmod/africa_extended/image1.webp",
         "description": "Adaptation of Africa Extended to new game versions.",
         "images": [
-            "assets/localmod/africa_extended/image1.png",
-            "assets/localmod/africa_extended/image2.png",
-            "assets/localmod/africa_extended/image3.png"
+            "assets/localmod/africa_extended/image1.webp",
+            "assets/localmod/africa_extended/image2.webp",
+            "assets/localmod/africa_extended/image3.webp"
         ],
         "versions": [
             {
@@ -439,9 +439,9 @@
         "category": "Maps",
         "version": "0.03-1.59",
         "gameVersion": "1.59",
-        "image": "assets/localmod/west_africa/image3.png",
+        "image": "assets/localmod/west_africa/image3.webp",
         "description": "The map contains small portion of Ghana, Mauritania and Equatorial Guinea.",
-        "images": ["assets/localmod/west_africa/image3.png", "assets/localmod/west_africa/image2.png", "assets/localmod/west_africa/image1.png"],
+        "images": ["assets/localmod/west_africa/image3.webp", "assets/localmod/west_africa/image2.webp", "assets/localmod/west_africa/image1.webp"],
         "versions": [
             {
                 "label": "0.03-1.59",
@@ -458,9 +458,9 @@
         "category": "Maps",
         "version": "0.8-1.59",
         "gameVersion": "1.59",
-        "image": "assets/localmod/antarctica/image1.png",
+        "image": "assets/localmod/antarctica/image1.webp",
         "description": "The map currently is based around the Ross Ice Shelf at the bottom of Antarctica.",
-        "images": ["assets/localmod/antarctica/image1.png", "assets/localmod/antarctica/image2.png", "assets/localmod/antarctica/image3.png"],
+        "images": ["assets/localmod/antarctica/image1.webp", "assets/localmod/antarctica/image2.webp", "assets/localmod/antarctica/image3.webp"],
         "versions": [
             {
                 "label": "0.8-1.59",
@@ -541,9 +541,9 @@
         "category": "Map Patches",
         "version": "1.5",
         "gameVersion": "1.59",
-        "image": "assets/localmod/australiatasmaniafix/image3.png",
+        "image": "assets/localmod/australiatasmaniafix/image3.webp",
         "description": "Fixes all of the issues for Australia Tasmania map and re-positions it",
-        "images": ["assets/localmod/australiatasmaniafix/image3.png", "assets/localmod/australiatasmaniafix/image2.png", "assets/localmod/australiatasmaniafix/image1.png"],
+        "images": ["assets/localmod/australiatasmaniafix/image3.webp", "assets/localmod/australiatasmaniafix/image2.webp", "assets/localmod/australiatasmaniafix/image1.webp"],
         "dependencies": [
             {
                 "title": "Australia Tasmania map",
@@ -566,9 +566,9 @@
         "category": "Map Patches",
         "version": "1.5",
         "gameVersion": "1.59",
-        "image": "assets/localmod/canadamapfix/image1.png",
+        "image": "assets/localmod/canadamapfix/image1.webp",
         "description": "Fixes and repositions Canada Map",
-        "images": ["assets/localmod/canadamapfix/image1.png", "assets/localmod/canadamapfix/image2.png", "assets/localmod/canadamapfix/image3.png"],
+        "images": ["assets/localmod/canadamapfix/image1.webp", "assets/localmod/canadamapfix/image2.webp", "assets/localmod/canadamapfix/image3.webp"],
         "dependencies": [
             {
                 "title": "Canada Map v0.2.5",
@@ -623,7 +623,7 @@
         "category": "Connectors",
         "version": "1.2",
         "gameVersion": "1.59",
-        "image": "assets/localmod/riwwestafrica/image1.png",
+        "image": "assets/localmod/riwwestafrica/image1.webp",
         "dependencies": [
             {
                 "title": "West Africa",
@@ -635,7 +635,7 @@
             }
         ],
         "description": "Connects and merges West Africa with RIW",
-        "images": ["assets/localmod/riwwestafrica/image1.png", "assets/localmod/riwwestafrica/image2.png", "assets/localmod/riwwestafrica/image3.png"],
+        "images": ["assets/localmod/riwwestafrica/image1.webp", "assets/localmod/riwwestafrica/image2.webp", "assets/localmod/riwwestafrica/image3.webp"],
         "versions": [
             {
                 "label": "1.2",
@@ -742,9 +742,9 @@
                 "url": "https://truckymods.io/euro-truck-simulator-2/maps/road-into-wilderness"
             }
         ],
-        "image": "assets/localmod/africariwrc/image1.png",
+        "image": "assets/localmod/africariwrc/image1.webp",
         "description": "Connects Africa Extended with RIW",
-        "images": ["assets/localmod/africariwrc/image1.png", "assets/localmod/africariwrc/image2.png", "assets/localmod/africariwrc/image3.png"],
+        "images": ["assets/localmod/africariwrc/image1.webp", "assets/localmod/africariwrc/image2.webp", "assets/localmod/africariwrc/image3.webp"],
         "versions": [
             {
                 "label": "1.1",
@@ -825,9 +825,9 @@
         "category": "Maps",
         "version": "1.4-1.59",
         "gameVersion": "1.59",
-        "image": "assets/localmod/senj/image1.png",
+        "image": "assets/localmod/senj/image1.webp",
         "description": "Gives the scenery town of Senj a function",
-        "images": ["assets/localmod/senj/image1.png", "assets/localmod/senj/image2.png", "assets/localmod/senj/image3.png"],
+        "images": ["assets/localmod/senj/image1.webp", "assets/localmod/senj/image2.webp", "assets/localmod/senj/image3.webp"],
         "versions": [
             {
                 "label": "1.4-1.59",
@@ -892,9 +892,9 @@
         "category": "Maps",
         "version": "1.0-1.59",
         "gameVersion": "1.59",
-        "image": "assets/localmod/projectcomoros/image1.png",
+        "image": "assets/localmod/projectcomoros/image1.webp",
         "description": "Explore the beautiful Indian Ocean island, Comoros.",
-        "images": ["assets/localmod/projectcomoros/image1.png", "assets/localmod/projectcomoros/image2.png", "assets/localmod/projectcomoros/image3.png"],
+        "images": ["assets/localmod/projectcomoros/image1.webp", "assets/localmod/projectcomoros/image2.webp", "assets/localmod/projectcomoros/image3.webp"],
         "versions": [
             {
                 "label": "1.0-1.59",

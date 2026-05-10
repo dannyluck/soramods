@@ -3,3 +3,5 @@
 .DS_Store
 Thumbs.db
 data/cache/
+push.bat
+optimize.ps1
