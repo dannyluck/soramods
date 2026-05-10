@@ -921,5 +921,30 @@
                 "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/roextended-donbass-map-promods-project-chernozemye-project-russia-connector-556069"
             }
         ]
+    },
+    {
+        "title": "Sinegorye Add-on",
+        "category": "Maps",
+        "version": "1.0-1.59",
+        "gameVersion": "1.69",
+        "image": "assets/localmod/sinegorye/image1.webp",
+        "description": "This mod adds the village of Sinegorye",
+        "images": ["assets/localmod/sinegorye/image1.webp", "assets/localmod/sinegorye/image2.webp", "assets/localmod/sinegorye/image3.webp"],
+        "dependencies": [
+            {
+                "title": "Off the Grid - Russia",
+                "url": "https://truckymods.io/euro-truck-simulator-2/maps/off-the-grid-russia"
+            }
+        ],
+        "versions": [
+            {
+                "label": "1.0-1.59",
+                "url": "https://mods.to/OBag6a00a185b3f22"
+            },
+            {
+                "label": "pre-1.59",
+                "url": "https://truckymods.io/euro-truck-simulator-2/maps/siegornoye-map-add-on"
+            }
+        ]
     }
 ]
