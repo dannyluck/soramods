@@ -926,7 +926,7 @@
         "title": "Sinegorye Add-on",
         "category": "Maps",
         "version": "1.0-1.59",
-        "gameVersion": "1.69",
+        "gameVersion": "1.59",
         "image": "assets/localmod/sinegorye/image1.webp",
         "description": "This mod adds the village of Sinegorye",
         "images": ["assets/localmod/sinegorye/image1.webp", "assets/localmod/sinegorye/image2.webp", "assets/localmod/sinegorye/image3.webp"],
@@ -944,6 +944,35 @@
             {
                 "label": "pre-1.59",
                 "url": "https://truckymods.io/euro-truck-simulator-2/maps/siegornoye-map-add-on"
+            }
+        ]
+    },
+    {
+        "title": "Project Moscow-Petersburg",
+        "category": "Maps",
+        "version": "1.0.3",
+        "gameVersion": "1.59",
+        "image": "assets/localmod/moscowpetersburg/image1.webp",
+        "description": "Adds M11 Highway Moscow - St. Petersburg",
+        "images": ["assets/localmod/moscowpetersburg/image1.webp", "assets/localmod/moscowpetersburg/image2.webp", "assets/localmod/moscowpetersburg/image3.webp"],
+        "dependencies": [
+            {
+                "title": "RusMap",
+                "url": "https://vk.com/rus_map_ets2"
+            },
+            {
+                "title": "Project Russia",
+                "url": "https://truckymods.io/euro-truck-simulator-2/maps/project-russia"
+            }
+        ],
+        "versions": [
+            {
+                "label": "1.0.3",
+                "url": "https://mods.to/gyNt6a00b855634c1"
+            },
+            {
+                "label": "pre-1.59",
+                "url": "https://truckymods.io/euro-truck-simulator-2/maps/project-moscow-petersburg"
             }
         ]
     }
