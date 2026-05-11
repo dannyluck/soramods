@@ -66,7 +66,7 @@ function renderMods(mods) {
     const modImg = (mod.image && mod.image.trim() !== "") ? mod.image : placeholder;
     const modImgWebp = getWebpSrc(modImg);
     return `
-    <div onclick="openPanel(${globalIndex})" class="bg-surface border border-gray-800 rounded-lg overflow-hidden hover:border-accent transition group cursor-pointer">
+    <a href="?mod=${encodeURIComponent(mod.title)}" onclick="event.preventDefault(); openPanel(${globalIndex})" class="block bg-surface border border-gray-800 rounded-lg overflow-hidden hover:border-accent transition group cursor-pointer">
       <div class="relative">
         <picture>
           ${modImgWebp ? `<source srcset="${modImgWebp}" type="image/webp">` : ''}
@@ -82,7 +82,7 @@ function renderMods(mods) {
           <span class="text-accent font-semibold tracking-wider">${mod.gameVersion && mod.gameVersion !== 'N/A' ? mod.gameVersion : ''}</span>
         </div>
       </div>
-    </div>
+    </a>
   `;
   }).join('');
 }
