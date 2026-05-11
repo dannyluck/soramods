@@ -13,6 +13,16 @@ fetch('data/mods.json')
     // Filter out mods without images globally if that is the desired default behavior
     allMods = data.filter(mod => mod.image && mod.image.trim() !== "");
     updateDisplay();
+
+    // Check for deep link on load
+    const urlParams = new URLSearchParams(window.location.search);
+    const modTitle = urlParams.get('mod');
+    if (modTitle) {
+      const index = allMods.findIndex(m => m.title === modTitle);
+      if (index !== -1) {
+        setTimeout(() => openPanel(index, false), 100);
+      }
+    }
   });
 
 function filterMods(btn, category) {
@@ -77,13 +87,20 @@ function renderMods(mods) {
   }).join('');
 }
 
-function openPanel(index) {
+function openPanel(index, updateHistory = true) {
   const mod = allMods[index];
   if (!mod) return;
 
   const panel = document.getElementById('mod-panel');
   const placeholder = 'https://placehold.co/600x400/11141b/6b7280?text=No+Image';
   
+  // Update URL parameter for deep linking
+  if (updateHistory) {
+    const url = new URL(window.location);
+    url.searchParams.set('mod', mod.title);
+    window.history.pushState({ modTitle: mod.title }, '', url);
+  }
+
   // Populate content
   document.getElementById('panel-category').textContent = mod.category || 'Uncategorized';
   document.getElementById('panel-title').textContent = mod.title || 'Untitled Mod';
@@ -173,10 +190,18 @@ function startImageAutoAdvance() {
   }, 5000);
 }
 
-function closePanel() {
+function closePanel(updateHistory = true) {
   clearInterval(imageAutoAdvanceInterval);
   const panel = document.getElementById('mod-panel');
   panel.classList.remove('open');
+
+  // Remove URL parameter
+  if (updateHistory) {
+    const url = new URL(window.location);
+    url.searchParams.delete('mod');
+    window.history.pushState({}, '', url);
+  }
+
   setTimeout(() => { panel.style.display = 'none'; }, 400);
   document.body.style.overflow = '';
 }
@@ -187,4 +212,16 @@ function closePanelOnBackdrop(e) {
 
 document.addEventListener('keydown', e => {
   if (e.key === 'Escape') closePanel();
+});
+
+// Handle back/forward buttons to sync UI with URL state
+window.addEventListener('popstate', () => {
+  const urlParams = new URLSearchParams(window.location.search);
+  const modTitle = urlParams.get('mod');
+  if (modTitle) {
+    const index = allMods.findIndex(m => m.title === modTitle);
+    if (index !== -1) openPanel(index, false);
+  } else {
+    closePanel(false);
+  }
 });
