@@ -475,15 +475,18 @@
     {
         "title": "Northern Open Spaces",
         "category": "Maps",
-        "version": "N/A",
-        "gameVersion": "N/A",
-        "image": "",
-        "description": "",
-        "images": [],
+        "version": "13.10",
+        "gameVersion": "1.59",
+        "image": "assets/localmod/nos/image1.webp",
+        "description": "Cropped version of ROS made to work with other RU mods.",
+        "images": ["assets/localmod/nos/image1.webp", "assets/localmod/nos/image2.webp", "assets/localmod/nos/image3.webp"],
         "versions": [
             {
-                "label": "N/A",
-                "gameVersion": "N/A",
+                "label": "13.10",
+                "url": "https://mods.to/bfgE6a036d1283cd2"
+            },
+            {
+                "label": "pre-1.59",
                 "url": "https://truckymods.io/euro-truck-simulator-2/maps/northern-open-spaces"
             }
         ]
