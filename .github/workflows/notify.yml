@@ -1,0 +1,19 @@
+name: Notify Discord on mod update
+
+on:
+  push:
+    paths:
+      - 'data/mods.json'
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Run notify script
+        run: node .github/scripts/notify.js
+        env:
+          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}

@@ -261,6 +261,11 @@
         "images": ["assets/localmod/rokfix/image1.webp", "assets/localmod/rokfix/image2.webp", "assets/localmod/rokfix/image3.webp"],
         "versions": [
             {
+                "label": "testing",
+                "gameVersion": "test version",
+                "url": "https://mods.to/ELCI69ff8bc98a2b0"
+            },
+            {
                 "label": "1.7",
                 "gameVersion": "1.59",
                 "url": "https://mods.to/ELCI69ff8bc98a2b0"
