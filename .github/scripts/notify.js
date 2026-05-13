@@ -67,11 +67,16 @@ async function main() {
   }
 
   for (const mod of updated) {
-    const modLink = `[${mod.title}](${mod.url || SITE})`;
+    // Tworzymy bezpieczny link do Twojej strony używając tytułu moda
+    const safeTitle = encodeURIComponent(mod.title);
+    const modPageUrl = `${SITE}?mod=${safeTitle}`;
+    
+    const modLink = `[${mod.title}](${modPageUrl})`;
     const content = `${modLink} \`[${mod.version}]\` — updated to ETS2 \`[${mod.gameVersion}]\``;
+    
     const status = await sendWebhook(content);
     console.log(`Sent: ${mod.title} → HTTP ${status}`);
-    // small delay to avoid rate limiting
+    // małe opóźnienie, aby uniknąć rate limitingu
     await new Promise(r => setTimeout(r, 500));
   }
 }
