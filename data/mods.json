@@ -185,7 +185,7 @@
         "title": "Sibir Map - Northern Open Spaces RC",
         "category": "Connectors",
         "version": "1.9",
-        "gameVersion": "1.58",
+        "gameVersion": "1.59",
         "image": "assets/localmod/sibirnos/image1.webp",
         "description": "Connects Sibir Map with Northern Open Spaces",
         "images": ["assets/localmod/sibirnos/image1.webp", "assets/localmod/sibirnos/image2.webp", "assets/localmod/sibirnos/image3.webp"],
