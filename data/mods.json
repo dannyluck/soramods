@@ -756,6 +756,12 @@
         "image": "assets/localmod/maldives/image1.webp",
         "description": "Contains much of atoll's with small cities on the Indian Ocean.",
         "images": ["assets/localmod/maldives/image1.webp", "assets/localmod/maldives/image2.webp", "assets/localmod/maldives/image3.webp"],
+        "dependencies": [
+            {
+                "title": "fld prefabs - DO NOT USE with other fld prefabs mods",
+                "url": "https://www.mediafire.com/file/os1vkermsq0fri2/ets2_prefabs_packed_38_fld.rar/file"
+            }
+        ],
         "versions": [
             {
               "label": "1.0-1.59",
