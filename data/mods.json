@@ -184,15 +184,30 @@
     {
         "title": "Sibir Map - Northern Open Spaces RC",
         "category": "Connectors",
-        "version": "1.8",
+        "version": "1.9",
         "gameVersion": "1.58",
-        "image": "",
-        "description": "",
-        "images": [],
+        "image": "assets/localmod/sibirnos/image1.webp",
+        "description": "Connects Sibir Map with Northern Open Spaces",
+        "images": ["assets/localmod/sibirnos/image1.webp", "assets/localmod/sibirnos/image2.webp", "assets/localmod/sibirnos/image3.webp"],
+        "dependencies": [
+            {
+                "title": "Sibir Map",
+                "url": "https://vk.com/sibirmap"
+            },
+            {
+                "title": "Northern Open Spaces",
+                "url": "https://soramods.pl/mods.html?mod=Northern+Open+Spaces"
+            }
+        ],
         "versions": [
             {
-                "label": "1.8",
-                "gameVersion": "1.58",
+                "label": "1.9",
+                "gameVersion": "1.59",
+                "url": "https://mods.to/H47j6a089651d8bbc"
+            },
+            {
+                "label": "pre-1.59",
+                "gameVersion": "pre-1.59",
                 "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/sibir-map-russian-open-spaces-rc"
             }
         ]
