@@ -374,15 +374,26 @@
     {
         "title": "Latvia Rebuild",
         "category": "Maps",
-        "version": "N/A",
-        "gameVersion": "N/A",
-        "image": "",
-        "description": "",
-        "images": [],
+        "version": "1.28-1.59",
+        "gameVersion": "1.59",
+        "image": "assets/localmod/latvia/image1.webp",
+        "description": "Latvia Rebuild - a ProMods addon reworking Latvia",
+        "images": ["assets/localmod/latvia/image1.webp", "assets/localmod/latvia/image2.webp", "assets/localmod/latvia/image3.webp"],
+        "dependencies": [
+            {
+                "title": "ProMods Europe",
+                "url": "https://promods.net/setup.php?game=ets"
+            }
+        ],
         "versions": [
             {
-                "label": "N/A",
-                "gameVersion": "N/A",
+                "label": "1.28-1.59",
+                "gameVersion": "1.59",
+                "url": "https://mods.to/9a7b69ff8c0e5c2e4"
+            },
+            {
+                "label": "pre-1.59",
+                "gameVersion": "pre-1.59",
                 "url": "https://truckymods.io/euro-truck-simulator-2/maps/latvia-rebuild"
             }
         ]
