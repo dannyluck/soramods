@@ -21,18 +21,30 @@
     {
         "title": "Road to Aral",
         "category": "Maps",
-        "version": "2.0-1.58",
-        "gameVersion": "1.58",
-        "image": "",
-        "description": "",
-        "images": [],
+        "version": "2.0-1.59",
+        "gameVersion": "1.59",
+        "image": "assets/localmod/rtaral/image1.webp",
+        "description": "Expands The Great Steppe into Aral lake",
+        "images": ["assets/localmod/rtaral/image1.webp", "assets/localmod/rtaral/image2.webp", "assets/localmod/rtaral/image3.webp"],
+        "dependencies": [
+            {
+                "title": "ProMods The Great Steppe",
+                "url": "https://promods.net/setup.php?game=tgs"
+            },
+            {
+                "title": "fld prefabs - DO NOT USE with other fld prefabs mods",
+                "url": "https://www.mediafire.com/file/os1vkermsq0fri2/ets2_prefabs_packed_38_fld.rar/file"
+            }
+        ],
         "versions": [
             {
-                "label": "1.59",
-                "url": "https://soramods.pl/download/road-to-aral"
+                "label": "2.0-1.59",
+                "gameVersion": "1.59",
+                "url": "https://mods.to/u1DV6a09d40d40fb6"
             },
             {
                 "label": "pre-1.59",
+                "gameVersion": "pre-1.59",
                 "url": "https://truckymods.io/euro-truck-simulator-2/maps/road-to-aral-fix"
             }
         ]
@@ -87,15 +99,30 @@
     {
         "title": "ScandinaviaMod FIX",
         "category": "Map Patches",
-        "version": "1.6",
-        "gameVersion": "1.58",
-        "image": "",
-        "description": "",
-        "images": [],
+        "version": "1.7",
+        "gameVersion": "1.59",
+        "image": "assets/localmod/scandinaviafix/image1.webp",
+        "description": "Fixes all of the issues for ScandinaviaMod",
+        "images": ["assets/localmod/scandinaviafix/image1.webp", "assets/localmod/scandinaviafix/image2.webp", "assets/localmod/scandinaviafix/image3.webp"],
+        "dependencies": [
+            {
+                "title": "ScandinaviaMod",
+                "url": "https://promods.net/viewtopic.php?t=19401"
+            },
+            {
+                "title": "ProMods Europe",
+                "url": "https://promods.net/setup.php?game=ets"
+            }
+        ],
         "versions": [
             {
-                "label": "1.6",
-                "gameVersion": "1.58",
+                "label": "1.7",
+                "gameVersion": "1.59",
+                "url": "https://mods.to/zkIG6a09dd09471c0"
+            },
+            {
+                "label": "pre-1.59",
+                "gameVersion": "pre-1.59",
                 "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/scandinaviamod-fix"
             }
         ]
