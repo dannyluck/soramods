@@ -104,15 +104,30 @@
     {
         "title": "Ireland Map FIX",
         "category": "Map Patches",
-        "version": "1.8",
-        "gameVersion": "1.58",
-        "image": "",
-        "description": "",
-        "images": [],
+        "version": "1.9",
+        "gameVersion": "1.59",
+        "image": "assets/localmod/irelandmapfix/image1.webp",
+        "description": "Fixes and adjusts Ireland Map 0.1.1 for newer game versions.",
+        "dependencies": [
+            {
+                "title": "Ireland Map 0.1.1",
+                "url": "https://truckymods.io/euro-truck-simulator-2/maps/ireland-map-promods-add-on-mod"
+            },
+            {
+                "title": "ProMods Europe",
+                "url": "https://promods.net/setup.php?game=ets"
+            }
+            ],
+        "images": ["assets/localmod/irelandmapfix/image1.webp", "assets/localmod/irelandmapfix/image2.webp", "assets/localmod/irelandmapfix/image3.webp"],
         "versions": [
             {
-                "label": "1.8",
-                "gameVersion": "1.58",
+                "label": "1.9",
+                "gameVersion": "1.59",
+                "url": "https://mods.to/PAlX6a09af4bed0df"
+            },
+            {
+                "label": "pre-1.59",
+                "gameVersion": "pre-1.59",
                 "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/ireland-map-fix"
             }
         ]
