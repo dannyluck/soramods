@@ -756,7 +756,7 @@
             {
                 "label": "1.0-1.59",
                 "gameVersion": "1.59",
-                "url": "https://mods.to/2a886a04b45fc1e9a"
+                "url": "https://mods.to/I38J6a09a14761c8b"
             },
             {
                 "label": "pre-1.59",
@@ -895,15 +895,30 @@
     {
         "title": "Syria - a ProMods Addon",
         "category": "Maps",
-        "version": "N/A",
-        "gameVersion": "N/A",
-        "image": "",
-        "description": "",
-        "images": [],
+        "version": "1.0-1.59",
+        "gameVersion": "1.59",
+        "image": "assets/localmod/syria/image1.webp",
+        "description": "Expansion of ProMods Middle-East's Syria",
+        "images": ["assets/localmod/syria/image1.webp", "assets/localmod/syria/image2.webp", "assets/localmod/syria/image3.webp"],
+        "dependencies": [
+            {
+                "title": "ProMods Europe",
+                "url": "https://promods.net/setup.php?game=ets"
+            },
+            {
+                "title": "ProMods Middle-East",
+                "url": "https://promods.net/setup.php?game=me"
+            }
+        ],
         "versions": [
             {
-                "label": "N/A",
-                "gameVersion": "N/A",
+                "label": "1.0-1.59",
+                "gameVersion": "1.59",
+                "url": "https://mods.to/5WZi6a09a493a5c7b"
+            },
+            {
+                "label": "pre-1.59",
+                "gameVersion": "pre-1.59",
                 "url": "https://truckymods.io/euro-truck-simulator-2/maps/syria-a-promods-addon-438195"
             }
         ]
