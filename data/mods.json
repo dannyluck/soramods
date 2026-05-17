@@ -290,15 +290,26 @@
     {
         "title": "SFIGC",
         "category": "Maps",
-        "version": "N/A",
-        "gameVersion": "N/A",
-        "image": "",
-        "description": "",
-        "images": [],
+        "version": "0.6-1.59",
+        "gameVersion": "1.59",
+        "image": "assets/localmod/sfigc/image1.webp",
+        "description": "SFIGC, a Shetland, Faroe, Greenland and Canadian expansion for ProMods",
+        "images": ["assets/localmod/sfigc/image1.webp", "assets/localmod/sfigc/image2.webp", "assets/localmod/sfigc/image3.webp"],
+        "dependencies": [
+            {
+                "title": "ProMods Europe",
+                "url": "https://promods.net/setup.php?game=ets"
+            }
+        ],
         "versions": [
             {
-                "label": "N/A",
-                "gameVersion": "N/A",
+                "label": "0.6-1.59",
+                "gameVersion": "1.59",
+                "url": "https://mods.to/Z20Y6a09963eea03b"
+            },
+            {
+                "label": "pre-1.59",
+                "gameVersion": "pre-1.59",
                 "url": "https://truckymods.io/euro-truck-simulator-2/maps/sfigc"
             }
         ]
