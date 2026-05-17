@@ -57,6 +57,11 @@
         ],
         "versions": [
             {
+                "label": "1.12",
+                "gameVersion": "1.59",
+                "url": "https://mods.to/tLMk6a09c199946b7"
+            }
+            {
                 "label": "pre-1.59",
                 "gameVersion": "pre-1.59",
                 "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/carpathian-addon-fix"
