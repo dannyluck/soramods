@@ -606,15 +606,30 @@
     {
         "title": "SJMap - ProMods FIX",
         "category": "Map Patches",
-        "version": "N/A",
-        "gameVersion": "N/A",
-        "image": "",
-        "description": "",
-        "images": [],
+        "version": "1.5",
+        "gameVersion": "1.59",
+        "image": "assets/localmod/sjmap/image1.webp",
+        "description": "Fixes country definiton conflict between those two maps.",
+        "images": ["assets/localmod/sjmap/image1.webp", "assets/localmod/sjmap/image2.webp", "assets/localmod/sjmap/image3.webp"],
+        "dependencies": [
+            {
+                "title": "SJMap",
+                "url": "https://truckymods.io/euro-truck-simulator-2/maps/sjmap"
+            },
+            {
+                "title": "ProMods Europe",
+                "url": "https://promods.net/setup.php?game=ets"
+            }
+        ],
         "versions": [
             {
-                "label": "N/A",
-                "gameVersion": "N/A",
+                "label": "1.5",
+                "gameVersion": "1.59",
+                "url": "https://mods.to/LPeH6a09c5ba04dec"
+            },
+            {
+                "label": "pre-1.59",
+                "gameVersion": "pre-1.59",
                 "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/sjmap-promods-fix"
             }
         ]
