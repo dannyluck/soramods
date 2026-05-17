@@ -40,15 +40,25 @@
     {
         "title": "Carpathian Addon FIX",
         "category": "Map Patches",
-        "version": "1.11",
-        "gameVersion": "1.58",
-        "image": "",
-        "description": "",
-        "images": [],
+        "version": "1.12",
+        "gameVersion": "1.59",
+        "image": "assets/localmod/carpathian/image1.webp",
+        "description": "Fixes all of the issues and makes Carpathian Addon compatbile with newer game versions.",
+        "images": ["assets/localmod/carpathian/image1.webp", "assets/localmod/carpathian/image2.webp", "assets/localmod/carpathian/image3.webp"],
+        "dependencies": [
+            {
+                "title": "Carpathian Addon",
+                "url": "https://promods.net/viewtopic.php?t=36510"
+            },
+            {
+                "title": "ProMods Europe",
+                "url": "https://promods.net/setup.php?game=ets"
+            }
+        ],
         "versions": [
             {
-                "label": "1.11",
-                "gameVersion": "1.58",
+                "label": "pre-1.59",
+                "gameVersion": "pre-1.59",
                 "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/carpathian-addon-fix"
             }
         ]
