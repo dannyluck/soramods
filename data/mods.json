@@ -225,6 +225,12 @@
         "image": "assets/localmod/nos/image3.webp",
         "description": "Adaptation of ROS to newer game versions.",
         "images": ["assets/localmod/nos/image3.webp", "assets/localmod/nos/image2.webp", "assets/localmod/nos/image1.webp"],
+        "dependencies": [
+            {
+                "title": "RusMap Aldimator",
+                "url": "https://forum.scssoft.com/viewtopic.php?t=332124"
+            }
+        ],
         "versions": [
             {
                 "label": "13.10",
