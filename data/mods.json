@@ -1031,15 +1031,26 @@
     {
         "title": "Großwilfersdorf Map Add-on for Promods",
         "category": "Maps",
-        "version": "N/A",
-        "gameVersion": "N/A",
-        "image": "",
-        "description": "",
-        "images": [],
+        "version": "1.2-1.59",
+        "gameVersion": "1.59",
+        "image": "assets/localmod/grosswilfersdorf/image1.webp",
+        "description": "Adds the little city of Großwilfersdorf near the AT-HU Border",
+        "images": ["assets/localmod/grosswilfersdorf/image1.webp", "assets/localmod/grosswilfersdorf/image2.webp", "assets/localmod/grosswilfersdorf/image3.webp"],
+        "dependencies": [
+            {
+                "title": "ProMods Europe",
+                "url": "https://promods.net/setup.php?game=ets"
+            }
+        ],
         "versions": [
             {
-                "label": "N/A",
-                "gameVersion": "N/A",
+                "label": "1.2-1.59",
+                "gameVersion": "1.59",
+                "url": "https://mods.to/PU6m6a0f493765c34"
+            },
+            {
+                "label": "pre-1.59",
+                "gameVersion": "pre-1.59",
                 "url": "https://truckymods.io/euro-truck-simulator-2/maps/grosswilfersdorf-map-add-on-for-promods-144331"
             }
         ]
