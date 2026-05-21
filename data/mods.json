@@ -419,17 +419,32 @@
         ]
     },
     {
-        "title": "Off the Grid Russia - Northern Open Spaces RC",
+        "title": "Off the Grid Russia - Northern Open Spaces Connector",
         "category": "Connectors",
-        "version": "N/A",
-        "gameVersion": "N/A",
-        "image": "",
-        "description": "",
-        "images": [],
+        "version": "1.6",
+        "gameVersion": "1.59",
+        "image": "assets/localmod/otgrnos/image1.webp",
+        "description": "Connected Levinskiye Peski (OTGR) with Novi Urengoj (NOS)",
+        "images": ["assets/localmod/otgrnos/image1.webp", "assets/localmod/otgrnos/image2.webp", "assets/localmod/otgrnos/image3.webp"],
+        "dependencies": [
+            {
+                "title": "Off the Grid - Russia",
+                "url": "https://truckymods.io/euro-truck-simulator-2/maps/off-the-grid-russia"
+            }, 
+            {
+                "title": "Northern Open Spaces",
+                "url": "https://soramods.pl/mods.html?mod=Northern+Open+Spaces"
+            }
+        ],
         "versions": [
             {
-                "label": "N/A",
-                "gameVersion": "N/A",
+                "label": "1.6",
+                "gameVersion": "1.59",
+                "url": "https://mods.to/Mc7r6a0f56a4c3e1a"
+            },
+            {
+                "label": "pre-1.59",
+                "gameVersion": "pre-1.59",
                 "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/russian-open-spaces-off-the-grid-russia-rc"
             }
         ]
@@ -625,7 +640,7 @@
             },
             {
                 "title": "Northern Open Spaces",
-                "url": "https://truckymods.io/euro-truck-simulator-2/maps/northern-open-spaces"
+                "url": "https://soramods.pl/mods.html?mod=Northern+Open+Spaces"
             }
         ],
         "versions": [
