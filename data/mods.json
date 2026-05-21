@@ -1181,5 +1181,35 @@
                 "url": "https://truckymods.io/euro-truck-simulator-2/maps/project-moscow-petersburg"
             }
         ]
+    },
+    {
+        "title": "ProMods - WBPD - Pecs Rebuild Connector",
+        "category": "Connectors",
+        "version": "1.0",
+        "gameVersion": "1.59",
+        "image": "assets/localmod/pecs/image1.webp",
+        "description": "Connector for ProMods - WBPD - Pecs Rebuild",
+        "images": ["assets/localmod/pecs/image1.webp", "assets/localmod/pecs/image2.webp", "assets/localmod/pecs/image3.webp"],
+        "dependencies": [
+            {
+                "title": "ProMods Europe",
+                "url": "https://promods.net/setup.php?game=ets"
+            },
+            {
+                "title": "WBPD (West Balkans Path-Breaker's Direction) Map",
+                "url": "https://truckymods.io/euro-truck-simulator-2/maps/wbpd-west-balkans-path-breakers-direction-map"
+            },
+            {
+                "title": "PécsRebuild",
+                "url": "https://www.sharemods.com/6x5ngr8g8uuq/pecsrebuild1.2.1.scs.html"
+            }
+        ],  
+        "versions": [
+            {
+                "label": "1.0",
+                "gameVersion": "1.59",
+                "url": "https://mods.to/gYFx6a0f3abdb1e89"
+            }
+        ]
     }
 ]
