@@ -611,17 +611,32 @@
         ]
     },
     {
-        "title": "Ural Map - Northern Open Spaces RC",
+        "title": "Ural Map - Northern Open Spaces Connector",
         "category": "Connectors",
-        "version": "N/A",
-        "gameVersion": "N/A",
-        "image": "",
-        "description": "",
-        "images": [],
+        "version": "1.4",
+        "gameVersion": "1.59",
+        "image": "assets/localmod/uralnos/image1.webp",
+        "description": "Connects Ural Map with Northern Open Spaces",
+        "images": ["assets/localmod/uralnos/image1.webp", "assets/localmod/uralnos/image2.webp", "assets/localmod/uralnos/image3.webp"],
+        "dependencies": [
+            {
+                "title": "Ural Map",
+                "url": "https://truckymods.io/euro-truck-simulator-2/maps/ural-map"
+            },
+            {
+                "title": "Northern Open Spaces",
+                "url": "https://truckymods.io/euro-truck-simulator-2/maps/northern-open-spaces"
+            }
+        ],
         "versions": [
             {
-                "label": "N/A",
-                "gameVersion": "N/A",
+                "label": "1.4",
+                "gameVersion": "1.59",
+                "url": "https://mods.to/VJjW6a0f522c9b400"
+            },
+            {
+                "label": "pre-1.59",
+                "gameVersion": "pre-1.59",
                 "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/ural-map-northern-open-spaces-rc"
             }
         ]
