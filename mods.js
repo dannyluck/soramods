@@ -104,7 +104,7 @@ function openPanel(index, updateHistory = true) {
   // Populate content
   document.getElementById('panel-category').textContent = mod.category || 'Uncategorized';
   document.getElementById('panel-title').textContent = mod.title || 'Untitled Mod';
-  document.getElementById('panel-description').textContent = mod.description || '';
+  document.getElementById('panel-description').innerHTML = mod.description || '';
 
   const mainImg = document.getElementById('panel-main-img');
   const imgs = (mod.images && mod.images.length > 0) ? mod.images : [(mod.image && mod.image.trim() !== "") ? mod.image : placeholder];

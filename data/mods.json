@@ -1252,5 +1252,44 @@
                 "url": "https://mods.to/gYFx6a0f3abdb1e89"
             }
         ]
+    },
+    {
+        "title": "ProMods RusMap Roextended Connector (ProMods priority version)",
+        "category": "Connectors",
+        "version": "1.59",
+        "gameVersion": "1.59",
+        "image": "assets/localmod/roexrc/image1.webp",
+        "description": "<strong>ProMods RusMap Roextended Connector (ProMods priority version)</strong><br><br>To run this modification, you need Going East!, Scandinavia, Vive la France!, Italia, Beyond the Baltic Sea, Road to the Black Sea, Iberia, West Balkans, Greece and Nordic Horizons.<br><br>This fix has been created for the combination of ProMods + ProMods Middle-East Add-On 2.81, RusMap 2.58 / RusMap 2.56 and Roextended 5.0 (compatible with Poland Rebuilding only if using hi sora's road connection) only and should have high priority in the Mod manager.<br><br>This mod does NOT include any models, textures, assets from Roextended files. This connector requires ProMods, Roextended and RusMap to work properly. Without any of those mods, this mod will not work. ProMods RusMap and Roextended are REQUIRED as a dependency for this.<br><br><strong>Mod created by brianthetrucker</strong>",
+        "images": ["assets/localmod/roexrc/image1.webp", "assets/localmod/roexrc/image2.webp", "assets/localmod/roexrc/image3.webp"],
+        "dependencies": [
+            {
+                "title": "RusMap VK",
+                "url": "https://vk.com/rus_map_ets2"
+            },
+            {
+                "title": "ProMods Europe",
+                "url": "https://promods.net/setup.php?game=ets"
+            },
+            {
+                "title": "ProMods Middle-East",
+                "url": "https://promods.net/setup.php?game=me"
+            },
+            {
+                "title": "RoExtended",
+                "url": "https://roextended.ro/"
+            }
+        ],  
+        "versions": [
+            {
+                "label": "1.59",
+                "gameVersion": "1.59",
+                "url": "https://mods.to/9a2b69ff8e0c3bfa0"
+            },
+            {
+                "label": "pre-1.59",
+                "gameVersion": "pre-1.59",
+                "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/promods-rusmap-roextended-connector-promods-priority-version-880092"
+            }
+        ]
     }
 ]
