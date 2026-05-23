@@ -1343,10 +1343,10 @@
                 "label": "1.5",
                 "gameVersion": "1.59",
                 "url": "https://mods.to/w3Gy6a11d218b7ef7",
-                "changelog": "<br>Compatiblity with ETS2 1.59 and ProMods Europe 2.82<br>Improved Szolnok<br>Fixed issues"
+                "changelog": "<br>Compatiblity with ETS2 1.59 and ProMods Europe 2.82<br>Improved Szolnok<br>Fixed country issues"
             },
             {
-                "label": "pre-1.5",
+                "label": "pre-1.59",
                 "gameVersion": "pre-1.59",
                 "url": "https://truckymods.io/euro-truck-simulator-2/maps/e60-extended-promods-addon-768660"
             }
