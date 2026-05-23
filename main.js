@@ -18,7 +18,6 @@ window.addEventListener('DOMContentLoaded', () => {
         }
     });
 
-    // Mobile menu toggle logic
     const menuToggle = document.getElementById('menu-toggle');
     const mobileMenu = document.getElementById('mobile-menu');
 
