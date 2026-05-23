@@ -1,4 +1,3 @@
-// Mods page specific logic
 let allMods = [];
 let currentCategory = 'all';
 let searchQuery = '';
