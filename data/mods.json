@@ -1323,5 +1323,33 @@
                 "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/promods-rusmap-roextended-connector-promods-priority-version-880092"
             }
         ]
+    },
+    {
+        "title": "E60 Extended - ProMods Addon",
+        "category": "Maps",
+        "version": "1.5",
+        "gameVersion": "1.59",
+        "image": "assets/localmod/e60/image1.webp",
+        "description": "This mod adds main road 4 in Hungary from Budapest to Debrecen",
+        "images": ["assets/localmod/e60/image1.webp", "assets/localmod/e60/image2.webp", "assets/localmod/e60/image3.webp"],
+        "dependencies": [
+            {
+                "title": "ProMods Europe",
+                "url": "https://promods.net/setup.php?game=ets"
+            }
+        ],  
+        "versions": [
+            {
+                "label": "1.5",
+                "gameVersion": "1.59",
+                "url": "https://mods.to/w3Gy6a11d218b7ef7",
+                "changelog": "<br>Compatiblity with ETS2 1.59 and ProMods Europe 2.82<br>Improved Szolnok<br>Fixed issues"
+            },
+            {
+                "label": "pre-1.59",
+                "gameVersion": "pre-1.59",
+                "url": "https://truckymods.io/euro-truck-simulator-2/maps/e60-extended-promods-addon-768660"
+            }
+        ]
     }
 ]
