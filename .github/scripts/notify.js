@@ -43,10 +43,20 @@ async function main() {
   const updates = [];
 
   for (const mod of curr) {
-    const old = prevMap[mod.title];
+    // Obsługa nowo dodanych modów bez tablicy 'versions' (fallback do pól głównych)
+    let modVersions = Array.isArray(mod.versions) ? mod.versions : [];
+    if (modVersions.length === 0 && (mod.version || mod.url)) {
+      modVersions = [{
+        label: mod.version || 'N/A',
+        gameVersion: mod.gameVersion || 'N/A',
+        changelog: null
+      }];
+    }
 
-    const prevVersions = old ? old.versions.map(v => v.label) : [];
-    const newVersions = mod.versions.filter(v => !prevVersions.includes(v.label));
+    const old = prevMap[mod.title];
+    const prevVersions = (old && Array.isArray(old.versions)) ? old.versions.map(v => v.label) : [];
+    
+    const newVersions = modVersions.filter(v => !prevVersions.includes(v.label));
 
     if (newVersions.length === 0) continue;
 
@@ -66,21 +76,19 @@ async function main() {
     return;
   }
 
-  let content = "## 🚀 New Mod Updates\n\n";
+  let content = "";
   
   for (const mod of updates) {
-    const safeTitle = encodeURIComponent(mod.title);
+    const safeTitle = mod.title.replace(/ /g, '+'); // Formatowanie spacji dla URL
     const modPageUrl = `${SITE}?mod=${safeTitle}`;
-    content += `🔹 **${mod.title}**\n`;
 
     for (const v of mod.newVersions) {
-      content += `  • \`[${v.label}]\` — compatible with ETS2 \`[${v.gameVersion}]\``;
+      content += `${mod.title} \`\`[${v.label}]\`\` — updated to ETS2 \`\`[${v.gameVersion}]\`\`\n`;
       if (v.changelog) {
-        content += `\n    > *Changelog: ${v.changelog}*`;
+        content += `Changelogs:\n${v.changelog}\n`;
       }
       content += '\n';
     }
-    content += '\n';
   }
 
   // Zapobiegamy przekroczeniu limitu 2000 znaków Discorda
