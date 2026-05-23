@@ -149,14 +149,20 @@ function openPanel(index, updateHistory = true) {
   }
 
   document.getElementById('panel-versions').innerHTML = versions.map((v, i) => `
-    <div class="flex flex-col sm:flex-row sm:items-center justify-between p-3 sm:px-4 sm:py-2.5 rounded-lg bg-[#0d0f14] border border-[#2a2f3d] gap-3 sm:gap-4">
-        <div class="flex-1">
-          <span class="text-[13px] font-semibold text-gray-200">${v.label || 'Latest Version'}</span>
-          ${v.gameVersion && v.gameVersion !== 'N/A' ? `<span class="block text-[10px] text-gray-500 font-medium uppercase tracking-wider mt-0.5">Compatible with ${v.gameVersion}</span>` : ''}
+    <div class="flex flex-col p-3 sm:px-4 sm:py-2.5 rounded-lg bg-[#0d0f14] border border-[#2a2f3d] gap-2">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 sm:gap-4">
+            <div class="flex-1">
+              <span class="text-[13px] font-semibold text-gray-200">${v.label || 'Latest Version'}</span>
+              ${v.gameVersion && v.gameVersion !== 'N/A' ? `<span class="block text-[10px] text-gray-500 font-medium uppercase tracking-wider mt-0.5">Compatible with ${v.gameVersion}</span>` : ''}
+            </div>
+            <a href="${v.url || '#'}" target="_blank" class="${i === 0 ? 'version-btn-primary' : 'version-btn-secondary'} ${v.url ? '' : 'pointer-events-none opacity-50'} text-center" style="white-space: nowrap; padding: 7px 14px; border-radius: 6px; text-decoration: none; font-size: 13px; font-weight: 600;">
+            Download
+            </a>
         </div>
-        <a href="${v.url || '#'}" target="_blank" class="${i === 0 ? 'version-btn-primary' : 'version-btn-secondary'} ${v.url ? '' : 'pointer-events-none opacity-50'} text-center" style="white-space: nowrap; padding: 7px 14px; border-radius: 6px; text-decoration: none; font-size: 13px; font-weight: 600;">
-        Download
-        </a>
+        ${v.changelog ? `
+          <div class="mt-1 text-[11px] text-gray-400 border-t border-white/5 pt-2 italic">
+            <span class="text-accent not-italic font-bold mr-1">Changelog:</span> ${v.changelog}
+          </div>` : ''}
     </div>
   `).join('');
 
