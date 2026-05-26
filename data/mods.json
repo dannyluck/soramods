@@ -1351,5 +1351,32 @@
                 "url": "https://truckymods.io/euro-truck-simulator-2/maps/e60-extended-promods-addon-768660"
             }
         ]
+    },
+    {
+        "title": "XmaoMap - Northern Open Spaces Connector",
+        "category": "Connectors",
+        "version": "1.0",
+        "gameVersion": "1.59",
+        "image": "assets/localmod/xmaorc/image1.webp",
+        "description": "Connects XmaoMap with Northern Open Spaces",
+        "images": ["assets/localmod/xmaorc/image1.webp", "assets/localmod/xmaorc/image2.webp", "assets/localmod/xmaorc/image3.webp"],
+        "dependencies": [
+            {
+                "title": "XmaoMap",
+                "url": "https://mods.to/4M2L6a14b1fd4426e"
+            },
+            {
+                "title": "Northern Open Spaces",
+                "url": "https://soramods.pl/mods.html?mod=Northern+Open+Spaces"
+            }
+        ],  
+        "versions": [
+            {
+                "label": "1.0",
+                "gameVersion": "1.59",
+                "url": "https://mods.to/pOd06a15f890269f3",
+                "changelog": "First publish of the mod"
+            }
+        ]
     }
 ]
