@@ -133,15 +133,35 @@
     {
         "title": "ProMods - RusMap - Poland Rebuilding RC",
         "category": "Connectors",
-        "version": "1.8",
-        "gameVersion": "1.58",
-        "image": "",
-        "description": "",
-        "images": [],
+        "version": "1.9",
+        "gameVersion": "1.59",
+        "image": "https://placehold.co/1920x1080/png?text=No+Image",
+        "description": "Adapts RusMap's PM - RM road connection to work with Poland Rebuilding",
+        "images": ["https://placehold.co/1920x1080/png?text=No+Image"],
+        "dependencies": [
+            {
+                "title": "ProMods Europe",
+                "url": "https://promods.net/setup.php?game=ets"
+            },
+            {
+                "title": "RusMap",
+                "url": "https://vk.com/rus_map_ets2"
+            },
+            {
+                "title": "Poland Rebuilding",
+                "url": "https://polandrebuilding.pl"
+            }
+        ],
         "versions": [
             {
-                "label": "1.8",
-                "gameVersion": "1.58",
+                "label": "1.9",
+                "gameVersion": "1.59",
+                "url": "https://mods.to/JeCR6a2703a8d54a4",
+                "changelog": "Compatiblity with ETS2 1.59, ProMods Europe 2.82 RusMap 2.57 and Poland Rebuilding 2.6.4"
+            },
+            {
+                "label": "pre-1.59",
+                "gameVersion": "pre-1.59",
                 "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/promods-rusmap-poland-rebuilding-rc"
             }
         ]
@@ -507,15 +527,31 @@
     {
         "title": "Ukraine Expansion FIX",
         "category": "Map Patches",
-        "version": "N/A",
-        "gameVersion": "N/A",
-        "image": "",
-        "description": "",
-        "images": [],
+        "version": "1.5",
+        "gameVersion": "1.59",
+        "image": "https://placehold.co/1920x1080/png?text=No+Image",
+        "description": "Fixes roadbreaks and merges new ProMods content in Ukraine<br>Contains road connections to Poland Rebuilding, Południowa Polska and Carpathian Addon",
+        "images": ["https://placehold.co/1920x1080/png?text=No+Image"],
+        "dependencies": [
+            {
+                "title": "Ukraine Expansion",
+                "url": "https://truckymods.io/euro-truck-simulator-2/maps/ukraine-expansion"
+            },
+            {
+                "title": "ProMods Europe",
+                "url": "https://promods.net/setup.php?game=ets"
+            }
+        ],
         "versions": [
             {
-                "label": "N/A",
-                "gameVersion": "N/A",
+                "label": "1.5",
+                "gameVersion": "1.59",
+                "url": "https://mods.to/w9686a27077128db2",
+                "changelog": "Compatiblity with ETS2 1.59 and ProMods Europe 2.82"
+            },
+            {
+                "label": "pre-1.59",
+                "gameVersion": "pre-1.59",
                 "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/ukraine-expansion-fix"
             }
         ]
@@ -555,15 +591,31 @@
     {
         "title": "Południowa Polska",
         "category": "Maps",
-        "version": "N/A",
-        "gameVersion": "N/A",
-        "image": "",
-        "description": "",
-        "images": [],
+        "version": "1.6.2-1.59",
+        "gameVersion": "1.59",
+        "image": "https://placehold.co/1920x1080/png?text=No+Image",
+        "description": "Southern Poland is a map add-on to ETS 2 that expands the southern part of Poland.",
+        "images": ["https://placehold.co/1920x1080/png?text=No+Image"],
+        "dependencies": [
+            {
+                "title": "ProMods Europe",
+                "url": "https://promods.net/setup.php?game=ets"
+            },
+            {
+                "title": "Poland Rebuilding",
+                "url": "https://polandrebuilding.pl"
+            }
+        ],
         "versions": [
             {
-                "label": "N/A",
-                "gameVersion": "N/A",
+                "label": "1.6.2-1.59",
+                "gameVersion": "1.59",
+                "url": "https://mods.to/CrT06a2708b875c92",
+                "changelog": "Compatiblity with ETS2 1.59, ProMods Europe 2.82 and Poland Rebuilding 2.6.4"
+            },
+            {
+                "label": "pre-1.59",
+                "gameVersion": "pre-1.59",
                 "url": "https://truckymods.io/euro-truck-simulator-2/maps/poludniowa-polska"
             }
         ]
@@ -859,15 +911,31 @@
     {
         "title": "Slovensko+ - Ukraine Expansion RC",
         "category": "Connectors",
-        "version": "N/A",
-        "gameVersion": "N/A",
-        "image": "",
-        "description": "",
-        "images": [],
+        "version": "1.5",
+        "gameVersion": "1.59",
+        "image": "https://placehold.co/1920x1080/png?text=No+Image",
+        "description": "Connects and merges Slovensko+ with Ukraine Expansion",
+        "images": ["https://placehold.co/1920x1080/png?text=No+Image"],
+        "dependencies": [
+            {
+                "title": "Slovensko+",
+                "url": "https://truckymods.io/euro-truck-simulator-2/maps/slovensko-slovakia-refresh-547927"
+            },
+            {
+                "title": "Ukraine Expansion",
+                "url": "https://truckymods.io/euro-truck-simulator-2/maps/ukraine-expansion"
+            }
+        ],
         "versions": [
             {
-                "label": "N/A",
-                "gameVersion": "N/A",
+                "label": "1.5",
+                "gameVersion": "1.59",
+                "url": "https://mods.to/zAEH6a2709df5c5e3",
+                "changelog": "Compatiblity with ETS2 1.59, ProMods 2.82 and Slovensko+ v4.5"
+            },
+            {
+                "label": "pre-1.59",
+                "gameVersion": "pre-1.59",
                 "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/slovensko-ukraine-expansion-rc-754482"
             }
         ]

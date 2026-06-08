@@ -98,6 +98,20 @@
         "category": "Hosting & Community"
     },
     {
+        "name": "Poland Rebuilding",
+        "url": "https://polandrebuilding.com/",
+        "icon": "assets/icons/pr.webp",
+        "description": "The official website for the Poland Rebuilding map project.",
+        "category": "Hosting & Community"
+    },
+    {
+        "name": "Najito's Mods",
+        "url": "https://www.nachoriosmods.es/",
+        "icon": "assets/icons/najito.webp",
+        "description": "A collection of various mods and map projects by Najito.",
+        "category": "Hosting & Community"
+    },
+    {
         "name": "VKontakte mod groups",
         "url": "#",
         "icon": "assets/icons/vk.webp",
