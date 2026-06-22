@@ -3,6 +3,7 @@ const https = require('https');
 
 const WEBHOOK = process.env.DISCORD_WEBHOOK;
 const SITE = 'https://soramods.pl/mods.html';
+const IS_TEST = process.argv.includes('--test');
 
 function getJson(ref) {
   try {
@@ -12,9 +13,9 @@ function getJson(ref) {
   }
 }
 
-function sendWebhook(content) {
+function sendWebhook(embeds) {
   return new Promise((resolve, reject) => {
-    const body = JSON.stringify({ content });
+    const body = JSON.stringify({ embeds });
     const url = new URL(WEBHOOK);
     const req = https.request({
       hostname: url.hostname,
@@ -34,70 +35,100 @@ function sendWebhook(content) {
   });
 }
 
+function buildEmbed(mod, version) {
+  const image = resolveImage(mod.image);
+  const modUrl = `${SITE}?mod=${mod.title.replace(/ /g, '+')}`;
+
+  const fields = [
+    { name: 'Version', value: `\`${version.label}\``, inline: true },
+    { name: 'Game Version', value: `\`${version.gameVersion || mod.gameVersion || 'N/A'}\``, inline: true },
+  ];
+
+  if (version.changelog) {
+    const changelogLines = version.changelog
+      .split('<br>')
+      .map(line => line.trim())
+      .filter(Boolean)
+      .map(line => `- ${line}`)
+      .join('\n');
+
+    fields.push({ name: 'Changelog', value: changelogLines, inline: false });
+  }
+
+  return {
+    title: mod.title,
+    url: modUrl,
+    color: 0x00aaff,
+    fields,
+    ...(image && { image: { url: image } }),
+  };
+}
+
+function buildTestEmbed() {
+  const mods = JSON.parse(require('fs').readFileSync('../../data/mods.json', 'utf8'));
+  const mod = mods[1];
+  const version = (Array.isArray(mod.versions) && mod.versions[0]) || {
+    label: mod.version || 'N/A',
+    gameVersion: mod.gameVersion || 'N/A',
+    changelog: null,
+  };
+
+  const embed = buildEmbed(mod, version);
+  return {
+    ...embed,
+    color: 0x00ff88,
+    footer: { text: '⚠️ To jest wiadomość testowa • soramods.pl' },
+    timestamp: new Date().toISOString(),
+  };
+}
+
+function resolveImage(image) {
+  if (!image || image.includes('placehold.co')) return null;
+  if (image.startsWith('https://')) return image;
+  return `https://soramods.pl/${image.replace(/^\//, '')}`;
+}
+
 async function main() {
+  if (IS_TEST) {
+    console.log(JSON.stringify([buildTestEmbed()], null, 2));
+    const status = await sendWebhook([buildTestEmbed()]);
+    console.log(`Test webhook sent. Status: ${status}`);
+    return;
+  }
+
   const prev = getJson('HEAD~1');
   const curr = getJson('HEAD');
-
   const prevMap = Object.fromEntries(prev.map(m => [m.title, m]));
 
-  const updates = [];
+  const embeds = [];
 
   for (const mod of curr) {
-    // Obsługa nowo dodanych modów bez tablicy 'versions' (fallback do pól głównych)
     let modVersions = Array.isArray(mod.versions) ? mod.versions : [];
     if (modVersions.length === 0 && (mod.version || mod.url)) {
-      modVersions = [{
-        label: mod.version || 'N/A',
-        gameVersion: mod.gameVersion || 'N/A',
-        changelog: null
-      }];
+      modVersions = [{ label: mod.version || 'N/A', gameVersion: mod.gameVersion || 'N/A', changelog: null }];
     }
 
     const old = prevMap[mod.title];
     const prevVersions = (old && Array.isArray(old.versions)) ? old.versions.map(v => v.label) : [];
-    
-    const newVersions = modVersions.filter(v => !prevVersions.includes(v.label));
 
+    const newVersions = modVersions.filter(v => !prevVersions.includes(v.label));
     if (newVersions.length === 0) continue;
 
-    updates.push({
-      title: mod.title,
-      gameVersion: mod.gameVersion,
-      newVersions: newVersions.map(v => ({
-        label: v.label,
-        gameVersion: v.gameVersion || mod.gameVersion,
-        changelog: v.changelog
-      }))
-    });
+    for (const v of newVersions) {
+      embeds.push(buildEmbed(mod, v));
+    }
   }
 
-  if (updates.length === 0) {
+  if (embeds.length === 0) {
     console.log('No mod updates detected.');
     return;
   }
 
-  let content = "";
-  
-  for (const mod of updates) {
-    const safeTitle = mod.title.replace(/ /g, '+'); // Formatowanie spacji dla URL
-    const modPageUrl = `${SITE}?mod=${safeTitle}`;
-
-    for (const v of mod.newVersions) {
-      content += `${mod.title} \`\`[${v.label}]\`\` — updated to ETS2 \`\`[${v.gameVersion}]\`\`\n`;
-      if (v.changelog) {
-        content += `Changelogs:\n${v.changelog}\n`;
-      }
-      content += '\n';
-    }
+  for (let i = 0; i < embeds.length; i += 10) {
+    const chunk = embeds.slice(i, i + 10);
+    const status = await sendWebhook(chunk);
+    console.log(`Webhook sent (${i / 10 + 1}). Status: ${status}`);
   }
-
-  // Zapobiegamy przekroczeniu limitu 2000 znaków Discorda
-  if (content.length > 2000) {
-    content = content.substring(0, 1990) + '...';
-  }
-
-  const status = await sendWebhook(content);
-  console.log(`Webhook sent. Status: ${status}`);
 }
 
 main().catch(err => {
