@@ -21,8 +21,8 @@
     {
         "title": "Road to Aral",
         "category": "Maps",
-        "version": "2.0-1.59",
-        "gameVersion": "1.59",
+        "version": "2.0-1.60",
+        "gameVersion": "1.60",
         "image": "assets/localmod/rtaral/image1.webp",
         "description": "Expands The Great Steppe into Aral lake",
         "images": ["assets/localmod/rtaral/image1.webp", "assets/localmod/rtaral/image2.webp", "assets/localmod/rtaral/image3.webp"],
@@ -37,6 +37,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "2.0-1.60",
+                "gameVersion": "1.60",
+                "url": "https://mods.to/pNps6a3930583acd9",
+                "changelog": "Compatiblity with ETS2 1.60 and ProMods The Great Steppe 1.6.2"
+            },
             {
                 "label": "2.0-1.59",
                 "gameVersion": "1.59",
