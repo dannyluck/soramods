@@ -59,8 +59,8 @@
     {
         "title": "Carpathian Addon FIX",
         "category": "Map Patches",
-        "version": "1.12",
-        "gameVersion": "1.59",
+        "version": "1.13",
+        "gameVersion": "1.60",
         "image": "assets/localmod/carpathian/image1.webp",
         "description": "Fixes all of the issues and makes Carpathian Addon compatbile with newer game versions.",
         "images": ["assets/localmod/carpathian/image1.webp", "assets/localmod/carpathian/image2.webp", "assets/localmod/carpathian/image3.webp"],
@@ -75,6 +75,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "1.13",
+                "gameVersion": "1.60",
+                "url": "https://mods.to/2Ajv6a3d47a9b081e",
+                "changelog": "<Br>Compatiblity with ETS2 1.60 and ProMods Europe 2.83<br>Fixed visual errors"
+            },
             {
                 "label": "1.12",
                 "gameVersion": "1.59",
