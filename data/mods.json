@@ -113,8 +113,8 @@
     {
         "title": "ScandinaviaMod FIX",
         "category": "Map Patches",
-        "version": "1.7",
-        "gameVersion": "1.59",
+        "version": "1.8",
+        "gameVersion": "1.60",
         "image": "assets/localmod/scandinaviafix/image1.webp",
         "description": "Fixes all of the issues for ScandinaviaMod",
         "images": ["assets/localmod/scandinaviafix/image1.webp", "assets/localmod/scandinaviafix/image2.webp", "assets/localmod/scandinaviafix/image3.webp"],
@@ -129,6 +129,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "1.8",
+                "gameVersion": "1.60",
+                "url": "https://mods.to/VsIr6a402e2c39bf3",
+                "changelog": "Compatiblity with ETS2 1.60 and ProMods Europe 2.83"
+            },
             {
                 "label": "1.7",
                 "gameVersion": "1.59",
