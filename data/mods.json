@@ -97,15 +97,21 @@
     {
         "title": "The Cold North Map",
         "category": "Maps",
-        "version": "0.1-1.58",
-        "gameVersion": "1.58",
-        "image": "",
-        "description": "truth nuke",
-        "images": [],
+        "version": "0.1-1.60",
+        "gameVersion": "1.60",
+        "image": "assets/localmod/coldnorth/image1.webp",
+        "description": "ProMods Addon that extends center sweden",
+        "images": ["assets/localmod/coldnorth/image1.webp", "assets/localmod/coldnorth/image2.webp", "assets/localmod/coldnorth/image3.webp"],
         "versions": [
             {
-                "label": "0.1",
-                "gameVersion": "1.58",
+                "label": "0.1-1.60",
+                "gameVersion": "1.60",
+                "url": "https://mods.to/oDgS6a40307326fd4",
+                "changelog": "Compatiblity with ETS2 1.60 and ProMods Europe 2.83"
+            },
+            {
+                "label": "pre-1.59",
+                "gameVersion": "pre-1.59",
                 "url": "https://truckymods.io/euro-truck-simulator-2/maps/the-cold-north-map"
             }
         ]
