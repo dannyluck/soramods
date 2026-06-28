@@ -601,17 +601,33 @@
         ]
     },
     {
-        "title": "Projekt Česko - ProMods RC",
+        "title": "Projekt Česko - ProMods Connector",
         "category": "Connectors",
-        "version": "N/A",
-        "gameVersion": "N/A",
-        "image": "",
-        "description": "",
-        "images": [],
+        "version": "1.5",
+        "gameVersion": "1.60",
+        "image": "assets/localmod/ceskopm/image1.webp",
+        "description": "Connections and FIXes between Projekt Česko and ProMods",
+        "images": ["assets/localmod/ceskopm/image1.webp", "assets/localmod/ceskopm/image2.webp", "assets/localmod/ceskopm/image3.webp"],
+        "dependencies": [
+            {
+                "title": "Projekt Česko",
+                "url": "https://truckymods.io/euro-truck-simulator-2/maps/projekt-cesko-v101-a-better-czechia"
+            },
+            {
+                "title": "ProMods Europe",
+                "url": "https://promods.net/setup.php?game=ets"
+            }
+        ],
         "versions": [
             {
-                "label": "N/A",
-                "gameVersion": "N/A",
+                "label": "1.5",
+                "gameVersion": "1.60",
+                "url": "https://mods.to/N5RQ6a416886eca2f",
+                "changelog": "Compatiblity with ETS2 1.60 and ProMods Europe 2.83"
+            },
+            {
+                "label": "pre-1.60",
+                "gameVersion": "pre-1.60",
                 "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/projekt-cesko-promods-rc"
             }
         ]
