@@ -1480,5 +1480,28 @@
                 "changelog": "First publish of the mod"
             }
         ]
+    },
+    {
+        "title": "Viva Malta",
+        "category": "Maps",
+        "version": "3.0-1.60",
+        "gameVersion": "1.60",
+        "image": "assets/localmod/vivamalta/image1.webp",
+        "description": "Mod reviving the old Viva Malta mod made by CaptainCat (later revived by Boberowsky) by fixing bugs, and implementing a few changes.",
+        "images": ["assets/localmod/vivamalta/image1.webp", "assets/localmod/vivamalta/image2.webp", "assets/localmod/vivamalta/image3.webp"],
+        "dependencies": [
+            {
+                "title": "ProMods Europe",
+                "url": "https://promods.net/setup.php?game=ets"
+            }
+        ],
+        "versions": [
+            {
+                "label": "3.0-1.60",
+                "gameVersion": "1.60",
+                "url": "https://mods.to/fucu6a4107879945f",
+                "changelog": "<br>Reworked Pantelleria & Scauri - hi sora<br>Reworked Lampedusa - Bozkie<br>Compatiblity with ETS2 1.60 and ProMods Europe 2.83"
+            }
+        ]
     }
 ]
