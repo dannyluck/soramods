@@ -157,11 +157,11 @@
     {
         "title": "ProMods - RusMap - Poland Rebuilding RC",
         "category": "Connectors",
-        "version": "1.9",
-        "gameVersion": "1.59",
-        "image": "https://placehold.co/1920x1080/png?text=No+Image",
+        "version": "1.10",
+        "gameVersion": "1.60",
+        "image": "assets/localmod/pmrmpr/image1.webp",
         "description": "Adapts RusMap's PM - RM road connection to work with Poland Rebuilding",
-        "images": ["https://placehold.co/1920x1080/png?text=No+Image"],
+        "images": ["assets/localmod/pmrmpr/image1.webp", "assets/localmod/pmrmpr/image2.webp", "assets/localmod/pmrmpr/image3.webp"],
         "dependencies": [
             {
                 "title": "ProMods Europe",
@@ -174,9 +174,19 @@
             {
                 "title": "Poland Rebuilding",
                 "url": "https://polandrebuilding.pl"
+            },
+            {
+                "title": "ProMods RusMap Connector",
+                "url": "https://www.leobmods.net/mod?id=cnx-pm-eu-rm"
             }
         ],
         "versions": [
+            {
+                "label": "1.10",
+                "gameVersion": "1.60",
+                "url": "https://mods.to/vMDF6a40fa47b93cc",
+                "changelog": "Compatiblity with ETS2 1.60, ProMods Europe 2.83, RusMap 2.58 and Poland Rebuilding 2.6.4"
+            },
             {
                 "label": "1.9",
                 "gameVersion": "1.59",
