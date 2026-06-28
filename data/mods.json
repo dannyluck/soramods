@@ -489,8 +489,8 @@
     {
         "title": "Africa Extended",
         "category": "Maps",
-        "version": "1.3-1.59",
-        "gameVersion": "1.59",
+        "version": "1.3-1.60",
+        "gameVersion": "1.60",
         "image": "assets/localmod/africa_extended/image1.webp",
         "description": "Adaptation of Africa Extended to new game versions.",
         "images": [
@@ -499,6 +499,12 @@
             "assets/localmod/africa_extended/image3.webp"
         ],
         "versions": [
+            {
+                "label": "1.3-1.60",
+                "gameVersion": "1.60",
+                "url": "https://mods.to/5HS86a414977c43c4",
+                "changelog": "Compatiblity with ETS2 1.60"
+            },
             {
                 "label": "1.3-1.59",
                 "gameVersion": "1.59",
