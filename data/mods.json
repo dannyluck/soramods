@@ -455,8 +455,8 @@
     {
         "title": "SFIGC",
         "category": "Maps",
-        "version": "0.6-1.59",
-        "gameVersion": "1.59",
+        "version": "0.6-1.60",
+        "gameVersion": "1.60",
         "image": "assets/localmod/sfigc/image1.webp",
         "description": "SFIGC, a Shetland, Faroe, Greenland and Canadian expansion for ProMods",
         "images": ["assets/localmod/sfigc/image1.webp", "assets/localmod/sfigc/image2.webp", "assets/localmod/sfigc/image3.webp"],
@@ -467,6 +467,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "0.6-1.60",
+                "gameVersion": "1.60",
+                "url": "https://mods.to/g9Nq6a4148842ee8a",
+                "changelog": "Compatiblity with ETS2 1.60 and ProMods Europe 2.83"
+            },
             {
                 "label": "0.6-1.59",
                 "gameVersion": "1.59",
