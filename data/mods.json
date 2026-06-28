@@ -569,8 +569,8 @@
     {
         "title": "Latvia Rebuild",
         "category": "Maps",
-        "version": "1.28-1.59",
-        "gameVersion": "1.59",
+        "version": "1.28-1.60",
+        "gameVersion": "1.60",
         "image": "assets/localmod/latvia/image1.webp",
         "description": "Latvia Rebuild - a ProMods addon reworking Latvia",
         "images": ["assets/localmod/latvia/image1.webp", "assets/localmod/latvia/image2.webp", "assets/localmod/latvia/image3.webp"],
@@ -581,6 +581,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "1.28-1.60",
+                "gameVersion": "1.60",
+                "url": "https://mods.to/e2OT6a414b6155c41",
+                "changelog": "Compatiblity with ETS2 1.60 and ProMods Europe 2.83"
+            },
             {
                 "label": "1.28-1.59",
                 "gameVersion": "1.59",
