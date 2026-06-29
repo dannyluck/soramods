@@ -155,7 +155,7 @@
         ]
     },
     {
-        "title": "ProMods - RusMap - Poland Rebuilding RC",
+        "title": "ProMods - RusMap - Poland Rebuilding Connector",
         "category": "Connectors",
         "version": "1.10",
         "gameVersion": "1.60",
@@ -635,11 +635,11 @@
     {
         "title": "Ukraine Expansion FIX",
         "category": "Map Patches",
-        "version": "1.5",
-        "gameVersion": "1.59",
-        "image": "https://placehold.co/1920x1080/png?text=No+Image",
+        "version": "1.6",
+        "gameVersion": "1.60",
+        "image": "assets/localmod/ukrainefix/image1.webp",
         "description": "Fixes roadbreaks and merges new ProMods content in Ukraine<br>Contains road connections to Poland Rebuilding, Południowa Polska and Carpathian Addon",
-        "images": ["https://placehold.co/1920x1080/png?text=No+Image"],
+        "images": ["assets/localmod/ukrainefix/image1.webp", "assets/localmod/ukrainefix/image2.webp", "assets/localmod/ukrainefix/image3.webp"],
         "dependencies": [
             {
                 "title": "Ukraine Expansion",
@@ -651,6 +651,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "1.6",
+                "gameVersion": "1.60",
+                "url": "https://mods.to/NJfb6a42ede415b9e",
+                "changelog": "Compatiblity with ETS2 1.60 and ProMods Europe 2.83"
+            },
             {
                 "label": "1.5",
                 "gameVersion": "1.59",
