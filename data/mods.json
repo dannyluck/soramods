@@ -665,17 +665,37 @@
         ]
     },
     {
-        "title": "Projekt Česko - ProMods - Poland Rebuilding RC",
+        "title": "Projekt Česko - ProMods - Poland Rebuilding Connector",
         "category": "Connectors",
-        "version": "N/A",
-        "gameVersion": "N/A",
-        "image": "",
-        "description": "",
-        "images": [],
+        "version": "1.6",
+        "gameVersion": "1.60",
+        "image": "assets/localmod/ceskopm/image2.webp",
+        "description": "Connections and FIXes between Projekt Česko, ProMods and Poland Rebuilding",
+        "images": ["assets/localmod/ceskopm/image2.webp", "assets/localmod/ceskopm/image1.webp", "assets/localmod/ceskopm/image3.webp"],
+        "dependencies": [
+            {
+                "title": "Projekt Česko",
+                "url": "https://truckymods.io/euro-truck-simulator-2/maps/projekt-cesko-v101-a-better-czechia"
+            },
+            {
+                "title": "ProMods Europe",
+                "url": "https://promods.net/setup.php?game=ets"
+            },
+            {
+                "title": "Poland Rebuilding",
+                "url": "https://polandrebuilding.pl"
+            }
+        ],
         "versions": [
             {
-                "label": "N/A",
-                "gameVersion": "N/A",
+                "label": "1.6",
+                "gameVersion": "1.60",
+                "url": "https://mods.to/c0IC6a4269dbcfaac",
+                "changelog": "<br>Compatiblity with ETS2 1.60, ProMods Europe 2.83 and Poland Rebuilding 2.6.4<br>Fixed pink textures"
+            },
+            {
+                "label": "pre-1.60",
+                "gameVersion": "pre-1.60",
                 "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/projekt-cesko-promods-poland-rebuilding-rc"
             }
         ]
