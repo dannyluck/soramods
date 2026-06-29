@@ -719,11 +719,11 @@
     {
         "title": "Południowa Polska",
         "category": "Maps",
-        "version": "1.6.2-1.59",
-        "gameVersion": "1.59",
-        "image": "https://placehold.co/1920x1080/png?text=No+Image",
+        "version": "1.6.2-1.60",
+        "gameVersion": "1.60",
+        "image": "assets/localmod/poludniowa/image1.webp",
         "description": "Southern Poland is a map add-on to ETS 2 that expands the southern part of Poland.",
-        "images": ["https://placehold.co/1920x1080/png?text=No+Image"],
+        "images": ["assets/localmod/poludniowa/image1.webp", "assets/localmod/poludniowa/image2.webp", "assets/localmod/poludniowa/image3.webp"],
         "dependencies": [
             {
                 "title": "ProMods Europe",
@@ -735,6 +735,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "1.6.2-1.60",
+                "gameVersion": "1.60",
+                "url": "https://mods.to/Aarz6a426f9111dac",
+                "changelog": "<br>Compatiblity with ETS2 1.60, ProMods Europe 2.83 and Poland Rebuilding 2.6.4<br>Fixed missing sounds"
+            },
             {
                 "label": "1.6.2-1.59",
                 "gameVersion": "1.59",
