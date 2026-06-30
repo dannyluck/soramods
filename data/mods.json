@@ -1819,5 +1819,36 @@
                 "changelog": "Compatiblity with ETS2 1.60 and ProMods Europe 2.83"
             }
         ]
+    },
+    {
+        "title": "ProMods - Skandinavien Södra - SwedishIslandsMap Connector",
+        "category": "Connectors",
+        "version": "1.0",
+        "gameVersion": "1.60",
+        "image": "assets/localmod/swedishislandsmap/image1.webp",
+        "description": "Connects ProMods - Skandinavien Södra with SwedishIslandsMap",
+        "images": ["assets/localmod/swedishislandsmap/image1.webp", "assets/localmod/swedishislandsmap/image2.webp", "assets/localmod/swedishislandsmap/image3.webp"],
+        "dependencies": [
+            {
+                "title": "ProMods Europe",
+                "url": "https://promods.net/setup.php?game=ets"
+            },
+            {
+                "title": "SwedishIslandsMap",
+                "url": "https://sharemods.com/ajt88mgovfjs/SwedishIslandsMap_v2.2.scs.html"
+            },
+            {
+                "title": "Skandinavien Södra",
+                "url": "https://nachoriosmods.netlify.app/#mods"
+            }
+        ],
+        "versions": [
+            {
+                "label": "1.0",
+                "gameVersion": "1.60",
+                "url": "https://mods.to/3Q5g6a43d8e7f2c9",
+                "changelog": "First publish of the mod"
+            }
+        ]
     }
 ]
