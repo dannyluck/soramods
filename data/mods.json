@@ -1492,14 +1492,14 @@
     {
         "title": "Project Moscow-Petersburg",
         "category": "Maps",
-        "version": "1.0.3",
-        "gameVersion": "1.59",
+        "version": "1.0.4",
+        "gameVersion": "1.60",
         "image": "assets/localmod/moscowpetersburg/image1.webp",
         "description": "Adds M11 Highway Moscow - St. Petersburg",
         "images": ["assets/localmod/moscowpetersburg/image1.webp", "assets/localmod/moscowpetersburg/image2.webp", "assets/localmod/moscowpetersburg/image3.webp"],
         "dependencies": [
             {
-                "title": "RusMap",
+                "title": "RusMap VK",
                 "url": "https://vk.com/rus_map_ets2"
             },
             {
@@ -1508,6 +1508,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "1.0.4",
+                "gameVersion": "1.60",
+                "url": "https://mods.to/JolB6a43b9eda03c8",
+                "changelog": "<br>Compatiblity with ETS2 1.60 and RusMap 2.59<br>Hid some objects from the UI map"
+            },
             {
                 "label": "1.0.3",
                 "gameVersion": "1.59",
