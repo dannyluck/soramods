@@ -891,17 +891,23 @@
         ]
     },
     {
-        "title": "3 in 1 Northern Open Spaces RC",
+        "title": "4 in 1 Northern Open Spaces RC",
         "category": "Connectors",
-        "version": "N/A",
-        "gameVersion": "N/A",
-        "image": "",
-        "description": "",
-        "images": [],
+        "version": "1.5",
+        "gameVersion": "1.60",
+        "image": "assets/localmod/sibirnos/image2.webp",
+        "description": "Connects Ural Map, Kirov Map, Sibir Map with Northern Open Spaces",
+        "images": ["assets/localmod/sibirnos/image2.webp", "assets/localmod/kirovnos/image1.webp", "assets/localmod/uralnos/image2.webp"],
         "versions": [
             {
-                "label": "N/A",
-                "gameVersion": "N/A",
+                "label": "1.5",
+                "gameVersion": "1.60",
+                "url": "https://mods.to/yKDf6a440f415952a",
+                "changelog": "Compatiblity with ETS2 1.60, Sibir Map 2.12.2 and Northern Open Spaces 13.11"
+            },
+            {
+                "label": "pre-1.60",
+                "gameVersion": "pre-1.60",
                 "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/3-in-1-northern-open-spaces-rc"
             }
         ]
