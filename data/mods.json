@@ -1107,11 +1107,11 @@
     {
         "title": "Slovensko+ - Ukraine Expansion RC",
         "category": "Connectors",
-        "version": "1.5",
-        "gameVersion": "1.59",
-        "image": "https://placehold.co/1920x1080/png?text=No+Image",
+        "version": "1.6",
+        "gameVersion": "1.60",
+        "image": "assets/localmod/slovenskoukraine/image1.webp",
         "description": "Connects and merges Slovensko+ with Ukraine Expansion",
-        "images": ["https://placehold.co/1920x1080/png?text=No+Image"],
+        "images": ["assets/localmod/slovenskoukraine/image1.webp", "assets/localmod/slovenskoukraine/image2.webp", "assets/localmod/slovenskoukraine/image3.webp"],
         "dependencies": [
             {
                 "title": "Slovensko+",
@@ -1123,6 +1123,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "1.6",
+                "gameVersion": "1.60",
+                "url": "https://mods.to/l3ab6a43e360320f8",
+                "changelog": "Compatiblity with ETS2 1.60, ProMods Europe 2.83 and Slovensko+ 4.6"
+            },
             {
                 "label": "1.5",
                 "gameVersion": "1.59",
