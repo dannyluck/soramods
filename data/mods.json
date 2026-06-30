@@ -855,8 +855,8 @@
     {
         "title": "Ural Map - Northern Open Spaces Connector",
         "category": "Connectors",
-        "version": "1.4",
-        "gameVersion": "1.59",
+        "version": "1.5",
+        "gameVersion": "1.60",
         "image": "assets/localmod/uralnos/image1.webp",
         "description": "Connects Ural Map with Northern Open Spaces",
         "images": ["assets/localmod/uralnos/image1.webp", "assets/localmod/uralnos/image2.webp", "assets/localmod/uralnos/image3.webp"],
@@ -871,6 +871,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "1.5",
+                "gameVersion": "1.60",
+                "url": "https://mods.to/s47O6a43d55f539be",
+                "changelog": "Compatiblity with ETS2 1.60 and Northern Open Spaces 13.11"
+            },
             {
                 "label": "1.4",
                 "gameVersion": "1.59",
