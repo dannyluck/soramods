@@ -939,8 +939,8 @@
     {
         "title": "Australia Tasmania map FIX",
         "category": "Map Patches",
-        "version": "1.5",
-        "gameVersion": "1.59",
+        "version": "1.6",
+        "gameVersion": "1.60",
         "image": "assets/localmod/australiatasmaniafix/image3.webp",
         "description": "Fixes all of the issues for Australia Tasmania map and re-positions it",
         "images": ["assets/localmod/australiatasmaniafix/image3.webp", "assets/localmod/australiatasmaniafix/image2.webp", "assets/localmod/australiatasmaniafix/image1.webp"],
@@ -951,6 +951,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "1.6",
+                "gameVersion": "1.60",
+                "url": "https://mods.to/TQA36a43bfe51196a",
+                "changelog": "<br>Compatiblity with ETS2 1.60<br>Fixed quarry UI icon"
+            },
             {
                 "label": "1.5",
                 "gameVersion": "1.59",
