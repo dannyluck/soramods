@@ -1559,8 +1559,8 @@
     {
         "title": "E60 Extended - ProMods Addon",
         "category": "Maps",
-        "version": "1.5",
-        "gameVersion": "1.59",
+        "version": "1.6",
+        "gameVersion": "1.60",
         "image": "assets/localmod/e60/image1.webp",
         "description": "This mod adds main road 4 in Hungary from Budapest to Debrecen",
         "images": ["assets/localmod/e60/image1.webp", "assets/localmod/e60/image2.webp", "assets/localmod/e60/image3.webp"],
@@ -1571,6 +1571,12 @@
             }
         ],  
         "versions": [
+            {
+                "label": "1.6",
+                "gameVersion": "1.60",
+                "url": "https://mods.to/9U7h6a43a8a3ea419",
+                "changelog": "Compatiblity with ETS2 1.60 and ProMods Europe 2.83"
+            },
             {
                 "label": "1.5",
                 "gameVersion": "1.59",
