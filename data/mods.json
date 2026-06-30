@@ -1270,8 +1270,8 @@
     {
         "title": "Syria - a ProMods Addon",
         "category": "Maps",
-        "version": "1.0-1.59",
-        "gameVersion": "1.59",
+        "version": "1.0-1.60",
+        "gameVersion": "1.60",
         "image": "assets/localmod/syria/image1.webp",
         "description": "Expansion of ProMods Middle-East's Syria",
         "images": ["assets/localmod/syria/image1.webp", "assets/localmod/syria/image2.webp", "assets/localmod/syria/image3.webp"],
@@ -1286,6 +1286,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "1.0-1.60",
+                "gameVersion": "1.60",
+                "url": "https://mods.to/omo26a43ad0926c83",
+                "changelog": "Compatiblity with ETS2 1.60, ProMods Europe 2.83 and ProMods Middle-East 2.83"
+            },
             {
                 "label": "1.0-1.59",
                 "gameVersion": "1.59",
