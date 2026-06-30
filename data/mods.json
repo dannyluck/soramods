@@ -1370,8 +1370,8 @@
     {
         "title": "Northern Cyprus Addon",
         "category": "Maps",
-        "version": "1.1-1.59",
-        "gameVersion": "1.59",
+        "version": "1.1-1.60",
+        "gameVersion": "1.60",
         "image": "assets/localmod/cyprus/image1.webp",
         "description": "This mod adds Northern Cyprus to Promods.",
         "images": ["assets/localmod/cyprus/image1.webp", "assets/localmod/cyprus/image2.webp", "assets/localmod/cyprus/image3.webp"],
@@ -1382,6 +1382,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "1.1-1.60",
+                "gameVersion": "1.60",
+                "url": "https://mods.to/ogiB6a43b773d3277",
+                "changelog": "Compatiblity with ETS2 1.60 and ProMods Europe 2.83"
+            },
             {
                 "label": "1.1-1.59",
                 "gameVersion": "1.59",
