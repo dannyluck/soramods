@@ -1007,15 +1007,21 @@
     {
         "title": "Gukovo map",
         "category": "Maps",
-        "version": "N/A",
-        "gameVersion": "N/A",
-        "image": "",
-        "description": "",
-        "images": [],
+        "version": "1.2.2-1.60",
+        "gameVersion": "1.60",
+        "image": "assets/localmod/gukovo/image1.webp",
+        "description": "Addition to the map Southern Region 13.1 (Gukovo, Zverevo, Zamchalovo village and Uglerodovsky villages)",
+        "images": ["assets/localmod/gukovo/image1.webp", "assets/localmod/gukovo/image2.webp", "assets/localmod/gukovo/image3.webp"],
         "versions": [
             {
-                "label": "N/A",
-                "gameVersion": "N/A",
+                "label": "1.2.2-1.60",
+                "gameVersion": "1.60",
+                "url": "https://mods.to/jhvh6a43c9733e1dd",
+                "changelog": "Compatiblity with ETS2 1.60"
+            },
+            {
+                "label": "pre-1.60",
+                "gameVersion": "pre-1.60",
                 "url": "https://truckymods.io/euro-truck-simulator-2/maps/gukovo-map"
             }
         ]
