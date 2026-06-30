@@ -2,19 +2,21 @@
     {
         "title": "Kirov Map - Northern Open Spaces RC",
         "category": "Connectors",
-        "version": "1.10",
-        "gameVersion": "1.58",
-        "image": "",
-        "description": "",
-        "images": [],
+        "version": "1.11",
+        "gameVersion": "1.60",
+        "image": "assets/localmod/kirovnos/image1.webp",
+        "description": "RC for Northern Open Spaces and Kirov Map",
+        "images": ["assets/localmod/kirovnos/image1.webp", "assets/localmod/kirovnos/image2.webp", "assets/localmod/kirovnos/image3.webp"],
         "versions": [
             {
-                "label": "1.59",
-                "url": "https://soramods.pl/download/kirov-northern-spaces"
+                "label": "1.11",
+                "gameVersion": "1.60",
+                "url": "https://mods.to/svZw6a43d15e29179"
             },
             {
-                "label": "pre-1.59",
-                "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/russian-open-spaces-kirov-map-rc"
+                "label": "pre-1.60",
+                "gameVersion": "pre-1.60",
+                "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/kirov-map-northern-open-spaces-rc"
             }
         ]
     },
