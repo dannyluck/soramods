@@ -1673,5 +1673,28 @@
                 "changelog": "Compatiblity with ETS2 1.60 and ProMods Europe 2.83"
             }
         ]
+    },
+    {
+        "title": "Isle of Colonsay",
+        "category": "Maps",
+        "version": "2.0-1.60",
+        "gameVersion": "1.60",
+        "image": "assets/localmod/colonsay/image1.webp",
+        "description": "Colonsay is an island in the Inner Hebrides of Scotland, located north of Islay and south of Mull<br>I've received permissions from Edward Elgar (original creator) to support this mod",
+        "images": ["assets/localmod/colonsay/image1.webp", "assets/localmod/colonsay/image2.webp", "assets/localmod/colonsay/image3.webp"],
+        "dependencies": [
+            {
+                "title": "ProMods Europe",
+                "url": "https://promods.net/setup.php?game=ets"
+            }
+        ],
+        "versions": [
+            {
+                "label": "2.0-1.60",
+                "gameVersion": "1.60",
+                "url": "https://mods.to/GIe76a43a3d8cb760",
+                "changelog": "Compatiblity with ETS2 1.60 and ProMods Europe 2.83"
+            }
+        ]
     }
 ]
