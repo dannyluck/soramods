@@ -819,8 +819,8 @@
     {
         "title": "Northern Open Spaces",
         "category": "Maps",
-        "version": "13.10",
-        "gameVersion": "1.59",
+        "version": "13.11",
+        "gameVersion": "1.60",
         "image": "assets/localmod/nos/image1.webp",
         "description": "Cropped version of ROS made to work with other RU mods.",
         "images": ["assets/localmod/nos/image1.webp", "assets/localmod/nos/image2.webp", "assets/localmod/nos/image3.webp"],
@@ -831,6 +831,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "13.11",
+                "gameVersion": "1.60",
+                "url": "https://mods.to/KYWo6a439a0e4ad2b",
+                "changelog": "Compatiblity with ETS2 1.60 and RusMap 2.58"
+            },
             {
                 "label": "13.10",
                 "gameVersion": "1.59",
