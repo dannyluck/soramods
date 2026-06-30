@@ -1673,8 +1673,8 @@
     {
         "title": "XmaoMap - Northern Open Spaces Connector",
         "category": "Connectors",
-        "version": "1.0",
-        "gameVersion": "1.59",
+        "version": "1.1",
+        "gameVersion": "1.60",
         "image": "assets/localmod/xmaorc/image1.webp",
         "description": "Connects XmaoMap with Northern Open Spaces",
         "images": ["assets/localmod/xmaorc/image1.webp", "assets/localmod/xmaorc/image2.webp", "assets/localmod/xmaorc/image3.webp"],
@@ -1689,6 +1689,13 @@
             }
         ],  
         "versions": [
+            {
+                "label": "1.1",
+                "gameVersion": "1.60",
+                "url": "https://mods.to/6mxk6a43d43c8929f",
+                "changelog": "Compatiblity with ETS2 1.60 and Northern Open Spaces 13.11"
+                
+            },
             {
                 "label": "1.0",
                 "gameVersion": "1.59",
