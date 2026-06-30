@@ -1336,8 +1336,8 @@
     {
         "title": "Großwilfersdorf Map Add-on for Promods",
         "category": "Maps",
-        "version": "1.2-1.59",
-        "gameVersion": "1.59",
+        "version": "1.2-1.60",
+        "gameVersion": "1.60",
         "image": "assets/localmod/grosswilfersdorf/image1.webp",
         "description": "Adds the little city of Großwilfersdorf near the AT-HU Border",
         "images": ["assets/localmod/grosswilfersdorf/image1.webp", "assets/localmod/grosswilfersdorf/image2.webp", "assets/localmod/grosswilfersdorf/image3.webp"],
@@ -1348,6 +1348,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "1.2-1.60",
+                "gameVersion": "1.60",
+                "url": "https://mods.to/d8hq6a43b2c7e6018",
+                "changelog": "Compatiblity with ETS2 1.60 and ProMods Europe 2.83"
+            },
             {
                 "label": "1.2-1.59",
                 "gameVersion": "1.59",
