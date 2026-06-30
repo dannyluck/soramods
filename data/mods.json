@@ -763,12 +763,18 @@
     {
         "title": "West Africa",
         "category": "Maps",
-        "version": "0.03-1.59",
-        "gameVersion": "1.59",
+        "version": "0.03-1.60",
+        "gameVersion": "1.60",
         "image": "assets/localmod/west_africa/image3.webp",
         "description": "The map contains small portion of Ghana, Mauritania and Equatorial Guinea.",
         "images": ["assets/localmod/west_africa/image3.webp", "assets/localmod/west_africa/image2.webp", "assets/localmod/west_africa/image1.webp"],
         "versions": [
+            {
+                "label": "0.03-1.60",
+                "gameVersion": "1.60",
+                "url": "https://mods.to/KZoL6a43953dd86a5",
+                "changelog": "Compatiblity with ETS2 1.60"
+            },
             {
                 "label": "0.03-1.59",
                 "gameVersion": "1.59",
