@@ -791,12 +791,18 @@
     {
         "title": "Antarctica Map",
         "category": "Maps",
-        "version": "0.8-1.59",
-        "gameVersion": "1.59",
+        "version": "0.8-1.60",
+        "gameVersion": "1.60",
         "image": "assets/localmod/antarctica/image1.webp",
         "description": "The map currently is based around the Ross Ice Shelf at the bottom of Antarctica.",
         "images": ["assets/localmod/antarctica/image1.webp", "assets/localmod/antarctica/image2.webp", "assets/localmod/antarctica/image3.webp"],
         "versions": [
+            {
+                "label": "0.8-1.60",
+                "gameVersion": "1.60",
+                "url": "https://mods.to/Pne76a439798aae6c",
+                "changelog": "Compatiblity with ETS2 1.60"
+            },
             {
                 "label": "0.8-1.59",
                 "gameVersion": "1.59",
