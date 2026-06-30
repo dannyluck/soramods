@@ -1173,15 +1173,21 @@
     {
         "title": "Projekt Česko - Slovensko+ RC",
         "category": "Connectors",
-        "version": "N/A",
-        "gameVersion": "N/A",
-        "image": "",
-        "description": "",
-        "images": [],
+        "version": "1.4",
+        "gameVersion": "1.60",
+        "image": "assets/localmod/ceskopm/image3.webp",
+        "description": "Connects and merges Projekt Česko with Slovensko+",
+        "images": ["assets/localmod/ceskopm/image3.webp", "assets/localmod/ceskopm/image1.webp", "assets/localmod/ceskopm/image2.webp"],
         "versions": [
             {
-                "label": "N/A",
-                "gameVersion": "N/A",
+                "label": "1.4",
+                "gameVersion": "1.60",
+                "url": "https://mods.to/sTBc6a43dc8c57ed1",
+                "changelog": "Compatiblity with ETS2 1.60 and Slovensko+ 4.6"
+            },
+            {
+                "label": "pre-1.60",
+                "gameVersion": "pre-1.60",
                 "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/projekt-cesko-slovensko-rc-131236"
             }
         ]
