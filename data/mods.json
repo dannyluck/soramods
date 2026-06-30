@@ -1526,8 +1526,8 @@
     {
         "title": "Sinegorye Add-on",
         "category": "Maps",
-        "version": "1.0-1.59",
-        "gameVersion": "1.59",
+        "version": "1.0-1.60",
+        "gameVersion": "1.60",
         "image": "assets/localmod/sinegorye/image1.webp",
         "description": "This mod adds the village of Sinegorye",
         "images": ["assets/localmod/sinegorye/image1.webp", "assets/localmod/sinegorye/image2.webp", "assets/localmod/sinegorye/image3.webp"],
@@ -1538,6 +1538,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "1.0-1.60",
+                "gameVersion": "1.60",
+                "url": "https://mods.to/RRiY6a44318dbf21e",
+                "changelog": "Compatiblity with ETS2 1.60 and Off the Grid - Russia 3.6"
+            },
             {
                 "label": "1.0-1.59",
                 "gameVersion": "1.59",
