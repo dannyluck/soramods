@@ -1650,5 +1650,28 @@
                 "changelog": "Compatiblity with ETS2 1.60"
             }
         ]
+    },
+    {
+        "title": "Archis ARMENIA",
+        "category": "Maps",
+        "version": "1.0-1.60",
+        "gameVersion": "1.60",
+        "image": "assets/localmod/archisarmenia/image1.webp",
+        "description": "Archis is a municipality located in the Tavush Province of Armenia.<br>I've received permissions from Edward Elgar (original creator) to support this mod.",
+        "images": ["assets/localmod/archisarmenia/image1.webp", "assets/localmod/archisarmenia/image2.webp", "assets/localmod/archisarmenia/image3.webp"],
+        "dependencies": [
+            {
+                "title": "ProMods Europe",
+                "url": "https://promods.net/setup.php?game=ets"
+            }
+        ],
+        "versions": [
+            {
+                "label": "1.0-1.60",
+                "gameVersion": "1.60",
+                "url": "https://mods.to/gsRg6a439fa67d35d",
+                "changelog": "Compatiblity with ETS2 1.60 and ProMods Europe 2.83"
+            }
+        ]
     }
 ]
