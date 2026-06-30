@@ -1101,8 +1101,8 @@
     {
         "title": "Bear Island",
         "category": "Maps",
-        "version": "1.0.1.59",
-        "gameVersion": "1.59",
+        "version": "1.0-1.60",
+        "gameVersion": "1.60",
         "image": "assets/localmod/bimap/image1.webp",
         "description": "This map adds 1 city on bear island in Norway",
         "images": ["assets/localmod/bimap/image1.webp", "assets/localmod/bimap/image2.webp", "assets/localmod/bimap/image3.webp"],
@@ -1113,6 +1113,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "1.0-1.60",
+                "gameVersion": "1.60",
+                "url": "https://mods.to/Y5BL6a43a4f84db81",
+                "changelog": "Compatiblity with ETS2 1.60 and ProMods Europe 2.83"
+            },
             {
                 "label": "1.0-1.59",
                 "gameVersion": "1.59",
