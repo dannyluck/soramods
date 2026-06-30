@@ -1402,12 +1402,18 @@
     {
         "title": "Project Comoros",
         "category": "Maps",
-        "version": "1.0-1.59",
-        "gameVersion": "1.59",
+        "version": "1.0-1.60",
+        "gameVersion": "1.60",
         "image": "assets/localmod/projectcomoros/image1.webp",
         "description": "Explore the beautiful Indian Ocean island, Comoros.",
         "images": ["assets/localmod/projectcomoros/image1.webp", "assets/localmod/projectcomoros/image2.webp", "assets/localmod/projectcomoros/image3.webp"],
         "versions": [
+            {
+                "label": "1.0-1.60",
+                "gameVersion": "1.60",
+                "url": "https://mods.to/LsER6a43ae7019d28",
+                "changelog": "Compatiblity with ETS2 1.60"
+            },
             {
                 "label": "1.0-1.59",
                 "gameVersion": "1.59",
