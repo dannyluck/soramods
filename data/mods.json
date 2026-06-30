@@ -1650,7 +1650,7 @@
             {
                 "label": "1.60",
                 "gameVersion": "1.60",
-                "url": "https://mods.to/3g8A6a43e9f0c5b7d",
+                "url": "https://mods.to/nrY06a43fbda04944",
                 "changelog": "<br>Compatiblity with ETS2 1.60, ProMods Europe 2.83, ProMods Middle-East 2.83, RusMap 2.59 and Roextended 5.2<br>Fixed company issues"
             },
             {
@@ -1854,6 +1854,38 @@
                 "gameVersion": "1.60",
                 "url": "https://mods.to/3Q5g6a43d8e7f2c9",
                 "changelog": "First publish of the mod"
+            }
+        ]
+    },
+    {
+        "title": "Carpathian Addon - Ukraine Expansion - Roextended Connector",
+        "category": "Connectors",
+        "version": "1.60",
+        "gameVersion": "1.60",
+        "image": "assets/localmod/roexrc/image2.webp",
+        "description": "<strong>Carpathian Addon - Ukraine Expansion - Roextended Connector</strong><br><br>To run this modification, you need Going East!, Scandinavia, Vive la France!, Italia, Beyond the Baltic Sea, Road to the Black Sea, Iberia, West Balkans, Greece and Nordic Horizons.<br><br>This fix has been created for the combination of ProMods + ProMods Middle-East Add-On 2.81, RusMap 2.58 / RusMap 2.56, Roextended 5.0, Carpathian Addon 0.5 (+FIX) and Ukraine Expansion 0.13 (+FIX) (compatible with Poland Rebuilding only if using hi sora's road connection) only and should have high priority in the Mod manager.<br><br>This mod does NOT include any models, textures, assets from Roextended files. This connector requires ProMods, Roextended Ukraine Expansion and Carpathian Addon to work properly. Without any of those mods, this mod will not work. ProMods, Roextended, Ukraine Expansion and Carpathian Addon are REQUIRED as a dependency for this.",
+        "images": ["assets/localmod/roexrc/image1.webp", "assets/localmod/carpathian/image1.webp", "assets/localmod/ukrainefix/image1.webp"],
+        "dependencies": [
+            {
+                "title": "Ukraine Expansion FIX",
+                "url": "https://soramods.pl/mods.html?Ukraine+expansion+FIX"
+            },
+            {
+                "title": "Carpathian Addon FIX",
+                "url": "https://soramods.pl/mods.html?Carpathian+Addon+FIX"
+            }
+        ],
+        "versions": [
+            {
+                "label": "1.60",
+                "gameVersion": "1.60",
+                "url": "https://mods.to/qHe76a440404ae060",
+                "changelog": "Compatiblity with ETS2 1.60, ProMods Europe 2.83, RusMap 2.58 and Roextended 5.2"
+            },
+            {
+                "label": "pre-1.60",
+                "gameVersion": "pre-1.60",
+                "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/carpathian-addon-ukraine-expansion-roextended-connector-880092"
             }
         ]
     }
