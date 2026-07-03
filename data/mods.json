@@ -539,8 +539,8 @@
     {
         "title": "Off the Grid Russia - Northern Open Spaces Connector",
         "category": "Connectors",
-        "version": "1.6",
-        "gameVersion": "1.59",
+        "version": "1.7",
+        "gameVersion": "1.60",
         "image": "assets/localmod/otgrnos/image1.webp",
         "description": "Connected Levinskiye Peski (OTGR) with Novi Urengoj (NOS)",
         "images": ["assets/localmod/otgrnos/image1.webp", "assets/localmod/otgrnos/image2.webp", "assets/localmod/otgrnos/image3.webp"],
@@ -555,6 +555,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "1.7",
+                "gameVersion": "1.60",
+                "url": "https://mods.to/dTJc6a47f4d3235e5",
+                "changelog": "Compatiblity with ETS2 1.60, Off the Grid Russia 3.6 and Northern Open Spaces 13.11"
+            },
             {
                 "label": "1.6",
                 "gameVersion": "1.59",
@@ -896,7 +902,7 @@
         "version": "1.5",
         "gameVersion": "1.60",
         "image": "assets/localmod/sibirnos/image2.webp",
-        "description": "Connects Ural Map, Kirov Map, Sibir Map with Northern Open Spaces",
+        "description": "Connects Ural Map, Kirov Map, Sibir Map and XmaoMap with Northern Open Spaces",
         "images": ["assets/localmod/sibirnos/image2.webp", "assets/localmod/kirovnos/image1.webp", "assets/localmod/uralnos/image2.webp"],
         "versions": [
             {
@@ -1026,6 +1032,12 @@
         "image": "assets/localmod/gukovo/image1.webp",
         "description": "Addition to the map Southern Region 13.1 (Gukovo, Zverevo, Zamchalovo village and Uglerodovsky villages)",
         "images": ["assets/localmod/gukovo/image1.webp", "assets/localmod/gukovo/image2.webp", "assets/localmod/gukovo/image3.webp"],
+        "dependencies": [
+            {
+                "title": "Southern Region",
+                "url": "https://modsfire.com/Dvo5R7Czdj38NFK"
+            }
+        ],
         "versions": [
             {
                 "label": "1.2.2-1.60",
