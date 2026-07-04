@@ -1040,6 +1040,12 @@
         ],
         "versions": [
             {
+                "label": "1.2.2-1.60_fix",
+                "gameVersion": "1.59",
+                "url": "https://mods.to/UML86a495c5c9c00e",
+                "changelog": "Fixed a broken road for the Donbass version"
+            },
+            {
                 "label": "1.2.2-1.60",
                 "gameVersion": "1.60",
                 "url": "https://mods.to/jhvh6a43c9733e1dd",
@@ -1107,17 +1113,33 @@
         ]
     },
     {
-        "title": "El Enclaves - RIW RC",
+        "title": "El Enclaves - RIW Connector",
         "category": "Connectors",
-        "version": "N/A",
-        "gameVersion": "N/A",
-        "image": "",
-        "description": "",
-        "images": [],
+        "version": "1.4",
+        "gameVersion": "1.60",
+        "image": "https://placehold.co/600x400?text=No+Image",
+        "description": "Connects and merges El Enclaves with RIW",
+        "images": ["https://placehold.co/600x400?text=No+Image"],
+        "dependencies": [
+            {
+                "title": "El Enclaves",
+                "url": "https://truckymods.io/euro-truck-simulator-2/maps/el-enclaves-promods-addon-146"
+            },
+            {
+                "title": "Road into Wilderness",
+                "url": "https://truckymods.io/euro-truck-simulator-2/maps/road-into-wilderness"
+            }
+        ],
         "versions": [
             {
-                "label": "N/A",
-                "gameVersion": "N/A",
+                "label": "1.4",
+                "gameVersion": "1.60",
+                "url": "https://mods.to/Qw8c6a495aae30da8",
+                "changelog": "Compatiblity with ETS2 1.60 and Road into Wilderness 2.3"
+            },
+            {
+                "label": "pre-1.60",
+                "gameVersion": "pre-1.60",
                 "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/el-enclaves-riw-rc-496682"
             }
         ]
@@ -1910,6 +1932,42 @@
                 "label": "pre-1.60",
                 "gameVersion": "pre-1.60",
                 "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/carpathian-addon-ukraine-expansion-roextended-connector-880092"
+            }
+        ]
+    },
+    {
+        "title": "Egyptian-Libyan Gateway",
+        "category": "Maps",
+        "version": "1.5",
+        "gameVersion": "1.60",
+        "image": "https://placehold.co/600x400?text=No+Image",
+        "description": "This mod significantly expands the road network in North Africa by adding new cities and delivery opportunities in Libya and Egypt. Explore new routes and extend your trucking adventures across the Mediterranean.",
+        "images": ["https://placehold.co/600x400?text=No+Image"],
+        "dependencies": [
+            {
+                "title": "ProMods Europe",
+                "url": "https://promods.net/setup.php?game=ets"
+            },
+            {
+                "title": "ProMods Middle-East",
+                "url": "https://promods.net/setup.php?game=me"
+            },
+            {
+                "title": "Beyond",
+                "url": "https://terramaps.net/download/view.php?game=beyondets2"
+            }
+        ],
+        "versions": [
+            {
+                "label": "1.5",
+                "gameVersion": "1.60",
+                "url": "https://mods.to/6G1V6a495b564b15d",
+                "changelog": "Compatiblity with ETS2 1.60, ProMods Europe 2.83, ProMods Middle-East 2.83 and Beyond"
+            },
+            {
+                "label": "1.4",
+                "gameVersion": "1.59",
+                "url": "https://truckymods.io/euro-truck-simulator-2/maps/egyptian-libyan-gateway-843003"
             }
         ]
     }
