@@ -159,7 +159,7 @@
     {
         "title": "ProMods - RusMap - Poland Rebuilding Connector",
         "category": "Connectors",
-        "version": "1.10",
+        "version": "1.11",
         "gameVersion": "1.60",
         "image": "assets/localmod/pmrmpr/image1.webp",
         "description": "Adapts RusMap's PM - RM road connection to work with Poland Rebuilding",
@@ -183,6 +183,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "1.11",
+                "gameVersion": "1.60",
+                "url": "https://mods.to/4yGh6a5d4b6096d1b",
+                "changelog": "Compatiblity with Poland Rebuilding 3.0"
+            },
             {
                 "label": "1.10",
                 "gameVersion": "1.60",
@@ -401,22 +407,6 @@
                 "label": "1.5",
                 "gameVersion": "1.57",
                 "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/southeast-asia-beyond-rc"
-            }
-        ]
-    },
-    {
-        "title": "Iberia Map RW FIX",
-        "category": "Map Patches",
-        "version": "N/A",
-        "gameVersion": "N/A",
-        "image": "",
-        "description": "",
-        "images": [],
-        "versions": [
-            {
-                "label": "N/A",
-                "gameVersion": "N/A",
-                "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/iberia-map-rw-fix"
             }
         ]
     },
