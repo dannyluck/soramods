@@ -1966,5 +1966,32 @@
                 "url": "https://truckymods.io/euro-truck-simulator-2/maps/egyptian-libyan-gateway-843003"
             }
         ]
+    },
+    {
+        "title": "ProMods - More Cities Spain Connector",
+        "category": "Connectors",
+        "version": "1.0",
+        "gameVersion": "1.60",
+        "image": "assets/localmod/spainconnector/image1.webp",
+        "description": "Connects ProMods with More Cities Spain",
+        "images": ["assets/localmod/spainconnector/image1.webp", "assets/localmod/spainconnector/image2.webp", "assets/localmod/spainconnector/image3.webp"],
+        "dependencies": [
+            {
+                "title": "ProMods Europe",
+                "url": "https://promods.net/setup.php?game=ets"
+            },
+            {
+                "title": "More Cities Spain",
+                "url": "https://www.nachoriosmods.es/mods/more-cities-spain"
+            }
+        ],
+        "versions": [
+            {
+                "label": "1.0",
+                "gameVersion": "1.60",
+                "url": "https://mods.to/We9X6a61f9f3e7bb2",
+                "changelog": "First publish of the mod"
+            }
+        ]
     }
 ]
