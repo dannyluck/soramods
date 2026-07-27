@@ -740,6 +740,12 @@
         ],
         "versions": [
             {
+                "label": "1.6.2-1.60.1",
+                "gameVersion": "1.60",
+                "url": "https://mods.to/Ypli6a67a5e9b43b2",
+                "changelog": "Compatibility with Poland Rebuilding 3.0 (some areas are currently missing, they will be added later)"
+            },
+            {
                 "label": "1.6.2-1.60",
                 "gameVersion": "1.60",
                 "url": "https://mods.to/Aarz6a426f9111dac",
