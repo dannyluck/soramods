@@ -3,13 +3,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>soramods.pl</title>
-<meta name="description" content="Contact Sora about mods, support and truck simulator projects.">
+<title>Contact — soramods</title>
+<meta name="description" content="Contact hi sora about soramods projects, support, compatibility questions and bug reports.">
 <meta name="theme-color" content="#16181c">
-<meta property="og:title" content="Contact — SoraMods">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:title" content="Contact — soramods">
 <meta property="og:description" content="Contact Sora about mods, support and truck simulator projects.">
 <meta property="og:url" content="https://soramods.pl/contact/">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="soramods">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="/site.webmanifest">
 <link rel="canonical" href="https://soramods.pl/contact/">
 <script src="https://cdn.tailwindcss.com"></script>
 <script src="/assets/js/tailwind-config.js"></script>
@@ -21,25 +25,16 @@
 <body class="text-gray-300 min-h-screen relative overflow-x-hidden">
 <div id="bg-stack"><canvas id="bg-mesh"></canvas></div><div id="glass-overlay"></div>
 <nav class="glass-nav sticky top-0 z-40 px-4 md:px-8 flex items-center justify-between md:justify-start gap-2" aria-label="Main navigation">
-  <a class="wordmark py-4 pr-4 md:pr-6 md:border-r border-white/5 flex items-center" href="/" aria-label="SoraMods homepage">
-    <span class="text-accent">Sora</span><span class="text-white">Mods</span>
-  </a>
-  <button class="menu-toggle md:hidden" type="button" aria-controls="mobile-menu" aria-expanded="false" aria-label="Open navigation">
-    <span></span><span></span><span></span>
-  </button>
+  <a class="wordmark py-4 pr-4 md:pr-6 md:border-r border-white/5 flex items-center" href="/" aria-label="soramods homepage"><span class="text-accent">Sora</span><span class="text-white">Mods</span></a>
+  <button class="menu-toggle md:hidden" type="button" aria-controls="mobile-menu" aria-expanded="false" aria-label="Open navigation"><span></span><span></span><span></span></button>
   <ul class="hidden md:flex flex-1">
     <li><a href="/" class="nav-link block px-5 py-5 text-sm tracking-widest uppercase">Homepage</a></li>
     <li><a href="/mods/" class="nav-link block px-5 py-5 text-sm tracking-widest uppercase">My Mods</a></li>
     <li><a href="/combo/" class="nav-link block px-5 py-5 text-sm tracking-widest uppercase">Combo</a></li>
-    <li><a href="/contact/" class="nav-link block px-5 py-5 text-sm tracking-widest uppercase">Contact</a></li>
     <li><a href="/otherwebsites/" class="nav-link block px-5 py-5 text-sm tracking-widest uppercase">Other websites</a></li>
   </ul>
   <div id="mobile-menu" class="mobile-menu md:hidden" hidden>
-    <a href="/" class="mobile-nav-link">Homepage</a>
-    <a href="/mods/" class="mobile-nav-link">My Mods</a>
-    <a href="/combo/" class="mobile-nav-link">Combo</a>
-    <a href="/contact/" class="mobile-nav-link">Contact</a>
-    <a href="/otherwebsites/" class="mobile-nav-link">Other websites</a>
+    <a href="/" class="mobile-nav-link">Homepage</a><a href="/mods/" class="mobile-nav-link">My Mods</a><a href="/combo/" class="mobile-nav-link">Combo</a><a href="/otherwebsites/" class="mobile-nav-link">Other websites</a>
   </div>
 </nav>
 <div id="content" class="relative z-10">
@@ -84,5 +79,22 @@
   </aside>
 </main>
 </div>
+<footer class="site-footer relative z-10">
+  <div class="site-footer-inner">
+    <div>
+      <a class="footer-wordmark" href="/"><span class="text-accent">Sora</span><span class="text-white">Mods</span></a>
+      <p>Independent simulator mods, map projects, fixes and load-order resources by hi sora.</p>
+    </div>
+    <nav class="footer-links" aria-label="Footer navigation">
+      <a href="/about/">About</a>
+      <a href="/faq/">FAQ</a>
+      <a href="/contact/">Contact</a>
+      <a href="/privacy/">Privacy</a>
+      <a href="/cookies/">Cookies</a>
+      <a href="/terms/">Terms</a>
+    </nav>
+    <p class="footer-copy">© <span data-current-year></span> soramods. Euro Truck Simulator 2 and related names are trademarks of their respective owners.</p>
+  </div>
+</footer>
 <script src="/assets/js/app.js" defer></script><script src="/assets/js/background.js" defer></script><script src="/assets/js/contact.js" defer></script>
 </body></html>
