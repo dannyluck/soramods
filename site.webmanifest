@@ -1,1 +1,1 @@
-{"name":"SoraMods","short_name":"SoraMods","start_url":"/","display":"standalone","background_color":"#16181c","theme_color":"#16181c","description":"ETS2 maps, fixes and simulator mods by hi sora."}
+{"name":"soramods","short_name":"soramods","start_url":"/","display":"standalone","background_color":"#16181c","theme_color":"#16181c","description":"ETS2 maps, fixes and simulator mods by hi sora.","icons":[{"src":"/assets/images/project-2.webp","sizes":"any","type":"image/webp","purpose":"any maskable"}]}
