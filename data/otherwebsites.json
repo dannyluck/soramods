@@ -1,0 +1,172 @@
+[
+  {
+    "name": "TruckyMods.io",
+    "url": "https://truckymods.io/",
+    "icon": "/assets/icons/truckymods.webp",
+    "description": "A popular platform for Euro Truck Simulator 2 and American Truck Simulator mods.",
+    "category": "Hosting & Community"
+  },
+  {
+    "name": "SCS Software Blog",
+    "url": "https://blog.scssoft.com/",
+    "icon": "/assets/icons/scs.webp",
+    "description": "Official news and updates from the developers of ETS2 and ATS.",
+    "category": "Blogs"
+  },
+  {
+    "name": "RUModding Blogspot",
+    "url": "https://rumodding.blogspot.com/2025/09/project-russia-01.html",
+    "icon": "/assets/icons/blogger.webp",
+    "description": "Development blog for the Project Russia map project and associated Russian modding news.",
+    "category": "Blogs"
+  },
+  {
+    "name": "Pejindo Blogspot",
+    "url": "https://pejindo.blogspot.com/",
+    "icon": "/assets/icons/pejindo.webp",
+    "description": "Development blog for SeptianMR's map projects and modding news.",
+    "category": "Blogs"
+  },
+  {
+    "name": "ProMods Blog",
+    "url": "https://blog.promods.net/",
+    "icon": "/assets/icons/promods.webp",
+    "description": "Official updates and development news from the ProMods team.",
+    "category": "Blogs"
+  },
+  {
+    "name": "ProMods",
+    "url": "https://www.promods.net/",
+    "icon": "/assets/icons/promods.webp",
+    "description": "The leading community-made map expansion for Euro Truck Simulator 2.",
+    "category": "Forums"
+  },
+  {
+    "name": "SCS Software Forum",
+    "url": "https://forum.scssoft.com/",
+    "icon": "/assets/icons/scs.webp",
+    "description": "The official discussion board for Euro Truck Simulator 2 and American Truck Simulator news and modding.",
+    "category": "Forums"
+  },
+  {
+    "name": "truck-sim.club",
+    "url": "https://truck-sim.club/",
+    "icon": "/assets/icons/trucksimclub.webp",
+    "description": "A major Russian community forum dedicated to truck simulators and mod development.",
+    "category": "Forums"
+  },
+  {
+    "name": "RoExtended Forum",
+    "url": "https://roextended.ro/forum/",
+    "icon": "/assets/icons/roextended.webp",
+    "description": "The official community hub for the Romania Extended map project and associated mods.",
+    "category": "Forums"
+  },
+  {
+    "name": "TerraMaps",
+    "url": "https://terramaps.net/",
+    "icon": "/assets/icons/terramaps.webp",
+    "description": "Map expansions adding regions outside of Europe and a dedicated community forum for ETS2 and ATS.",
+    "category": "Forums"
+  },
+  {
+    "name": "LyonziLeonid5's Workshop",
+    "url": "https://lyonzyileonid5.github.io/",
+    "icon": "/assets/icons/leonid.webp",
+    "description": "A collection of high-quality map projects and community mods.",
+    "category": "Hosting & Community"
+  },
+  {
+    "name": "Aduskaaa's workshop",
+    "url": "https://aduskaaa.github.io/aduskaaa",
+    "icon": "/assets/icons/fer.webp",
+    "description": "A showcase of maps, fixes, and personal modding projects by Aduskaaa.",
+    "category": "Hosting & Community"
+  },
+  {
+    "name": "leobmods.net",
+    "url": "https://www.leobmods.net/",
+    "icon": "/assets/images/project-3.webp",
+    "description": "A hub for various community modifications and useful modding resources.",
+    "category": "Hosting & Community"
+  },
+  {
+    "name": "Kieqw Mods",
+    "url": "https://www.kieqw.online/",
+    "icon": "/assets/icons/kieqw.webp",
+    "description": "Modern website featuring map updates and personal modding projects by Kieqw.",
+    "category": "Hosting & Community"
+  },
+  {
+    "name": "Poland Rebuilding",
+    "url": "https://polandrebuilding.com/",
+    "icon": "/assets/icons/pr.webp",
+    "description": "The official website for the Poland Rebuilding map project.",
+    "category": "Hosting & Community"
+  },
+  {
+    "name": "Najito's Mods",
+    "url": "https://www.nachoriosmods.es/",
+    "icon": "/assets/icons/najito.webp",
+    "description": "A collection of various mods and map projects by Najito.",
+    "category": "Hosting & Community"
+  },
+  {
+    "name": "VKontakte mod groups",
+    "url": "#",
+    "icon": "/assets/icons/vk.webp",
+    "description": "A collection of Russian communities hosting exclusive ETS2/ATS mods and map projects.",
+    "category": "Hosting & Community",
+    "isModal": true,
+    "links": [
+      {
+        "title": "SibirMap",
+        "url": "https://vk.com/sibirmap"
+      },
+      {
+        "title": "Southeast Asia",
+        "url": "https://vk.com/seasiamap"
+      },
+      {
+        "title": "ManulPallasCat Workshop",
+        "url": "https://vk.com/ets2chernozemye"
+      },
+      {
+        "title": "NNMap",
+        "url": "https://vk.com/nnmap"
+      },
+      {
+        "title": "Kirov Map",
+        "url": "https://vk.com/ets2_kirov"
+      },
+      {
+        "title": "RusMap VK",
+        "url": "https://vk.com/rus_map_ets2"
+      },
+      {
+        "title": "Altai Map",
+        "url": "https://vk.com/altai_map"
+      },
+      {
+        "title": "Southern Region",
+        "url": "https://vk.com/srmap_ets2"
+      },
+      {
+        "title": "VolgaMap",
+        "url": "https://vk.com/volgamap"
+      },
+      {
+        "title": "Russian Federation Extended",
+        "url": "https://vk.com/rfexets2"
+      },
+      {
+        "title": "M12 Vostok",
+        "url": "https://vk.com/club224624815"
+      },
+      {
+        "title": "Amur Map",
+        "url": "https://vk.com/amurskayakvartira"
+      }
+    ]
+  }
+]

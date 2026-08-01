@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>soramods.pl</title>
+<meta name="description" content="Useful truck-simulator communities, blogs, forums and modding websites curated by Sora.">
+<meta name="theme-color" content="#16181c">
+<meta property="og:title" content="Other websites — SoraMods">
+<meta property="og:description" content="Useful truck-simulator communities, blogs, forums and modding websites curated by Sora.">
+<meta property="og:url" content="https://soramods.pl/otherwebsites/">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://soramods.pl/otherwebsites/">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="/assets/js/tailwind-config.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:ital,wght@0,400..700;1,400..700&family=Geist+Mono:wght@400..600&family=Instrument+Sans:ital,wght@0,500..700;1,500..700&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+<body class="text-gray-300 min-h-screen relative overflow-x-hidden">
+<div id="bg-stack"><canvas id="bg-mesh"></canvas></div><div id="glass-overlay"></div>
+<nav class="glass-nav sticky top-0 z-40 px-4 md:px-8 flex items-center justify-between md:justify-start gap-2" aria-label="Main navigation">
+  <a class="wordmark py-4 pr-4 md:pr-6 md:border-r border-white/5 flex items-center" href="/" aria-label="SoraMods homepage">
+    <span class="text-accent">Sora</span><span class="text-white">Mods</span>
+  </a>
+  <button class="menu-toggle md:hidden" type="button" aria-controls="mobile-menu" aria-expanded="false" aria-label="Open navigation">
+    <span></span><span></span><span></span>
+  </button>
+  <ul class="hidden md:flex flex-1">
+    <li><a href="/" class="nav-link block px-5 py-5 text-sm tracking-widest uppercase">Homepage</a></li>
+    <li><a href="/mods/" class="nav-link block px-5 py-5 text-sm tracking-widest uppercase">My Mods</a></li>
+    <li><a href="/combo/" class="nav-link block px-5 py-5 text-sm tracking-widest uppercase">Combo</a></li>
+    <li><a href="/contact/" class="nav-link block px-5 py-5 text-sm tracking-widest uppercase">Contact</a></li>
+    <li><a href="/otherwebsites/" class="nav-link block px-5 py-5 text-sm tracking-widest uppercase">Other websites</a></li>
+  </ul>
+  <div id="mobile-menu" class="mobile-menu md:hidden" hidden>
+    <a href="/" class="mobile-nav-link">Homepage</a>
+    <a href="/mods/" class="mobile-nav-link">My Mods</a>
+    <a href="/combo/" class="mobile-nav-link">Combo</a>
+    <a href="/contact/" class="mobile-nav-link">Contact</a>
+    <a href="/otherwebsites/" class="mobile-nav-link">Other websites</a>
+  </div>
+</nav>
+<div id="content" class="relative z-10">
+<main class="page-shell page-shell-wide">
+  <header class="page-header resources-header">
+    <div>
+      <h1 class="page-title reveal" style="--reveal-delay:140ms">Other cool websites</h1>
+      <p class="page-lead reveal" style="--reveal-delay:210ms">Useful communities, official sources and independent workshops from around the truck-simulator modding scene.</p>
+    </div>
+  </header>
+  <div id="websites-container" class="website-sections" aria-live="polite"></div>
+</main>
+</div>
+<div id="website-panel" class="modal-backdrop" hidden>
+  <section class="modal-card" role="dialog" aria-modal="true" aria-labelledby="panel-website-title">
+    <button id="modal-close" class="modal-close" type="button" aria-label="Close">×</button>
+    <p class="page-eyebrow">Collection</p><h2 id="panel-website-title"></h2><p id="panel-website-desc"></p><div id="panel-website-links" class="modal-links"></div>
+  </section>
+</div>
+<script src="/assets/js/app.js" defer></script><script src="/assets/js/background.js" defer></script><script src="/assets/js/other-websites.js" defer></script>
+</body></html>

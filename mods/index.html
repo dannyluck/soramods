@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>soramods.pl</title>
+<meta name="description" content="Browse map projects, fixes, patches and connectors made by hi sora for Euro Truck Simulator 2.">
+<meta name="theme-color" content="#18191c">
+<meta property="og:title" content="My Mods — SoraMods">
+<meta property="og:description" content="Map projects, fixes, patches and connectors for Euro Truck Simulator 2.">
+<meta property="og:url" content="https://soramods.pl/mods/">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://soramods.pl/mods/">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="/assets/js/tailwind-config.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:ital,wght@0,400..700;1,400..700&family=Geist+Mono:wght@400..600&family=Instrument+Sans:ital,wght@0,500..700;1,500..700&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+<body class="text-gray-300 min-h-screen relative overflow-x-hidden">
+<div id="bg-stack"><canvas id="bg-mesh"></canvas></div><div id="glass-overlay"></div>
+<nav class="glass-nav sticky top-0 z-40 px-4 md:px-8 flex items-center justify-between md:justify-start gap-2" aria-label="Main navigation">
+  <a class="wordmark py-4 pr-4 md:pr-6 md:border-r border-white/5 flex items-center" href="/" aria-label="SoraMods homepage"><span class="text-accent">Sora</span><span class="text-white">Mods</span></a>
+  <button class="menu-toggle md:hidden" type="button" aria-controls="mobile-menu" aria-expanded="false" aria-label="Open navigation"><span></span><span></span><span></span></button>
+  <ul class="hidden md:flex flex-1">
+    <li><a href="/" class="nav-link block px-5 py-5 text-sm tracking-widest uppercase">Homepage</a></li>
+    <li><a href="/mods/" class="nav-link block px-5 py-5 text-sm tracking-widest uppercase">My Mods</a></li>
+    <li><a href="/combo/" class="nav-link block px-5 py-5 text-sm tracking-widest uppercase">Combo</a></li>
+    <li><a href="/contact/" class="nav-link block px-5 py-5 text-sm tracking-widest uppercase">Contact</a></li>
+    <li><a href="/otherwebsites/" class="nav-link block px-5 py-5 text-sm tracking-widest uppercase">Other websites</a></li>
+  </ul>
+  <div id="mobile-menu" class="mobile-menu md:hidden" hidden>
+    <a href="/" class="mobile-nav-link">Homepage</a><a href="/mods/" class="mobile-nav-link">My Mods</a><a href="/combo/" class="mobile-nav-link">Combo</a><a href="/contact/" class="mobile-nav-link">Contact</a><a href="/otherwebsites/" class="mobile-nav-link">Other websites</a>
+  </div>
+</nav>
+
+<div id="content" class="relative z-10">
+<main class="page-shell page-shell-wide mods-shell">
+  <header class="page-header mods-header">
+    <div>
+<h1 class="page-title reveal" style="--reveal-delay:140ms">My mods</h1>
+      <p class="page-lead reveal" style="--reveal-delay:210ms">Map projects, compatibility fixes, patches and connectors made for Euro Truck Simulator 2.</p>
+    </div>
+  </header>
+
+  <section class="mods-toolbar glass-panel reveal" style="--reveal-delay:300ms" aria-label="Mod filters">
+    <label class="mods-search" for="mods-search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m16.5 16.5 4 4"></path></svg>
+      <input id="mods-search" type="search" autocomplete="off" placeholder="Search mods…">
+    </label>
+    <div id="mods-filters" class="mods-filters" aria-label="Categories"></div>
+  </section>
+
+  <div class="mods-results-bar reveal" style="--reveal-delay:340ms">
+    <p id="mods-result-count" role="status" aria-live="polite">Loading projects…</p>
+  </div>
+
+  <section id="mods-grid" class="mods-grid" aria-label="Mod list"></section>
+  <div id="mods-empty" class="mods-empty glass-panel" hidden>
+    <h2>No projects found</h2>
+    <p>Try another title or category.</p>
+  </div>
+</main>
+</div>
+
+<div id="mod-dialog" class="mod-dialog" hidden>
+  <button class="mod-dialog-backdrop" type="button" data-close-dialog aria-label="Close mod details"></button>
+  <article class="mod-dialog-card glass-panel" role="dialog" aria-modal="true" aria-labelledby="mod-dialog-title">
+    <button class="mod-dialog-close" type="button" data-close-dialog aria-label="Close mod details">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"></path></svg>
+    </button>
+    <div class="mod-gallery">
+      <div class="mod-main-image-wrap"><img id="mod-main-image" src="" alt=""></div>
+      <div id="mod-thumbnails" class="mod-thumbnails" aria-label="Project screenshots"></div>
+    </div>
+    <div class="mod-dialog-body">
+      <div class="mod-dialog-heading">
+        <div><p id="mod-dialog-category" class="section-kicker"></p><h2 id="mod-dialog-title"></h2></div>
+        <span id="mod-dialog-game-version" class="mod-version-badge"></span>
+      </div>
+      <div id="mod-dialog-description" class="mod-description"></div>
+      <section id="mod-dependencies-section" class="mod-detail-section" hidden>
+        <div class="mod-section-heading"><span>Required dependencies</span></div>
+        <div id="mod-dependencies" class="mod-link-list"></div>
+      </section>
+      <section class="mod-detail-section">
+        <div class="mod-section-heading"><span>Downloads</span></div>
+        <div id="mod-versions" class="mod-version-list"></div>
+      </section>
+    </div>
+  </article>
+</div>
+
+<script src="/assets/js/app.js" defer></script>
+<script src="/assets/js/background.js" defer></script>
+<script src="/assets/js/mods.js" defer></script>
+</body>
+</html>

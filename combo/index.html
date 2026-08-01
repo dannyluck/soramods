@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>soramods.pl</title>
+<meta name="description" content="Archived Euro Truck Simulator 2 map combo load orders by hi sora.">
+<meta name="theme-color" content="#16181c">
+<meta property="og:title" content="Combo load orders — SoraMods">
+<meta property="og:description" content="Archived Euro Truck Simulator 2 map combo load orders by hi sora.">
+<meta property="og:url" content="https://soramods.pl/combo/">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://soramods.pl/combo/">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="/assets/js/tailwind-config.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:ital,wght@0,400..700;1,400..700&family=Geist+Mono:wght@400..600&family=Instrument+Sans:ital,wght@0,500..700;1,500..700&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+<body class="text-gray-300 min-h-screen relative overflow-x-hidden">
+<div id="bg-stack"><canvas id="bg-mesh"></canvas></div><div id="glass-overlay"></div>
+<nav class="glass-nav sticky top-0 z-40 px-4 md:px-8 flex items-center justify-between md:justify-start gap-2" aria-label="Main navigation">
+  <a class="wordmark py-4 pr-4 md:pr-6 md:border-r border-white/5 flex items-center" href="/" aria-label="SoraMods homepage"><span class="text-accent">Sora</span><span class="text-white">Mods</span></a>
+  <button class="menu-toggle md:hidden" type="button" aria-controls="mobile-menu" aria-expanded="false" aria-label="Open navigation"><span></span><span></span><span></span></button>
+  <ul class="hidden md:flex flex-1">
+    <li><a href="/" class="nav-link block px-5 py-5 text-sm tracking-widest uppercase">Homepage</a></li>
+    <li><a href="/mods/" class="nav-link block px-5 py-5 text-sm tracking-widest uppercase">My Mods</a></li>
+    <li><a href="/combo/" class="nav-link block px-5 py-5 text-sm tracking-widest uppercase">Combo</a></li>
+    <li><a href="/contact/" class="nav-link block px-5 py-5 text-sm tracking-widest uppercase">Contact</a></li>
+    <li><a href="/otherwebsites/" class="nav-link block px-5 py-5 text-sm tracking-widest uppercase">Other websites</a></li>
+  </ul>
+  <div id="mobile-menu" class="mobile-menu md:hidden" hidden>
+    <a href="/" class="mobile-nav-link">Homepage</a><a href="/mods/" class="mobile-nav-link">My Mods</a><a href="/combo/" class="mobile-nav-link">Combo</a><a href="/contact/" class="mobile-nav-link">Contact</a><a href="/otherwebsites/" class="mobile-nav-link">Other websites</a>
+  </div>
+</nav>
+<div id="content" class="relative z-10">
+<main class="page-shell page-shell-wide combo-shell">
+  <header class="page-header combo-header">
+    <div>
+<h1 class="page-title reveal" style="--reveal-delay:140ms">Map combo load orders</h1>
+      <p class="page-lead reveal" style="--reveal-delay:210ms">Archived load orders for previous Euro Truck Simulator 2 versions. Select a game version to view the exact mod order from top to bottom.</p>
+    </div>
+    <aside class="combo-notice glass-panel reveal" style="--reveal-delay:260ms">
+      <span class="note-kicker">Archive notice</span>
+      <p>These are historical combinations. For the newest load order, join my Discord server.</p>
+      <a href="https://discord.com/invite/znv5R4gmfV" target="_blank" rel="noopener noreferrer">Open Discord <span aria-hidden="true">↗</span></a>
+    </aside>
+  </header>
+
+  <section class="combo-toolbar glass-panel reveal" style="--reveal-delay:300ms" aria-label="Load order controls">
+    <label class="combo-select-label" for="game-version">Game version</label>
+    <div class="combo-select-wrap"><select id="game-version" aria-describedby="combo-status"></select><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+    <div class="combo-summary"><span id="combo-count">—</span><small>active entries</small></div>
+  </section>
+
+  <section class="combo-list-panel glass-panel reveal" style="--reveal-delay:360ms">
+    <div class="combo-list-heading"><div><p class="section-kicker">Top to bottom</p><h2 id="combo-heading">Load order</h2></div><p id="combo-status" role="status" aria-live="polite">Loading versions…</p></div>
+    <ol id="combo-list" class="combo-list"></ol>
+  </section>
+</main>
+</div>
+<script src="/assets/js/app.js" defer></script><script src="/assets/js/background.js" defer></script><script src="/assets/js/combo.js" defer></script>
+</body>
+</html>
