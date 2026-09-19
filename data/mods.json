@@ -481,8 +481,8 @@
     {
         "title": "Africa Extended",
         "category": "Maps",
-        "version": "1.3-1.60",
-        "gameVersion": "1.60",
+        "version": "1.3-1.61",
+        "gameVersion": "1.61",
         "image": "assets/localmod/africa_extended/image1.webp",
         "description": "Adaptation of Africa Extended to new game versions.",
         "images": [
@@ -491,6 +491,12 @@
             "assets/localmod/africa_extended/image3.webp"
         ],
         "versions": [
+            {
+                "label": "1.3-1.61",
+                "gameVersion": "1.60",
+                "url": "https://mods.to/MxWI6aaeffb6eee51",
+                "changelog": "Compatiblity with ETS2 1.61"
+            },
             {
                 "label": "1.3-1.60",
                 "gameVersion": "1.60",
@@ -773,12 +779,18 @@
     {
         "title": "West Africa",
         "category": "Maps",
-        "version": "0.03-1.60",
-        "gameVersion": "1.60",
+        "version": "0.03-1.61",
+        "gameVersion": "1.61",
         "image": "assets/localmod/west_africa/image3.webp",
         "description": "The map contains small portion of Ghana, Mauritania and Equatorial Guinea.",
         "images": ["assets/localmod/west_africa/image3.webp", "assets/localmod/west_africa/image2.webp", "assets/localmod/west_africa/image1.webp"],
         "versions": [
+            {
+                "label": "0.03-1.61",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/JJE96aaf00b0dd714",
+                "changelog": "Compatiblity with ETS2 1.61"
+            },
             {
                 "label": "0.03-1.60",
                 "gameVersion": "1.60",
@@ -801,12 +813,18 @@
     {
         "title": "Antarctica Map",
         "category": "Maps",
-        "version": "0.8-1.60",
-        "gameVersion": "1.60",
+        "version": "0.8-1.61",
+        "gameVersion": "1.61",
         "image": "assets/localmod/antarctica/image1.webp",
         "description": "The map currently is based around the Ross Ice Shelf at the bottom of Antarctica.",
         "images": ["assets/localmod/antarctica/image1.webp", "assets/localmod/antarctica/image2.webp", "assets/localmod/antarctica/image3.webp"],
         "versions": [
+            {
+                "label": "0.8-1.61",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/aNla6aaf01b09e793",
+                "changelog": "Compatiblity with ETS2 1.61"
+            },
             {
                 "label": "0.8-1.60",
                 "gameVersion": "1.60",
@@ -1243,8 +1261,8 @@
     {
         "title": "Maldives Map",
         "category": "Maps",
-        "version": "1.0-1.60",
-        "gameVersion": "1.60",
+        "version": "1.0-1.61",
+        "gameVersion": "1.61",
         "image": "assets/localmod/maldives/image1.webp",
         "description": "Contains much of atoll's with small cities on the Indian Ocean.",
         "images": ["assets/localmod/maldives/image1.webp", "assets/localmod/maldives/image2.webp", "assets/localmod/maldives/image3.webp"],
@@ -1255,6 +1273,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "1.0-1.61",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/1NXv6aaf0332c426e",
+                "changelog": "Compatiblity with ETS2 1.61"
+            },
             {
                 "label": "1.0-1.60",
                 "gameVersion": "1.60",
@@ -1406,12 +1430,18 @@
     {
         "title": "Senj West Balkans Map Add-on",
         "category": "Maps",
-        "version": "1.4-1.60",
-        "gameVersion": "1.60",
+        "version": "1.4-1.61",
+        "gameVersion": "1.61",
         "image": "assets/localmod/senj/image1.webp",
         "description": "Gives the scenery town of Senj a function",
         "images": ["assets/localmod/senj/image1.webp", "assets/localmod/senj/image2.webp", "assets/localmod/senj/image3.webp"],
         "versions": [
+            {
+                "label": "1.4-1.61",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/7Z3H6aaefffba67a5",
+                "changelog": "Compatiblity with ETS2 1.61"
+            },
             {
                 "label": "1.4-1.60",
                 "gameVersion": "1.60",
@@ -1814,8 +1844,8 @@
     {
         "title": "Mediterranean Map",
         "category": "Maps",
-        "version": "v0.1-1.60",
-        "gameVersion": "1.60",
+        "version": "v0.1-1.61",
+        "gameVersion": "1.61",
         "image": "assets/localmod/medmap/image1.webp",
         "description": "The map contains the cities of Lecce and Crotone, and in addition the town of Brindisi, Sibari and Cariati.<br>I've received permissions from imxiaoanag to continue the compatiblity updates.",
         "images": ["assets/localmod/medmap/image1.webp", "assets/localmod/medmap/image2.webp", "assets/localmod/medmap/image3.webp"],
@@ -1826,6 +1856,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "v0.1-1.61",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/pfzf6aaf03df97745",
+                "changelog": "Compatiblity with ETS2 1.61"
+            },
             {
                 "label": "v0.1-1.60",
                 "gameVersion": "1.60",
