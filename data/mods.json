@@ -99,12 +99,24 @@
     {
         "title": "The Cold North Map",
         "category": "Maps",
-        "version": "0.1-1.60",
-        "gameVersion": "1.60",
+        "version": "0.1-1.61",
+        "gameVersion": "1.61",
         "image": "assets/localmod/coldnorth/image1.webp",
         "description": "ProMods Addon that extends center sweden",
         "images": ["assets/localmod/coldnorth/image1.webp", "assets/localmod/coldnorth/image2.webp", "assets/localmod/coldnorth/image3.webp"],
+        "dependencies": [
+            {
+                "title": "ProMods Europe",
+                "url": "https://promods.net/setup.php?game=ets"
+            }
+        ],
         "versions": [
+            {
+                "label": "0.1-1.61",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/HZQE6aaf0f062e2cb",
+                "changelog": "Compatiblity with ETS2 1.61 and ProMods Europe 2.84"
+            },
             {
                 "label": "0.1-1.60",
                 "gameVersion": "1.60",
@@ -447,8 +459,8 @@
     {
         "title": "SFIGC",
         "category": "Maps",
-        "version": "0.6-1.60",
-        "gameVersion": "1.60",
+        "version": "0.6-1.61",
+        "gameVersion": "1.61",
         "image": "assets/localmod/sfigc/image1.webp",
         "description": "SFIGC, a Shetland, Faroe, Greenland and Canadian expansion for ProMods",
         "images": ["assets/localmod/sfigc/image1.webp", "assets/localmod/sfigc/image2.webp", "assets/localmod/sfigc/image3.webp"],
@@ -459,6 +471,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "0.6-1.61",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/HXlw6aaf0e4a801f7",
+                "changelog": "Compatiblity with ETS2 1.61 and ProMods Europe 2.84"
+            },
             {
                 "label": "0.6-1.60",
                 "gameVersion": "1.60",
@@ -573,8 +591,8 @@
     {
         "title": "Latvia Rebuild",
         "category": "Maps",
-        "version": "1.28-1.60",
-        "gameVersion": "1.60",
+        "version": "1.28-1.61",
+        "gameVersion": "1.61",
         "image": "assets/localmod/latvia/image1.webp",
         "description": "Latvia Rebuild - a ProMods addon reworking Latvia",
         "images": ["assets/localmod/latvia/image1.webp", "assets/localmod/latvia/image2.webp", "assets/localmod/latvia/image3.webp"],
@@ -585,6 +603,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "1.28-1.61",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/dw7X6aaf0db2a68af",
+                "changelog": "Compatiblity with ETS2 1.61 and ProMods Europe 2.84"
+            },
             {
                 "label": "1.28-1.60",
                 "gameVersion": "1.60",
@@ -1205,8 +1229,8 @@
     {
         "title": "Bear Island",
         "category": "Maps",
-        "version": "1.0-1.60",
-        "gameVersion": "1.60",
+        "version": "1.0-1.61",
+        "gameVersion": "1.61",
         "image": "assets/localmod/bimap/image1.webp",
         "description": "This map adds 1 city on bear island in Norway",
         "images": ["assets/localmod/bimap/image1.webp", "assets/localmod/bimap/image2.webp", "assets/localmod/bimap/image3.webp"],
@@ -1217,6 +1241,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "1.0-1.61",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/1VzU6aaf0ca4cb332",
+                "changelog": "Compatiblity with ETS2 1.61 and ProMods Europe 2.84"
+            },
             {
                 "label": "1.0-1.60",
                 "gameVersion": "1.60",
@@ -1464,8 +1494,8 @@
     {
         "title": "Großwilfersdorf Map Add-on for Promods",
         "category": "Maps",
-        "version": "1.2-1.60",
-        "gameVersion": "1.60",
+        "version": "1.2-1.61",
+        "gameVersion": "1.61",
         "image": "assets/localmod/grosswilfersdorf/image1.webp",
         "description": "Adds the little city of Großwilfersdorf near the AT-HU Border",
         "images": ["assets/localmod/grosswilfersdorf/image1.webp", "assets/localmod/grosswilfersdorf/image2.webp", "assets/localmod/grosswilfersdorf/image3.webp"],
@@ -1476,6 +1506,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "1.2-1.61",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/fZt56aaf0b7b6db11",
+                "changelog": "Compatiblity with ETS2 1.61 and ProMods Europe 2.84"
+            },
             {
                 "label": "1.2-1.60",
                 "gameVersion": "1.60",
@@ -1498,8 +1534,8 @@
     {
         "title": "Northern Cyprus Addon",
         "category": "Maps",
-        "version": "1.1-1.60",
-        "gameVersion": "1.60",
+        "version": "1.1-1.61",
+        "gameVersion": "1.61",
         "image": "assets/localmod/cyprus/image1.webp",
         "description": "This mod adds Northern Cyprus to Promods.",
         "images": ["assets/localmod/cyprus/image1.webp", "assets/localmod/cyprus/image2.webp", "assets/localmod/cyprus/image3.webp"],
@@ -1510,6 +1546,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "1.1-1.61",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/lcHq6aaf09a497546",
+                "changelog": "Compatiblity with ETS2 1.61 and ProMods Europe 2.83"
+            },
             {
                 "label": "1.1-1.60",
                 "gameVersion": "1.60",
@@ -1753,8 +1795,8 @@
     {
         "title": "E60 Extended - ProMods Addon",
         "category": "Maps",
-        "version": "1.6",
-        "gameVersion": "1.60",
+        "version": "1.7",
+        "gameVersion": "1.61",
         "image": "assets/localmod/e60/image1.webp",
         "description": "This mod adds main road 4 in Hungary from Budapest to Debrecen",
         "images": ["assets/localmod/e60/image1.webp", "assets/localmod/e60/image2.webp", "assets/localmod/e60/image3.webp"],
@@ -1765,6 +1807,12 @@
             }
         ],  
         "versions": [
+            {
+                "label": "1.7",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/va9p6aaf087ebe608",
+                "changelog": "Compatiblity with ETS2 1.61 and ProMods Europe 2.84"
+            },
             {
                 "label": "1.6",
                 "gameVersion": "1.60",
@@ -1821,8 +1869,8 @@
     {
         "title": "Viva Malta",
         "category": "Maps",
-        "version": "3.0-1.60",
-        "gameVersion": "1.60",
+        "version": "3.0-1.61",
+        "gameVersion": "1.61",
         "image": "assets/localmod/vivamalta/image1.webp",
         "description": "Mod reviving the old Viva Malta mod made by CaptainCat (later revived by Boberowsky) by fixing bugs, and implementing a few changes.",
         "images": ["assets/localmod/vivamalta/image1.webp", "assets/localmod/vivamalta/image2.webp", "assets/localmod/vivamalta/image3.webp"],
@@ -1833,6 +1881,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "3.0-1.61",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/rBXL6aaf05ed2a9f1",
+                "changelog": "Compatiblity with ETS2 1.61 and ProMods Europe 2.84"
+            },
             {
                 "label": "3.0-1.60",
                 "gameVersion": "1.60",
@@ -1873,8 +1927,8 @@
     {
         "title": "Archis ARMENIA",
         "category": "Maps",
-        "version": "1.0-1.60",
-        "gameVersion": "1.60",
+        "version": "1.0-1.61",
+        "gameVersion": "1.61",
         "image": "assets/localmod/archisarmenia/image1.webp",
         "description": "Archis is a municipality located in the Tavush Province of Armenia.<br>I've received permissions from Edward Elgar (original creator) to support this mod.",
         "images": ["assets/localmod/archisarmenia/image1.webp", "assets/localmod/archisarmenia/image2.webp", "assets/localmod/archisarmenia/image3.webp"],
@@ -1886,6 +1940,12 @@
         ],
         "versions": [
             {
+                "label": "1.0-1.61",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/2wwO6aaf0716371c6",
+                "changelog": "Compatiblity with ETS2 1.61 and ProMods Europe 2.84"
+            },
+            {
                 "label": "1.0-1.60",
                 "gameVersion": "1.60",
                 "url": "https://mods.to/gsRg6a439fa67d35d",
@@ -1896,8 +1956,8 @@
     {
         "title": "Isle of Colonsay",
         "category": "Maps",
-        "version": "2.0-1.60",
-        "gameVersion": "1.60",
+        "version": "2.0-1.61",
+        "gameVersion": "1.61",
         "image": "assets/localmod/colonsay/image1.webp",
         "description": "Colonsay is an island in the Inner Hebrides of Scotland, located north of Islay and south of Mull<br>I've received permissions from Edward Elgar (original creator) to support this mod",
         "images": ["assets/localmod/colonsay/image1.webp", "assets/localmod/colonsay/image2.webp", "assets/localmod/colonsay/image3.webp"],
@@ -1908,6 +1968,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "2.0-1.61",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/wj4v6aaf0a5b83a68",
+                "changelog": "Compatiblity with ETS2 1.61 and ProMods Europe 2.84"
+            },
             {
                 "label": "2.0-1.60",
                 "gameVersion": "1.60",
