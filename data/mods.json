@@ -2281,5 +2281,55 @@
                 "changelog": "First publish of the mod"
             }
         ]
+    },
+    {
+        "title": "Petrozavodsk rebuild",
+        "category": "Maps",
+        "version": "1.0",
+        "gameVersion": "1.61",
+        "image": "assets/localmod/petrozavodsk/image1.webp",
+        "description": "Rebuilds Petrozavodsk<br>Author: BigRigBoss",
+        "images": ["assets/localmod/petrozavodsk/image1.webp", "assets/localmod/petrozavodsk/image2.webp", "assets/localmod/petrozavodsk/image3.webp"],
+        "dependencies": [
+            {
+                "title": "RusMap VK",
+                "url": "https://vk.com/rus_map_ets2"
+            }
+        ],
+        "versions": [
+            {
+                "label": "1.61",
+                "gameVersion": "1.60",
+                "url": "https://mods.to/We9X6a61f9f3e7bb2",
+                "changelog": "First publish of the mod"
+            }
+        ]
+    },
+    {
+        "title": "ProMods - Rusmap Connector",
+        "category": "Connectors",
+        "version": "1.61",
+        "gameVersion": "1.61",
+        "image": "assets/localmod/promodsrusmap/image1.webp",
+        "description": "Connects ProMods with Rusmap VK",
+        "images": ["assets/localmod/promodsrusmap/image1.webp", "assets/localmod/promodsrusmap/image2.webp", "assets/localmod/promodsrusmap/image3.webp"],
+        "dependencies": [
+            {
+                "title": "ProMods Europe",
+                "url": "https://promods.net/setup.php?game=ets"
+            },
+            {
+                "title": "RusMap VK",
+                "url": "https://vk.com/rus_map_ets2"
+            }
+        ],
+        "versions": [
+            {
+                "label": "1.61",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/2hnh6ab01eddc7991",
+                "changelog": "Compatilibty with ETS2 1.61, ProMods Europe 2.84 and RusMap 2.59"
+            }
+        ]
     }
 ]
