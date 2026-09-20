@@ -67,8 +67,8 @@
     {
         "title": "Carpathian Addon FIX",
         "category": "Map Patches",
-        "version": "1.13",
-        "gameVersion": "1.60",
+        "version": "1.14",
+        "gameVersion": "1.61",
         "image": "assets/localmod/carpathian/image1.webp",
         "description": "Fixes all of the issues and makes Carpathian Addon compatbile with newer game versions.",
         "images": ["assets/localmod/carpathian/image1.webp", "assets/localmod/carpathian/image2.webp", "assets/localmod/carpathian/image3.webp"],
@@ -83,6 +83,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "1.14",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/3g0A6aafe7e5f8c9b",
+                "changelog": "<Br>Compatiblity with ETS2 1.61 and ProMods Europe 2.84<br>Merged new ProMods areas<br>Adjusted city name size and position on UI map"
+            },
             {
                 "label": "1.13",
                 "gameVersion": "1.60",
@@ -139,8 +145,8 @@
     {
         "title": "ScandinaviaMod FIX",
         "category": "Map Patches",
-        "version": "1.8",
-        "gameVersion": "1.60",
+        "version": "1.9",
+        "gameVersion": "1.61",
         "image": "assets/localmod/scandinaviafix/image1.webp",
         "description": "Fixes all of the issues for ScandinaviaMod",
         "images": ["assets/localmod/scandinaviafix/image1.webp", "assets/localmod/scandinaviafix/image2.webp", "assets/localmod/scandinaviafix/image3.webp"],
@@ -155,6 +161,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "1.9",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/ROgC6aafe46c01802",
+                "changelog": "Compatiblity with ETS2 1.61 and ProMods Europe 2.84"
+            },
             {
                 "label": "1.8",
                 "gameVersion": "1.60",
@@ -229,8 +241,8 @@
     {
         "title": "Ireland Map FIX",
         "category": "Map Patches",
-        "version": "1.10",
-        "gameVersion": "1.60",
+        "version": "1.11",
+        "gameVersion": "1.61",
         "image": "assets/localmod/irelandmapfix/image1.webp",
         "description": "Fixes and adjusts Ireland Map 0.1.1 for newer game versions.",
         "dependencies": [
@@ -245,6 +257,12 @@
             ],
         "images": ["assets/localmod/irelandmapfix/image1.webp", "assets/localmod/irelandmapfix/image2.webp", "assets/localmod/irelandmapfix/image3.webp"],
         "versions": [
+            {
+                "label": "1.11",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/402C6aafe5e8d1bbd",
+                "changelog": "Compatiblity with ETS2 1.61 and ProMods Europe 2.84"
+            },
             {
                 "label": "1.10",
                 "gameVersion": "1.60",
@@ -437,8 +455,8 @@
     {
         "title": "Republic of Kazakhstan FIX",
         "category": "Map Patches",
-        "version": "1.8",
-        "gameVersion": "1.60",
+        "version": "1.9",
+        "gameVersion": "1.61",
         "dependencies": [
             {
                 "title": "Republic of Kazakhstan",
@@ -449,6 +467,12 @@
         "description": "Ports, fixes and makes the map compatbile with newer game versions",
         "images": ["assets/localmod/rokfix/image1.webp", "assets/localmod/rokfix/image2.webp", "assets/localmod/rokfix/image3.webp"],
         "versions": [
+            {
+                "label": "1.9",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/TUUU6aafead73f6a4",
+                "changelog": "Compatiblity with ETS2 1.61"
+            },
             {
                 "label": "1.8",
                 "gameVersion": "1.60",
@@ -675,8 +699,8 @@
     {
         "title": "Ukraine Expansion FIX",
         "category": "Map Patches",
-        "version": "1.6",
-        "gameVersion": "1.60",
+        "version": "1.7",
+        "gameVersion": "1.61",
         "image": "assets/localmod/ukrainefix/image1.webp",
         "description": "Fixes roadbreaks and merges new ProMods content in Ukraine<br>Contains road connections to Poland Rebuilding, Południowa Polska and Carpathian Addon",
         "images": ["assets/localmod/ukrainefix/image1.webp", "assets/localmod/ukrainefix/image2.webp", "assets/localmod/ukrainefix/image3.webp"],
@@ -691,6 +715,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "1.7",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/722B6aafe72acad7f",
+                "changelog": "Compatiblity with ETS2 1.61 and ProMods Europe 2.84"
+            },
             {
                 "label": "1.6_3.0",
                 "gameVersion": "1.60",
@@ -983,8 +1013,8 @@
     {
         "title": "SJMap - ProMods FIX",
         "category": "Map Patches",
-        "version": "1.6",
-        "gameVersion": "1.60",
+        "version": "1.7",
+        "gameVersion": "1.61",
         "image": "assets/localmod/sjmap/image1.webp",
         "description": "Fixes country definiton conflict between those two maps.",
         "images": ["assets/localmod/sjmap/image1.webp", "assets/localmod/sjmap/image2.webp", "assets/localmod/sjmap/image3.webp"],
@@ -999,6 +1029,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "1.7",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/nUAl6aafe79d25a33",
+                "changelog": "Compatiblity with ETS2 1.61 and ProMods Europe 2.84"
+            },
             {
                 "label": "1.6",
                 "gameVersion": "1.60",
@@ -1021,8 +1057,8 @@
     {
         "title": "Australia Tasmania map FIX",
         "category": "Map Patches",
-        "version": "1.6",
-        "gameVersion": "1.60",
+        "version": "1.7",
+        "gameVersion": "1.61",
         "image": "assets/localmod/australiatasmaniafix/image3.webp",
         "description": "Fixes all of the issues for Australia Tasmania map and re-positions it",
         "images": ["assets/localmod/australiatasmaniafix/image3.webp", "assets/localmod/australiatasmaniafix/image2.webp", "assets/localmod/australiatasmaniafix/image1.webp"],
@@ -1033,6 +1069,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "1.7",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/JepA6aafe9bc40ec9",
+                "changelog": "Compatiblity with ETS2 1.61"
+            },
             {
                 "label": "1.6",
                 "gameVersion": "1.60",
@@ -1055,8 +1097,8 @@
     {
         "title": "Canada Map FIX",
         "category": "Map Patches",
-        "version": "1.6",
-        "gameVersion": "1.60",
+        "version": "1.7",
+        "gameVersion": "1.61",
         "image": "assets/localmod/canadamapfix/image1.webp",
         "description": "Fixes and repositions Canada Map",
         "images": ["assets/localmod/canadamapfix/image1.webp", "assets/localmod/canadamapfix/image2.webp", "assets/localmod/canadamapfix/image3.webp"],
@@ -1067,6 +1109,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "1.7",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/4CtV6aafe7da6f5e2",
+                "changelog": "Compatiblity with ETS2 1.61"
+            },
             {
                 "label": "1.6",
                 "gameVersion": "1.60",
