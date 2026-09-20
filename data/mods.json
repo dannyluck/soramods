@@ -2,12 +2,18 @@
     {
         "title": "Kirov Map - Northern Open Spaces RC",
         "category": "Connectors",
-        "version": "1.11",
-        "gameVersion": "1.60",
+        "version": "1.12",
+        "gameVersion": "1.61",
         "image": "assets/localmod/kirovnos/image1.webp",
         "description": "RC for Northern Open Spaces and Kirov Map",
         "images": ["assets/localmod/kirovnos/image1.webp", "assets/localmod/kirovnos/image2.webp", "assets/localmod/kirovnos/image3.webp"],
         "versions": [
+            {
+                "label": "1.12",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/06IJ6aaffa15ab370",
+                "changelog": "Compatiblity with ETS2 1.61 and Northern Open Spaces 13.12"
+            },
             {
                 "label": "1.11",
                 "gameVersion": "1.60",
@@ -369,8 +375,8 @@
     {
         "title": "Sibir Map - Northern Open Spaces Connector",
         "category": "Connectors",
-        "version": "1.10",
-        "gameVersion": "1.60",
+        "version": "1.11",
+        "gameVersion": "1.61",
         "image": "assets/localmod/sibirnos/image1.webp",
         "description": "Connects Sibir Map with Northern Open Spaces",
         "images": ["assets/localmod/sibirnos/image1.webp", "assets/localmod/sibirnos/image2.webp", "assets/localmod/sibirnos/image3.webp"],
@@ -385,6 +391,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "1.11",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/0yAM6aaffa5ff1ffa",
+                "changelog": "Compatiblity with ETS2 1.61, Sibir Map 2.13.1 and Northern Open Spaces 13.12"
+            },
             {
                 "label": "1.10",
                 "gameVersion": "1.60",
@@ -589,8 +601,8 @@
     {
         "title": "Off the Grid Russia - Northern Open Spaces Connector",
         "category": "Connectors",
-        "version": "1.7",
-        "gameVersion": "1.60",
+        "version": "1.8",
+        "gameVersion": "1.61",
         "image": "assets/localmod/otgrnos/image1.webp",
         "description": "Connected Levinskiye Peski (OTGR) with Novi Urengoj (NOS)",
         "images": ["assets/localmod/otgrnos/image1.webp", "assets/localmod/otgrnos/image2.webp", "assets/localmod/otgrnos/image3.webp"],
@@ -605,6 +617,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "1.8",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/6AqC6aaffa990b305",
+                "changelog": "Compatiblity with ETS2 1.61 and Northern Open Spaces 13.12"
+            },
             {
                 "label": "1.7",
                 "gameVersion": "1.60",
@@ -667,8 +685,8 @@
     {
         "title": "Projekt Česko - ProMods Connector",
         "category": "Connectors",
-        "version": "1.5",
-        "gameVersion": "1.60",
+        "version": "1.6",
+        "gameVersion": "1.61",
         "image": "assets/localmod/ceskopm/image1.webp",
         "description": "Connections and FIXes between Projekt Česko and ProMods",
         "images": ["assets/localmod/ceskopm/image1.webp", "assets/localmod/ceskopm/image2.webp", "assets/localmod/ceskopm/image3.webp"],
@@ -683,6 +701,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "1.6",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/BhDF6ab00a7ef04d9",
+                "changelog": "Compatiblity with ETS2 1.61 and ProMods Europe 2.84"
+            },
             {
                 "label": "1.5",
                 "gameVersion": "1.60",
@@ -953,8 +977,8 @@
     {
         "title": "Ural Map - Northern Open Spaces Connector",
         "category": "Connectors",
-        "version": "1.5",
-        "gameVersion": "1.60",
+        "version": "1.6",
+        "gameVersion": "1.61",
         "image": "assets/localmod/uralnos/image1.webp",
         "description": "Connects Ural Map with Northern Open Spaces",
         "images": ["assets/localmod/uralnos/image1.webp", "assets/localmod/uralnos/image2.webp", "assets/localmod/uralnos/image3.webp"],
@@ -969,6 +993,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "1.6",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/Umy76aaffb0ac8730",
+                "changelog": "Compatiblity with ETS2 1.61 and Northern Open Spaces 13.12"
+            },
             {
                 "label": "1.5",
                 "gameVersion": "1.60",
@@ -991,12 +1021,18 @@
     {
         "title": "4 in 1 Northern Open Spaces RC",
         "category": "Connectors",
-        "version": "1.5",
-        "gameVersion": "1.60",
+        "version": "1.6",
+        "gameVersion": "1.61",
         "image": "assets/localmod/sibirnos/image2.webp",
         "description": "Connects Ural Map, Kirov Map, Sibir Map and XmaoMap with Northern Open Spaces",
         "images": ["assets/localmod/sibirnos/image2.webp", "assets/localmod/kirovnos/image1.webp", "assets/localmod/uralnos/image2.webp"],
         "versions": [
+            {
+                "label": "1.6",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/Nv5V6ab0064297dc9",
+                "changelog": "Compatiblity with ETS2 1.61, Sibir Map 2.13.1 and Northern Open Spaces 13.12"
+            },
             {
                 "label": "1.5",
                 "gameVersion": "1.60",
@@ -1137,8 +1173,8 @@
     {
         "title": "Gukovo map",
         "category": "Maps",
-        "version": "1.2.2-1.60",
-        "gameVersion": "1.60",
+        "version": "1.2.2-1.61",
+        "gameVersion": "1.61",
         "image": "assets/localmod/gukovo/image1.webp",
         "description": "Addition to the map Southern Region 13.1 (Gukovo, Zverevo, Zamchalovo village and Uglerodovsky villages)",
         "images": ["assets/localmod/gukovo/image1.webp", "assets/localmod/gukovo/image2.webp", "assets/localmod/gukovo/image3.webp"],
@@ -1149,6 +1185,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "1.2.2-1.61",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/Ty8F6aaffd997fb8f",
+                "changelog": "Compatiblity with ETS2 1.61"
+            },
             {
                 "label": "1.2.2-1.60_fix",
                 "gameVersion": "1.59",
@@ -1187,8 +1229,8 @@
     {
         "title": "West Africa - RIW Connector",
         "category": "Connectors",
-        "version": "1.3",
-        "gameVersion": "1.60",
+        "version": "1.4",
+        "gameVersion": "1.61",
         "image": "assets/localmod/riwwestafrica/image1.webp",
         "dependencies": [
             {
@@ -1203,6 +1245,12 @@
         "description": "Connects and merges West Africa with RIW",
         "images": ["assets/localmod/riwwestafrica/image1.webp", "assets/localmod/riwwestafrica/image2.webp", "assets/localmod/riwwestafrica/image3.webp"],
         "versions": [
+            {
+                "label": "1.4",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/opqM6ab00b108a6ab",
+                "changelog": "Compatiblity with ETS2 1.61 and West Africa 0.03-1.61"
+            },
             {
                 "label": "1.3",
                 "gameVersion": "1.60",
@@ -1225,8 +1273,8 @@
     {
         "title": "El Enclaves - RIW Connector",
         "category": "Connectors",
-        "version": "1.4",
-        "gameVersion": "1.60",
+        "version": "1.5",
+        "gameVersion": "1.61",
         "image": "https://placehold.co/600x400?text=No+Image",
         "description": "Connects and merges El Enclaves with RIW",
         "images": ["https://placehold.co/600x400?text=No+Image"],
@@ -1241,6 +1289,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "1.5",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/GdnE6aaffd21273c9",
+                "changelog": "Compatiblity with ETS2 1.61"
+            },
             {
                 "label": "1.4",
                 "gameVersion": "1.60",
@@ -1257,8 +1311,8 @@
     {
         "title": "Slovensko+ - Ukraine Expansion RC",
         "category": "Connectors",
-        "version": "1.6",
-        "gameVersion": "1.60",
+        "version": "1.7",
+        "gameVersion": "1.61",
         "image": "assets/localmod/slovenskoukraine/image1.webp",
         "description": "Connects and merges Slovensko+ with Ukraine Expansion",
         "images": ["assets/localmod/slovenskoukraine/image1.webp", "assets/localmod/slovenskoukraine/image2.webp", "assets/localmod/slovenskoukraine/image3.webp"],
@@ -1273,6 +1327,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "1.7",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/jyAf6aaffcd45b5d9",
+                "changelog": "Compatiblity with ETS2 1.61, ProMods Europe 2.84 and Slovensko+ 4.7"
+            },
             {
                 "label": "1.6",
                 "gameVersion": "1.60",
@@ -1335,12 +1395,18 @@
     {
         "title": "Projekt Česko - Slovensko+ RC",
         "category": "Connectors",
-        "version": "1.4",
-        "gameVersion": "1.60",
+        "version": "1.5",
+        "gameVersion": "1.61",
         "image": "assets/localmod/ceskopm/image3.webp",
         "description": "Connects and merges Projekt Česko with Slovensko+",
         "images": ["assets/localmod/ceskopm/image3.webp", "assets/localmod/ceskopm/image1.webp", "assets/localmod/ceskopm/image2.webp"],
         "versions": [
+            {
+                "label": "1.5",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/JeYk6aaffde142a73",
+                "changelog": "Compatiblity with ETS2 1.61 and Slovensko+ 4.7"
+            },
             {
                 "label": "1.4",
                 "gameVersion": "1.60",
@@ -1397,8 +1463,8 @@
     {
         "title": "Africa Extended - RIW Connector",
         "category": "Connectors",
-        "version": "1.2",
-        "gameVersion": "1.60",
+        "version": "1.3",
+        "gameVersion": "1.61",
         "dependencies": [
             {
                 "title": "Africa Extended",
@@ -1413,6 +1479,12 @@
         "description": "Connects Africa Extended with RIW",
         "images": ["assets/localmod/africariwrc/image1.webp", "assets/localmod/africariwrc/image2.webp", "assets/localmod/africariwrc/image3.webp"],
         "versions": [
+            {
+                "label": "1.3",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/sAQ96aaffb9f31c55",
+                "changelog": "Compatiblity with ETS2 1.61 and Africa Extended 1.3-1.61"
+            },
             {
                 "label": "1.2",
                 "gameVersion": "1.60",
@@ -1712,8 +1784,8 @@
     {
         "title": "Sinegorye Add-on",
         "category": "Maps",
-        "version": "1.0-1.60",
-        "gameVersion": "1.60",
+        "version": "1.0-1.61",
+        "gameVersion": "1.61",
         "image": "assets/localmod/sinegorye/image1.webp",
         "description": "This mod adds the village of Sinegorye",
         "images": ["assets/localmod/sinegorye/image1.webp", "assets/localmod/sinegorye/image2.webp", "assets/localmod/sinegorye/image3.webp"],
@@ -1724,6 +1796,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "1.0-1.61",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/XhiD6aaffb4feaff3",
+                "changelog": "Compatiblity with ETS2 1.61"
+            },
             {
                 "label": "1.0-1.60",
                 "gameVersion": "1.60",
@@ -1913,8 +1991,8 @@
     {
         "title": "XmaoMap - Northern Open Spaces Connector",
         "category": "Connectors",
-        "version": "1.1",
-        "gameVersion": "1.60",
+        "version": "1.2",
+        "gameVersion": "1.61",
         "image": "assets/localmod/xmaorc/image1.webp",
         "description": "Connects XmaoMap with Northern Open Spaces",
         "images": ["assets/localmod/xmaorc/image1.webp", "assets/localmod/xmaorc/image2.webp", "assets/localmod/xmaorc/image3.webp"],
@@ -1929,6 +2007,12 @@
             }
         ],  
         "versions": [
+            {
+                "label": "1.2",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/s3Vi6ab005f32074c",
+                "changelog": "Compatiblity with ETS2 1.61 and Northern Open Spaces 13.12"
+            },
             {
                 "label": "1.1",
                 "gameVersion": "1.60",
@@ -2168,8 +2252,8 @@
     {
         "title": "ProMods - More Cities Spain Connector",
         "category": "Connectors",
-        "version": "1.0",
-        "gameVersion": "1.60",
+        "version": "1.1",
+        "gameVersion": "1.61",
         "image": "assets/localmod/spainconnector/image1.webp",
         "description": "Connects ProMods with More Cities Spain",
         "images": ["assets/localmod/spainconnector/image1.webp", "assets/localmod/spainconnector/image2.webp", "assets/localmod/spainconnector/image3.webp"],
@@ -2184,6 +2268,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "1.1",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/cFUg6aaffc451d3fa",
+                "changelog": "Compatiblity with ETS2 1.61 and ProMods Europe 2.84"
+            },
             {
                 "label": "1.0",
                 "gameVersion": "1.60",
