@@ -1905,7 +1905,7 @@
     {
         "title": "ProMods RusMap Roextended Connector (ProMods priority version)",
         "category": "Connectors",
-        "version": "1.61",
+        "version": "1.61.1",
         "gameVersion": "1.61",
         "image": "assets/localmod/roexrc/image1.webp",
         "description": "<strong>ProMods RusMap Roextended Connector (ProMods priority version)</strong><br><br>To run this modification, you need Going East!, Scandinavia, Vive la France!, Italia, Beyond the Baltic Sea, Road to the Black Sea, Iberia, West Balkans, Greece and Nordic Horizons.<br><br>This fix has been created for the combination of ProMods + ProMods Middle-East Add-On 2.81, RusMap 2.58 / RusMap 2.56 and Roextended 5.0 (compatible with Poland Rebuilding only if using hi sora's road connection) only and should have high priority in the Mod manager.<br><br>This mod does NOT include any models, textures, assets from Roextended files. This connector requires ProMods, Roextended and RusMap to work properly. Without any of those mods, this mod will not work. ProMods RusMap and Roextended are REQUIRED as a dependency for this.<br><br><strong>Mod created by brianthetrucker</strong>",
@@ -1929,6 +1929,12 @@
             }
         ],  
         "versions": [
+            {
+                "label": "1.61.1",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/5BlP6ab95747c8184",
+                "changelog": "<br>Fixed even more company issues<br>Fixed missing cities in Turkey<br>Fixed cutplane issue in Georgia<br>Thank you Dz1rtys!!"
+            },
             {
                 "label": "1.61",
                 "gameVersion": "1.61",
@@ -2314,7 +2320,7 @@
     {
         "title": "ProMods - Rusmap Connector",
         "category": "Connectors",
-        "version": "1.61",
+        "version": "1.61.1",
         "gameVersion": "1.61",
         "image": "assets/localmod/promodsrusmap/image1.webp",
         "description": "Connects ProMods with Rusmap VK",
@@ -2330,6 +2336,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "1.61.1",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/aIoJ6ab956aa41c98",
+                "changelog": "Fixed missing companies - thanks Dz1rtys"
+            },
             {
                 "label": "1.61",
                 "gameVersion": "1.61",
