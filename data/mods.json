@@ -1905,8 +1905,8 @@
     {
         "title": "ProMods RusMap Roextended Connector (ProMods priority version)",
         "category": "Connectors",
-        "version": "1.60",
-        "gameVersion": "1.60",
+        "version": "1.61",
+        "gameVersion": "1.61",
         "image": "assets/localmod/roexrc/image1.webp",
         "description": "<strong>ProMods RusMap Roextended Connector (ProMods priority version)</strong><br><br>To run this modification, you need Going East!, Scandinavia, Vive la France!, Italia, Beyond the Baltic Sea, Road to the Black Sea, Iberia, West Balkans, Greece and Nordic Horizons.<br><br>This fix has been created for the combination of ProMods + ProMods Middle-East Add-On 2.81, RusMap 2.58 / RusMap 2.56 and Roextended 5.0 (compatible with Poland Rebuilding only if using hi sora's road connection) only and should have high priority in the Mod manager.<br><br>This mod does NOT include any models, textures, assets from Roextended files. This connector requires ProMods, Roextended and RusMap to work properly. Without any of those mods, this mod will not work. ProMods RusMap and Roextended are REQUIRED as a dependency for this.<br><br><strong>Mod created by brianthetrucker</strong>",
         "images": ["assets/localmod/roexrc/image1.webp", "assets/localmod/roexrc/image2.webp", "assets/localmod/roexrc/image3.webp"],
@@ -1929,6 +1929,12 @@
             }
         ],  
         "versions": [
+            {
+                "label": "1.61",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/5JeM6ab930466afcf",
+                "changelog": "<br>Compatiblity with ETS2 1.61, ProMods Europe 2.84, ProMods Middle-East 2.84, RusMap 2.59 and Roextended 5.3<br>Fixed more company issues"
+            },
             {
                 "label": "1.60",
                 "gameVersion": "1.60",
