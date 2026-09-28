@@ -117,7 +117,7 @@
     {
         "title": "The Cold North Map",
         "category": "Maps",
-        "version": "0.1-1.61",
+        "version": "1.0-1.61",
         "gameVersion": "1.61",
         "image": "assets/localmod/coldnorth/image1.webp",
         "description": "ProMods Addon that extends center sweden",
@@ -129,6 +129,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "1.0-1.61",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/kpJB6aba5ca3bca15",
+                "changelog": "<br>Reworked the entire map - notreal71<br>Added a gas station company in Dorotea - hi sora"
+            },
             {
                 "label": "0.1-1.61",
                 "gameVersion": "1.61",
