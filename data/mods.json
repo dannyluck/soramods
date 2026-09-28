@@ -2355,5 +2355,40 @@
                 "changelog": "Compatilibty with ETS2 1.61, ProMods Europe 2.84 and RusMap 2.59"
             }
         ]
+    },
+    {
+        "title": "Caucasus Expansion - Abkhazia Map Connector",
+        "category": "Connectors",
+        "version": "1.0",
+        "gameVersion": "1.61",
+        "image": "assets/localmod/caucasus/image1.webp",
+        "description": "Connects Caucasus Expansion with Abkhazia Map",
+        "images": ["assets/localmod/caucasus/image1.webp", "assets/localmod/caucasus/image2.webp", "assets/localmod/caucasus/image3.webp"],
+        "dependencies": [
+            {
+                "title": "Caucasus Expansion",
+                "url": "https://truckymods.io/euro-truck-simulator-2/maps/caucasus-expansion-a-promods-addon"
+            },
+            {
+                "title": "Abkhazia Map",
+                "url": "https://truckymods.io/euro-truck-simulator-2/maps/abkhazia-map-675817"
+            },
+            {
+                "title": "ProMods",
+                "url": "https://promods.net/setup.php?game=ets"
+            },
+            {
+                "title": "Southern Region",
+                "url": "https://modsfire.com/Dvo5R7Czdj38NFK"
+            }
+        ],
+        "versions": [
+            {
+                "label": "1.0",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/BAaz6abaa5b3d89dd",
+                "changelog": "First publish of the mod"
+            }
+        ]
     }
 ]
