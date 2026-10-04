@@ -708,6 +708,12 @@
         ],
         "versions": [
             {
+                "label": "1.6_fix",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/Void6ac2a853c7895",
+                "changelog": "Fixed a roadbreak nearby Wrocław"
+            },
+            {
                 "label": "1.6",
                 "gameVersion": "1.61",
                 "url": "https://mods.to/BhDF6ab00a7ef04d9",
