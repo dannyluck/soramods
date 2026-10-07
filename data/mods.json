@@ -201,8 +201,8 @@
     {
         "title": "ProMods - RusMap - Poland Rebuilding Connector",
         "category": "Connectors",
-        "version": "1.11",
-        "gameVersion": "1.60",
+        "version": "1.12",
+        "gameVersion": "1.61",
         "image": "assets/localmod/pmrmpr/image1.webp",
         "description": "Adapts RusMap's PM - RM road connection to work with Poland Rebuilding",
         "images": ["assets/localmod/pmrmpr/image1.webp", "assets/localmod/pmrmpr/image2.webp", "assets/localmod/pmrmpr/image3.webp"],
@@ -225,6 +225,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "1.12",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/Xuv96ac6753f245e2",
+                "changelog": "Compatiblity with ETS2 1.61, ProMods Europe 2.84, RusMap 2.59 and Poland Rebuilding 3.0.1"
+            },
             {
                 "label": "1.11",
                 "gameVersion": "1.60",
