@@ -2402,5 +2402,28 @@
                 "changelog": "First publish of the mod"
             }
         ]
+    },
+    {
+        "title": "European Project Japan",
+        "category": "Ports",
+        "version": "1.1.11",
+        "gameVersion": "1.61",
+        "image": "assets/localmod/epjapan/image1.webp",
+        "description": "<br>Moves the map to the correct place (the map is not rescaled, only moved). Fixes conflicts with map mods (tested with ProMods and it's addons).",
+        "images": ["assets/localmod/epjapan/image1.webp", "assets/localmod/epjapan/image2.webp", "assets/localmod/epjapan/image3.webp"],
+        "dependencies": [
+            {
+                "title": "Project Japan",
+                "url": "https://ets2.jp/en/downloads/"
+            }
+        ],
+        "versions": [
+            {
+                "label": "1.1.11",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/O6Z46ac958d22dbf1",
+                "changelog": "First publish of the mod"
+            }
+        ]
     }
 ]
