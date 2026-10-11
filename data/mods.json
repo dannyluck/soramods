@@ -1904,8 +1904,8 @@
     {
         "title": "ProMods - WBPD - Pecs Rebuild Connector",
         "category": "Connectors",
-        "version": "1.1",
-        "gameVersion": "1.60",
+        "version": "1.2",
+        "gameVersion": "1.61",
         "image": "assets/localmod/pecs/image1.webp",
         "description": "Connector for ProMods - WBPD - Pecs Rebuild",
         "images": ["assets/localmod/pecs/image1.webp", "assets/localmod/pecs/image2.webp", "assets/localmod/pecs/image3.webp"],
@@ -1924,6 +1924,12 @@
             }
         ],  
         "versions": [
+            {
+                "label": "1.2",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/lrEz6acbfa6462338",
+                "changelog": "Compatiblity with ETS2 1.61, ProMods Europe 2.84, WBPD 5.7"
+            },
             {
                 "label": "1.1",
                 "gameVersion": "1.60",
