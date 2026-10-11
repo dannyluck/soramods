@@ -764,6 +764,12 @@
         ],
         "versions": [
             {
+                "label": "1.7_fix",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/TjsB6acc04a942cbc",
+                "changelog": "Fixed Poland Rebuilding road connections"
+            },
+            {
                 "label": "1.7",
                 "gameVersion": "1.61",
                 "url": "https://mods.to/722B6aafe72acad7f",
