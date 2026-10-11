@@ -2232,8 +2232,8 @@
     {
         "title": "Carpathian Addon - Ukraine Expansion - Roextended Connector",
         "category": "Connectors",
-        "version": "1.60.1",
-        "gameVersion": "1.60",
+        "version": "1.61",
+        "gameVersion": "1.61",
         "image": "assets/localmod/roexrc/image2.webp",
         "description": "<strong>Carpathian Addon - Ukraine Expansion - Roextended Connector</strong><br><br>To run this modification, you need Going East!, Scandinavia, Vive la France!, Italia, Beyond the Baltic Sea, Road to the Black Sea, Iberia, West Balkans, Greece and Nordic Horizons.<br><br>This fix has been created for the combination of ProMods + ProMods Middle-East Add-On 2.81, RusMap 2.58 / RusMap 2.56, Roextended 5.0, Carpathian Addon 0.5 (+FIX) and Ukraine Expansion 0.13 (+FIX) (compatible with Poland Rebuilding only if using hi sora's road connection) only and should have high priority in the Mod manager.<br><br>This mod does NOT include any models, textures, assets from Roextended files. This connector requires ProMods, Roextended Ukraine Expansion and Carpathian Addon to work properly. Without any of those mods, this mod will not work. ProMods, Roextended, Ukraine Expansion and Carpathian Addon are REQUIRED as a dependency for this.",
         "images": ["assets/localmod/roexrc/image1.webp", "assets/localmod/carpathian/image1.webp", "assets/localmod/ukrainefix/image1.webp"],
@@ -2248,6 +2248,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "1.61",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/jm8D6acbfc8a294ab",
+                "changelog": "Compatiblity with ETS2 1.61, ProMods Europe 2.84, RusMap 2.59 and Roextended 5.3"
+            },
             {
                 "label": "1.60.1",
                 "gameVersion": "1.60",
