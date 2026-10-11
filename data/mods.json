@@ -431,8 +431,8 @@
     {
         "title": "MedMap - Italy Map Project FIX",
         "category": "Map Patches",
-        "version": "1.5",
-        "gameVersion": "1.60",
+        "version": "1.6",
+        "gameVersion": "1.61",
         "image": "assets/localmod/medmapimprc/image1.webp",
         "description": "Fixes MedMap with Italy Map Project",
         "images": ["assets/localmod/medmapimprc/image1.webp", "assets/localmod/medmap/image2.webp", "assets/localmod/medmap/image3.webp"],
@@ -447,6 +447,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "1.6",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/uIPd6acbf4bd0019a",
+                "changelog": "Compatiblity with ETS2 1.61 and Italy Map Project V15 (1.61)"
+            },
             {
                 "label": "1.5",
                 "gameVersion": "1.60",
