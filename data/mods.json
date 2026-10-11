@@ -791,8 +791,8 @@
     {
         "title": "Projekt Česko - ProMods - Poland Rebuilding Connector",
         "category": "Connectors",
-        "version": "1.6",
-        "gameVersion": "1.60",
+        "version": "1.7",
+        "gameVersion": "1.61",
         "image": "assets/localmod/ceskopm/image2.webp",
         "description": "Connections and FIXes between Projekt Česko, ProMods and Poland Rebuilding",
         "images": ["assets/localmod/ceskopm/image2.webp", "assets/localmod/ceskopm/image1.webp", "assets/localmod/ceskopm/image3.webp"],
@@ -811,6 +811,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "1.7",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/vkxe6acbf4345887a",
+                "changelog": "Compatiblity with ETS2 1.61, ProMods Europe 2.84 and Poland Rebuilding 3.0.1"
+            },
             {
                 "label": "1.6",
                 "gameVersion": "1.60",
