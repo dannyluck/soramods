@@ -2461,5 +2461,38 @@
                 "changelog": "First publish of the mod"
             }
         ]
+    },
+    {
+        "title": "Beyond - Seven Rivers Map Connector",
+        "category": "Connectors",
+        "version": "1.1",
+        "gameVersion": "1.61",
+        "image": "assets/localmod/byd7rm/image1.webp",
+        "description": "Connects Beyond with Seven Rivers Map",
+        "images": ["assets/localmod/byd7rm/image1.webp", "assets/localmod/byd7rm/image2.webp", "assets/localmod/byd7rm/image3.webp"],
+        "dependencies": [
+            {
+                "title": "Beyond",
+                "url": "https://terramaps.net/download/view.php?game=beyondets2"
+            },
+            {
+                "title": "Seven Rivers Map",
+                "url": "https://truckymods.io/euro-truck-simulator-2/maps/seven-rivers-map-306309"
+            }
+        ],
+        "versions": [
+            {
+                "label": "1.1",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/I6Oz6acd30b8de338",
+                "changelog": "Compatiblity with ETS2 1.61, Beyond V11 and Seven Rivers Map 1.0.2"
+            },
+            {
+                "label": "1.0",
+                "gameVersion": "1.60",
+                "url": "https://mods.to/PHZi6a778b000c23c",
+                "changelog": "First publish of the mod"
+            }
+        ]
     }
 ]
