@@ -319,8 +319,8 @@
     {
         "title": "Southeast Asia FIX",
         "category": "Map Patches",
-        "version": "1.6",
-        "gameVersion": "1.59",
+        "version": "1.7",
+        "gameVersion": "1.61",
         "dependencies": [
             {
                 "title": "Southeast Asia",
@@ -331,6 +331,12 @@
         "description": "Fixes most of the bugs in Southeast Asia.",
         "images": ["assets/localmod/southeastasiafix/image1.webp", "assets/localmod/southeastasiafix/image2.webp", "assets/localmod/southeastasiafix/image3.webp"],
         "versions": [
+            {
+                "label": "1.7",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/tSPK6acd3ca8d8855",
+                "changelog": "Compatiblity with ETS2 1.61 and Southeast Asia Map 0.2.8.2"
+            },
             {
                 "label": "1.6",
                 "gameVersion": "1.59",
