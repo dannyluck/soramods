@@ -23,6 +23,12 @@
       "label": "1.58",
       "file": "/data/loadorder158.json",
       "entries": 237
+    },
+    {
+      "key": "160",
+      "label": "1.60",
+      "file": "/data/loadorder160.json",
+      "entries": 218
     }
   ]
 }

@@ -836,6 +836,12 @@
         ],
         "versions": [
             {
+                "label": "1.7_fix",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/JdEd6ace58b6ce293",
+                "changelog": "Fixed crashes due to wrong def model paths"
+            },
+            {
                 "label": "1.7",
                 "gameVersion": "1.61",
                 "url": "https://mods.to/vkxe6acbf4345887a",
@@ -1566,15 +1572,26 @@
     {
         "title": "Roads of Chunghwa FIX",
         "category": "Map Patches",
-        "version": "N/A",
-        "gameVersion": "N/A",
-        "image": "",
-        "description": "",
-        "images": [],
+        "version": "1.5",
+        "gameVersion": "1.61",
+        "image": "https://placehold.co/600x400?text=No+Image",
+        "description": "Fixes for Roads of Chunghwa",
+        "images": ["https://placehold.co/600x400?text=No+Image"],
+        "dependencies": [
+            {
+                "title": "Roads of Chunghwa",
+                "url": "https://drive.google.com/drive/folders/1Hp3V8OxghyGi8oYGnUeGC0i0hr78q83P"
+            }
+        ],
         "versions": [
             {
-                "label": "N/A",
-                "gameVersion": "N/A",
+                "label": "1.5",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/g5nT6ace25f20273b"
+            },
+            {
+                "label": "pre-1.61",
+                "gameVersion": "pre-1.61",
                 "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/roads-of-chunghwa-fix-740772"
             }
         ]
@@ -1596,17 +1613,32 @@
         ]
     },
     {
-        "title": "Roads of Chunghwa - Beyond RC",
+        "title": "Roads of Chunghwa - Beyond Connector",
         "category": "Connectors",
-        "version": "N/A",
-        "gameVersion": "N/A",
-        "image": "",
-        "description": "",
-        "images": [],
+        "version": "1.5",
+        "gameVersion": "1.61",
+        "image": "https://placehold.co/600x400?text=No+Image",
+        "description": "Connects Roads of Chunghwa with Beyond",
+        "images": ["https://placehold.co/600x400?text=No+Image"],
+        "dependencies": [
+            {
+                "title": "Roads of Chunghwa",
+                "url": "https://drive.google.com/drive/folders/1Hp3V8OxghyGi8oYGnUeGC0i0hr78q83P"
+            },
+            {
+                "title": "Beyond",
+                "url": "https://terramaps.net/download/view.php?game=beyondets2"
+            }
+        ],
         "versions": [
             {
-                "label": "N/A",
-                "gameVersion": "N/A",
+                "label": "1.5",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/1jEj6ace26603a0b5"
+            },
+            {
+                "label": "pre-1.61",
+                "gameVersion": "pre-1.61",
                 "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/roads-of-chunghwa-beyond-rc-138069"
             }
         ]
@@ -2509,6 +2541,122 @@
                 "label": "1.0",
                 "gameVersion": "1.60",
                 "url": "https://mods.to/PHZi6a778b000c23c",
+                "changelog": "First publish of the mod"
+            }
+        ]
+    },
+    {
+        "title": "ProMods - Truck Dream Road FIX",
+        "category": "Fixes",
+        "version": "1.1",
+        "gameVersion": "1.61",
+        "image": "https://placehold.co/600x400?text=No+Image",
+        "description": "Fixes between ProMods and Truck Dream Road",
+        "images": ["https://placehold.co/600x400?text=No+Image"],
+        "dependencies": [
+            {
+                "title": "ProMods Europe",
+                "url": "https://promods.net/setup.php?game=ets"
+            },
+            {
+                "title": "Truck Dream Road (i will change the download link to official once the manifest is not locked)",
+                "url": "https://sharemods.com/sajfe0oboe12/TDR.rar.html"
+            }
+        ],
+        "versions": [
+            {
+                "label": "1.1",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/DwBy6ace236c41550",
+                "changelog": "Compatiblity with ETS2 1.61 and ProMods Europe 2.84"
+            },
+            {
+                "label": "1.0",
+                "gameVersion": "1.60",
+                "url": "https://mods.to/7RBv6a778b32145ba",
+                "changelog": "First publish of the mod"
+            }
+        ]
+    },
+    {
+        "title": "Truck Dream Road FIX",
+        "category": "Fixes",
+        "version": "1.4",
+        "gameVersion": "1.61",
+        "image": "https://placehold.co/600x400?text=No+Image",
+        "description": "Fixes between Truck Dream Road traffic rules",
+        "images": ["https://placehold.co/600x400?text=No+Image"],
+        "dependencies": [
+            {
+                "title": "Truck Dream Road (i will change the download link to official once the manifest is not locked)",
+                "url": "https://sharemods.com/sajfe0oboe12/TDR.rar.html"
+            }
+        ],
+        "versions": [
+            {
+                "label": "1.4",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/yXgv6ace249be111f",
+                "changelog": "Compatiblity with ETS2 1.61"
+            },
+            {
+                "label": "pre-1.61",
+                "gameVersion": "pre-1.61",
+                "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/truck-dream-road-fix-890381"
+            }
+        ]
+    },
+    {
+        "title": "Albanian cities adjuster",
+        "category": "Maps",
+        "version": "1.1",
+        "gameVersion": "1.61",
+        "image": "https://placehold.co/600x400?text=No+Image",
+        "description": "This mod adjusts the cities of Albania to be more accurate and realistic. On top of that, it adds the city definition of Elbasan",
+        "images": ["https://placehold.co/600x400?text=No+Image"],
+        "versions": [
+            {
+                "label": "1.1",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/M6Qj6ace337c0869c",
+                "changelog": "Compatiblity with ETS2 1.61"
+            },
+            {
+                "label": "1.0",
+                "gameVersion": "1.60",
+                "url": "https://mods.to/M92x6a496e947b39b"
+            }
+        ]
+    },
+    {
+        "title": "ProMods - Pyla - Reims Rework Connector",
+        "category": "Connectors",
+        "version": "1.1",
+        "gameVersion": "1.61",
+        "image": "https://placehold.co/600x400?text=No+Image",
+        "description": "Connector for ProMods - Pyla - Reims Rework",
+        "images": ["https://placehold.co/600x400?text=No+Image"],
+        "dependencies": [
+            {
+                "title": "ProMods Europe",
+                "url": "https://promods.net/setup.php?game=ets"
+            },
+            {
+                "title": "Pyla map add-on",
+                "url": "https://truckymods.io/euro-truck-simulator-2/maps/pyla-map-add-on-v10"
+            }
+        ],
+        "versions": [
+            {
+                "label": "1.1",
+                "gameVersion": "1.61",
+                "url": "https://mods.to/MBu46ace375a15a24",
+                "changelog": "Compatiblity with ETS2 1.61"
+            },
+            {
+                "label": "1.0",
+                "gameVersion": "1.60",
+                "url": "https://mods.to/CYkL6a778b64bd5d8",
                 "changelog": "First publish of the mod"
             }
         ]
