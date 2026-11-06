@@ -158,7 +158,7 @@ main {
 <div class="stage" aria-hidden="true">
   <canvas id="ascii"></canvas>
 </div>
-<video id="v" src="bad_apple.mp4" muted loop playsinline preload="auto" aria-hidden="true"></video>
+<video id="v" muted loop playsinline preload="auto" crossorigin="anonymous" aria-hidden="true"></video>
 
 <main>
   <h1 class="msg">
@@ -267,17 +267,33 @@ main {
   layout();
   loop();
 
+  // źródła wideo po kolei: najpierw GitHub, a gdy się nie uda, plik obok index.html
+  // (GitHub raw wysyła nagłówki CORS, dlatego odczyt pikseli działa też bez własnego hostingu pliku)
+  var SOURCES = [
+    'https://raw.githubusercontent.com/bad-apple-lab/Bad-Apple/main/badapple.mp4',
+    'bad_apple.mp4'
+  ];
+  var si = 0;
+
   video.addEventListener('error', function () {
-    hint.textContent = 'bad_apple.mp4 not found next to index.html';
+    if (si < SOURCES.length - 1) {
+      si++;
+      video.src = SOURCES[si];
+      var q = video.play();
+      if (q && q.catch) q.catch(function () {});
+      return;
+    }
+    hint.textContent = 'could not load the video';
     hint.hidden = false;
     snd.hidden = true;
   });
 
   // start bez dźwięku (przeglądarki blokują autoplay z dźwiękiem)
   video.muted = true;
+  video.src = SOURCES[0];
   var p = video.play();
-  if (p && p.catch) p.catch(function () {
-    hint.textContent = 'click anywhere to play';
+  if (p && p.catch) p.catch(function (e) {
+    if (e && e.name === 'NotAllowedError') hint.textContent = 'click anywhere to play';
   });
 
   function setSound(on) {
