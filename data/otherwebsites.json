@@ -92,14 +92,14 @@
   },
   {
     "name": "Kieqw Mods",
-    "url": "https://www.kieqw.online/",
+    "url": "https://kieqw.github.io/kieqwmods.github.io/",
     "icon": "/assets/icons/kieqw.webp",
     "description": "Modern website featuring map updates and personal modding projects by Kieqw.",
     "category": "Hosting & Community"
   },
   {
     "name": "Poland Rebuilding",
-    "url": "https://polandrebuilding.com/",
+    "url": "https://polandrebuilding.pl/",
     "icon": "/assets/icons/pr.webp",
     "description": "The official website for the Poland Rebuilding map project.",
     "category": "Hosting & Community"
