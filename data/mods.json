@@ -1840,12 +1840,18 @@
     {
         "title": "Project Comoros",
         "category": "Maps",
-        "version": "1.0-1.61",
-        "gameVersion": "1.61",
+        "version": "1.0-1.62",
+        "gameVersion": "1.62",
         "image": "assets/localmod/projectcomoros/image1.webp",
         "description": "Explore the beautiful Indian Ocean island, Comoros.",
         "images": ["assets/localmod/projectcomoros/image1.webp", "assets/localmod/projectcomoros/image2.webp", "assets/localmod/projectcomoros/image3.webp"],
         "versions": [
+            {
+                "label": "1.0-1.62",
+                "gameVersion": "1.62",
+                "url": "https://mods.to/eveT6b085eecb0f5a",
+                "changelog": "<br>Compatiblity with ETS2 1.62<br>Added a bus stop"
+            },
             {
                 "label": "1.0-1.61",
                 "gameVersion": "1.61",
