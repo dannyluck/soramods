@@ -1491,8 +1491,8 @@
     {
         "title": "Maldives Map",
         "category": "Maps",
-        "version": "1.0-1.61",
-        "gameVersion": "1.61",
+        "version": "1.0-1.62",
+        "gameVersion": "1.62",
         "image": "assets/localmod/maldives/image1.webp",
         "description": "Contains much of atoll's with small cities on the Indian Ocean.",
         "images": ["assets/localmod/maldives/image1.webp", "assets/localmod/maldives/image2.webp", "assets/localmod/maldives/image3.webp"],
@@ -1503,6 +1503,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "1.0-1.62",
+                "gameVersion": "1.62",
+                "url": "https://mods.to/IGB96b085a8db66bf",
+                "changelog": "Compatiblity with ETS2 1.62"
+            },
             {
                 "label": "1.0-1.61",
                 "gameVersion": "1.61",
