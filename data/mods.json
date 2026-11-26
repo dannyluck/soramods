@@ -117,18 +117,18 @@
     {
         "title": "The Cold North Map",
         "category": "Maps",
-        "version": "1.0-1.61",
-        "gameVersion": "1.61",
+        "version": "1.0-1.62",
+        "gameVersion": "1.62",
         "image": "assets/localmod/coldnorth/image1.webp",
-        "description": "ProMods Addon that extends center sweden",
+        "description": "A map mod expanding the northern region of Sweden",
         "images": ["assets/localmod/coldnorth/image1.webp", "assets/localmod/coldnorth/image2.webp", "assets/localmod/coldnorth/image3.webp"],
-        "dependencies": [
-            {
-                "title": "ProMods Europe",
-                "url": "https://promods.net/setup.php?game=ets"
-            }
-        ],
         "versions": [
+            {
+                "label": "1.0-1.62",
+                "gameVersion": "1.62",
+                "url": "https://mods.to/IGdD6b083b6a48912",
+                "changelog": "<br>Compatiblity with ETS2 1.62<br>Removed ProMods dependency"
+            },
             {
                 "label": "1.0-1.61",
                 "gameVersion": "1.61",
