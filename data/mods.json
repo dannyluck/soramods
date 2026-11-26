@@ -1704,12 +1704,18 @@
     {
         "title": "Senj West Balkans Map Add-on",
         "category": "Maps",
-        "version": "1.4-1.61",
-        "gameVersion": "1.61",
+        "version": "1.4-1.62",
+        "gameVersion": "1.62",
         "image": "assets/localmod/senj/image1.webp",
         "description": "Gives the scenery town of Senj a function",
         "images": ["assets/localmod/senj/image1.webp", "assets/localmod/senj/image2.webp", "assets/localmod/senj/image3.webp"],
         "versions": [
+            {
+                "label": "1.4-1.62",
+                "gameVersion": "1.62",
+                "url": "https://mods.to/uhVo6b085c4375c90",
+                "changelog": "Compatiblity with ETS2 1.62"
+            },
             {
                 "label": "1.4-1.61",
                 "gameVersion": "1.61",
