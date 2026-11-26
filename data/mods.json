@@ -935,12 +935,18 @@
     {
         "title": "West Africa",
         "category": "Maps",
-        "version": "0.03-1.61",
-        "gameVersion": "1.61",
+        "version": "0.03-1.62",
+        "gameVersion": "1.62",
         "image": "assets/localmod/west_africa/image3.webp",
         "description": "The map contains small portion of Ghana, Mauritania and Equatorial Guinea.",
         "images": ["assets/localmod/west_africa/image3.webp", "assets/localmod/west_africa/image2.webp", "assets/localmod/west_africa/image1.webp"],
         "versions": [
+            {
+                "label": "0.03-1.62",
+                "gameVersion": "1.62",
+                "url": "https://mods.to/NDtw6b084f6f835cd",
+                "changelog": "Compatiblity with ETS2 1.62"
+            },
             {
                 "label": "0.03-1.61",
                 "gameVersion": "1.61",
@@ -1273,22 +1279,6 @@
                 "label": "pre-1.60",
                 "gameVersion": "pre-1.60",
                 "url": "https://truckymods.io/euro-truck-simulator-2/maps/gukovo-map"
-            }
-        ]
-    },
-    {
-        "title": "Truck Dream Road FIX",
-        "category": "Map Patches",
-        "version": "N/A",
-        "gameVersion": "N/A",
-        "image": "",
-        "description": "",
-        "images": [],
-        "versions": [
-            {
-                "label": "N/A",
-                "gameVersion": "N/A",
-                "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/truck-dream-road-fix-890381"
             }
         ]
     },
