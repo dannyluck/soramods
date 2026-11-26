@@ -2196,8 +2196,8 @@
     {
         "title": "Mediterranean Map",
         "category": "Maps",
-        "version": "v0.1-1.61",
-        "gameVersion": "1.61",
+        "version": "v0.1-1.62",
+        "gameVersion": "1.62",
         "image": "assets/localmod/medmap/image1.webp",
         "description": "The map contains the cities of Lecce and Crotone, and in addition the town of Brindisi, Sibari and Cariati.<br>I've received permissions from imxiaoanag to continue the compatiblity updates.",
         "images": ["assets/localmod/medmap/image1.webp", "assets/localmod/medmap/image2.webp", "assets/localmod/medmap/image3.webp"],
@@ -2208,6 +2208,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "v0.1-1.62",
+                "gameVersion": "1.62",
+                "url": "https://mods.to/DMsR6b086851c4f25",
+                "changelog": "Compatiblity with ETS2 1.62"
+            },
             {
                 "label": "v0.1-1.61",
                 "gameVersion": "1.61",
