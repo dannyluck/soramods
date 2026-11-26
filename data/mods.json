@@ -577,8 +577,8 @@
     {
         "title": "Africa Extended",
         "category": "Maps",
-        "version": "1.3-1.61",
-        "gameVersion": "1.61",
+        "version": "1.3-1.62",
+        "gameVersion": "1.62",
         "image": "assets/localmod/africa_extended/image1.webp",
         "description": "Adaptation of Africa Extended to new game versions.",
         "images": [
@@ -587,6 +587,12 @@
             "assets/localmod/africa_extended/image3.webp"
         ],
         "versions": [
+            {
+                "label": "1.3-1.62",
+                "gameVersion": "1.62",
+                "url": "https://mods.to/UrIJ6b0847fad6f65",
+                "changelog": "<br>Compatiblity with ETS2 1.62<br>Added some cool stuff in Lagos port, there's an easter egg, find it an next version you'll see your username on it. For the sake of all of us having fun, please send me a screenshot of u finding it on my DMs."
+            },
             {
                 "label": "1.3-1.61",
                 "gameVersion": "1.60",
