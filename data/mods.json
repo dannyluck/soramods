@@ -1896,18 +1896,24 @@
     {
         "title": "Sinegorye Add-on",
         "category": "Maps",
-        "version": "1.0-1.61",
-        "gameVersion": "1.61",
+        "version": "1.0-1.62",
+        "gameVersion": "1.62",
         "image": "assets/localmod/sinegorye/image1.webp",
         "description": "This mod adds the village of Sinegorye",
         "images": ["assets/localmod/sinegorye/image1.webp", "assets/localmod/sinegorye/image2.webp", "assets/localmod/sinegorye/image3.webp"],
         "dependencies": [
             {
-                "title": "Off the Grid - Russia",
-                "url": "https://truckymods.io/euro-truck-simulator-2/maps/off-the-grid-russia"
+                "title": "Project Russia",
+                "url": "https://truckymods.io/euro-truck-simulator-2/maps/project-russia"
             }
         ],
         "versions": [
+            {
+                "label": "1.0-1.62",
+                "gameVersion": "1.62",
+                "url": "https://mods.to/Vjk76b0862c89f2e8",
+                "changelog": "Compatiblity with ETS2 1.62"
+            },
             {
                 "label": "1.0-1.61",
                 "gameVersion": "1.61",
