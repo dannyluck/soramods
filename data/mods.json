@@ -29,8 +29,8 @@
     {
         "title": "Road to Aral",
         "category": "Maps",
-        "version": "2.0-1.61",
-        "gameVersion": "1.61",
+        "version": "2.0-1.62",
+        "gameVersion": "1.62",
         "image": "assets/localmod/rtaral/image1.webp",
         "description": "Expands The Great Steppe into Aral lake",
         "images": ["assets/localmod/rtaral/image1.webp", "assets/localmod/rtaral/image2.webp", "assets/localmod/rtaral/image3.webp"],
@@ -45,6 +45,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "2.0-1.62",
+                "gameVersion": "1.62",
+                "url": "https://mods.to/4H8D6b0ac6b047ce4",
+                "changelog": "<br>Compatiblity with ETS2 1.62 and ProMods The Great Steppe 1.7.1<br>Added bus stops<br>Fixed missing companies in Tembirek Zhurgenov"
+            },
             {
                 "label": "2.0-1.61",
                 "gameVersion": "1.61",
