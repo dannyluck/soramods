@@ -277,8 +277,8 @@
     {
         "title": "Ireland Map FIX",
         "category": "Map Patches",
-        "version": "1.11",
-        "gameVersion": "1.61",
+        "version": "1.12",
+        "gameVersion": "1.62",
         "image": "assets/localmod/irelandmapfix/image1.webp",
         "description": "Fixes and adjusts Ireland Map 0.1.1 for newer game versions.",
         "dependencies": [
@@ -293,6 +293,12 @@
             ],
         "images": ["assets/localmod/irelandmapfix/image1.webp", "assets/localmod/irelandmapfix/image2.webp", "assets/localmod/irelandmapfix/image3.webp"],
         "versions": [
+            {
+                "label": "1.12",
+                "gameVersion": "1.62",
+                "url": "https://mods.to/oFGM6b0ae7d92533f",
+                "changelog": "<br>Compatiblity with ETS2 1.62 and ProMods Europe 2.85<br>Added a bus stop"
+            },
             {
                 "label": "1.11",
                 "gameVersion": "1.61",
