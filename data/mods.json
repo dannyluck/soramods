@@ -705,8 +705,8 @@
     {
         "title": "Latvia Rebuild",
         "category": "Maps",
-        "version": "1.28-1.61",
-        "gameVersion": "1.61",
+        "version": "1.28-1.62",
+        "gameVersion": "1.62",
         "image": "assets/localmod/latvia/image1.webp",
         "description": "Latvia Rebuild - a ProMods addon reworking Latvia",
         "images": ["assets/localmod/latvia/image1.webp", "assets/localmod/latvia/image2.webp", "assets/localmod/latvia/image3.webp"],
@@ -717,6 +717,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "1.28-1.62",
+                "gameVersion": "1.62",
+                "url": "https://mods.to/sSGP6b0c59bd0b667",
+                "changelog": "<br>Compatiblity with ETS2 1.62 and ProMods Europe 2.85<br>Merged ProMods Jūrmala<br>Added a bus stop"
+            },
             {
                 "label": "1.28-1.61",
                 "gameVersion": "1.61",
