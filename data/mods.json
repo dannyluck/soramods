@@ -1247,8 +1247,8 @@
     {
         "title": "Canada Map FIX",
         "category": "Map Patches",
-        "version": "1.7",
-        "gameVersion": "1.61",
+        "version": "1.8",
+        "gameVersion": "1.62",
         "image": "assets/localmod/canadamapfix/image1.webp",
         "description": "Fixes and repositions Canada Map",
         "images": ["assets/localmod/canadamapfix/image1.webp", "assets/localmod/canadamapfix/image2.webp", "assets/localmod/canadamapfix/image3.webp"],
@@ -1259,6 +1259,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "1.8",
+                "gameVersion": "1.62",
+                "url": "https://mods.to/mY3J6b107a4370d9a",
+                "changelog": "Compatiblity with ETS2 1.62"
+            },
             {
                 "label": "1.7",
                 "gameVersion": "1.61",
