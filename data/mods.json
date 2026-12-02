@@ -2285,8 +2285,8 @@
     {
         "title": "Archis ARMENIA",
         "category": "Maps",
-        "version": "1.0-1.61",
-        "gameVersion": "1.61",
+        "version": "1.0-1.62",
+        "gameVersion": "1.62",
         "image": "assets/localmod/archisarmenia/image1.webp",
         "description": "Archis is a municipality located in the Tavush Province of Armenia.<br>I've received permissions from Edward Elgar (original creator) to support this mod.",
         "images": ["assets/localmod/archisarmenia/image1.webp", "assets/localmod/archisarmenia/image2.webp", "assets/localmod/archisarmenia/image3.webp"],
@@ -2297,6 +2297,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "1.0-1.62",
+                "gameVersion": "1.62",
+                "url": "https://mods.to/HlY76b1071088498a",
+                "changelog": "Compatiblity with ETS2 1.62 and ProMods Europe 2.85"
+            },
             {
                 "label": "1.0-1.61",
                 "gameVersion": "1.61",
