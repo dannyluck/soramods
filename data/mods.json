@@ -2326,8 +2326,8 @@
     {
         "title": "Isle of Colonsay",
         "category": "Maps",
-        "version": "2.0-1.61",
-        "gameVersion": "1.61",
+        "version": "2.0-1.62",
+        "gameVersion": "1.62",
         "image": "assets/localmod/colonsay/image1.webp",
         "description": "Colonsay is an island in the Inner Hebrides of Scotland, located north of Islay and south of Mull<br>I've received permissions from Edward Elgar (original creator) to support this mod",
         "images": ["assets/localmod/colonsay/image1.webp", "assets/localmod/colonsay/image2.webp", "assets/localmod/colonsay/image3.webp"],
@@ -2338,6 +2338,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "2.0-1.62",
+                "gameVersion": "1.62",
+                "url": "https://mods.to/l6y06b1074fc84b34",
+                "changelog": "<br>Compatiblity with ETS2 1.62 and ProMods Europe 2.85<br>Added a bus stop"
+            },
             {
                 "label": "2.0-1.61",
                 "gameVersion": "1.61",
