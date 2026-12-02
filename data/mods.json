@@ -2215,8 +2215,8 @@
     {
         "title": "Viva Malta",
         "category": "Maps",
-        "version": "3.0-1.61",
-        "gameVersion": "1.61",
+        "version": "3.0-1.62",
+        "gameVersion": "1.62",
         "image": "assets/localmod/vivamalta/image1.webp",
         "description": "Mod reviving the old Viva Malta mod made by CaptainCat (later revived by Boberowsky) by fixing bugs, and implementing a few changes.",
         "images": ["assets/localmod/vivamalta/image1.webp", "assets/localmod/vivamalta/image2.webp", "assets/localmod/vivamalta/image3.webp"],
@@ -2227,6 +2227,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "3.0-1.62",
+                "gameVersion": "1.62",
+                "url": "https://mods.to/6g8A6b086f5e7c9a2",
+                "changelog": "<br>Compatiblity with ETS2 1.62 and ProMods Europe 2.85<br>Added bus stops"
+            },
             {
                 "label": "3.0-1.61",
                 "gameVersion": "1.61",
