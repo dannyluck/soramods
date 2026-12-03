@@ -533,8 +533,8 @@
     {
         "title": "Republic of Kazakhstan FIX",
         "category": "Map Patches",
-        "version": "1.9",
-        "gameVersion": "1.61",
+        "version": "1.10",
+        "gameVersion": "1.62",
         "dependencies": [
             {
                 "title": "Republic of Kazakhstan",
@@ -545,6 +545,12 @@
         "description": "Ports, fixes and makes the map compatbile with newer game versions",
         "images": ["assets/localmod/rokfix/image1.webp", "assets/localmod/rokfix/image2.webp", "assets/localmod/rokfix/image3.webp"],
         "versions": [
+            {
+                "label": "1.10",
+                "gameVersion": "1.62",
+                "url": "https://mods.to/VoyY6b11b0bd7c968",
+                "changelog": "<br>Compatiblity with ETS2 1.62<br>Fixed a base game sign template being replaced"
+            },
             {
                 "label": "1.9",
                 "gameVersion": "1.61",
