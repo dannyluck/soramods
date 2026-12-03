@@ -377,8 +377,8 @@
     {
         "title": "Russian Open Spaces",
         "category": "Maps",
-        "version": "13.12",
-        "gameVersion": "1.61",
+        "version": "13.13",
+        "gameVersion": "1.62",
         "image": "assets/localmod/nos/image3.webp",
         "description": "Adaptation of ROS to newer game versions.",
         "images": ["assets/localmod/nos/image3.webp", "assets/localmod/nos/image2.webp", "assets/localmod/nos/image1.webp"],
@@ -389,6 +389,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "13.13",
+                "gameVersion": "1.62",
+                "url": "https://mods.to/9HjR6b119f32b90ab",
+                "changelog": "Compatiblity with ETS2 1.62 and RusMap 2.62"
+            },
             {
                 "label": "13.12",
                 "gameVersion": "1.61",
