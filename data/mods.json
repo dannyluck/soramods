@@ -775,8 +775,8 @@
     {
         "title": "Projekt Česko - ProMods Connector",
         "category": "Connectors",
-        "version": "1.6",
-        "gameVersion": "1.61",
+        "version": "1.7",
+        "gameVersion": "1.62",
         "image": "assets/localmod/ceskopm/image1.webp",
         "description": "Connections and FIXes between Projekt Česko and ProMods",
         "images": ["assets/localmod/ceskopm/image1.webp", "assets/localmod/ceskopm/image2.webp", "assets/localmod/ceskopm/image3.webp"],
@@ -791,6 +791,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "1.7",
+                "gameVersion": "1.62",
+                "url": "https://mods.to/SbsH6b11daa9d8897",
+                "changelog": "Compatiblity with ETS2 1.62, ProMods Europe 2.85 and Projekt Česko 2.51"
+            },
             {
                 "label": "1.6_fix",
                 "gameVersion": "1.61",
