@@ -695,17 +695,17 @@
         ]
     },
     {
-        "title": "Off the Grid Russia - Northern Open Spaces Connector",
+        "title": "Project Russia - Northern Open Spaces Connector",
         "category": "Connectors",
-        "version": "1.8",
-        "gameVersion": "1.61",
+        "version": "1.9",
+        "gameVersion": "1.62",
         "image": "assets/localmod/otgrnos/image1.webp",
-        "description": "Connected Levinskiye Peski (OTGR) with Novi Urengoj (NOS)",
+        "description": "Connected Levinskiye Peski (Project Russia) with Novi Urengoj (NOS)",
         "images": ["assets/localmod/otgrnos/image1.webp", "assets/localmod/otgrnos/image2.webp", "assets/localmod/otgrnos/image3.webp"],
         "dependencies": [
             {
-                "title": "Off the Grid - Russia",
-                "url": "https://truckymods.io/euro-truck-simulator-2/maps/off-the-grid-russia"
+                "title": "Project Russia",
+                "url": "https://truckymods.io/euro-truck-simulator-2/maps/project-russia"
             }, 
             {
                 "title": "Northern Open Spaces",
@@ -713,6 +713,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "1.9",
+                "gameVersion": "1.62",
+                "url": "https://mods.to/5jdd6b15d2abb41bb",
+                "changelog": "Compatibility with ETS2 1.62, Project Russia 5.7.2 and Northern Open Spaces 13.13"
+            },
             {
                 "label": "1.8",
                 "gameVersion": "1.61",
