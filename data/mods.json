@@ -1419,8 +1419,8 @@
     {
         "title": "El Enclaves - RIW Connector",
         "category": "Connectors",
-        "version": "1.5",
-        "gameVersion": "1.61",
+        "version": "1.6",
+        "gameVersion": "1.62",
         "image": "https://placehold.co/600x400?text=No+Image",
         "description": "Connects and merges El Enclaves with RIW",
         "images": ["https://placehold.co/600x400?text=No+Image"],
@@ -1435,6 +1435,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "1.6",
+                "gameVersion": "1.62",
+                "url": "https://mods.to/yCJL6b1554b3c2634",
+                "changelog": "Compatiblity with ETS2 1.62"
+            },
             {
                 "label": "1.5",
                 "gameVersion": "1.61",
