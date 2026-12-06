@@ -2,12 +2,18 @@
     {
         "title": "Kirov Map - Northern Open Spaces RC",
         "category": "Connectors",
-        "version": "1.12",
-        "gameVersion": "1.61",
+        "version": "1.13",
+        "gameVersion": "1.62",
         "image": "assets/localmod/kirovnos/image1.webp",
         "description": "RC for Northern Open Spaces and Kirov Map",
         "images": ["assets/localmod/kirovnos/image1.webp", "assets/localmod/kirovnos/image2.webp", "assets/localmod/kirovnos/image3.webp"],
         "versions": [
+            {
+                "label": "1.13",
+                "gameVersion": "1.62",
+                "url": "https://mods.to/fzNm6b15cab567c01",
+                "changelog": "<br>Compatiblity with ETS2 1.62 and Northern Open Spaces 13.13<br>Compatibility with KirovMap(BUS)"
+            },
             {
                 "label": "1.12",
                 "gameVersion": "1.61",
@@ -1075,8 +1081,8 @@
     {
         "title": "Northern Open Spaces",
         "category": "Maps",
-        "version": "13.12",
-        "gameVersion": "1.61",
+        "version": "13.13",
+        "gameVersion": "1.62",
         "image": "assets/localmod/nos/image1.webp",
         "description": "Cropped version of ROS made to work with other RU mods.",
         "images": ["assets/localmod/nos/image1.webp", "assets/localmod/nos/image2.webp", "assets/localmod/nos/image3.webp"],
@@ -1087,6 +1093,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "13.13",
+                "gameVersion": "1.62",
+                "url": "https://mods.to/pOEP6b15c95c86545",
+                "changelog": "<br>Compatiblity with ETS2 1.62 and RusMap 2.60<br>Added bus stops"
+            },
             {
                 "label": "13.12",
                 "gameVersion": "1.61",
