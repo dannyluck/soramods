@@ -1369,8 +1369,8 @@
     {
         "title": "West Africa - RIW Connector",
         "category": "Connectors",
-        "version": "1.4",
-        "gameVersion": "1.61",
+        "version": "1.5",
+        "gameVersion": "1.62",
         "image": "assets/localmod/riwwestafrica/image1.webp",
         "dependencies": [
             {
@@ -1385,6 +1385,12 @@
         "description": "Connects and merges West Africa with RIW",
         "images": ["assets/localmod/riwwestafrica/image1.webp", "assets/localmod/riwwestafrica/image2.webp", "assets/localmod/riwwestafrica/image3.webp"],
         "versions": [
+            {
+                "label": "1.5",
+                "gameVersion": "1.62",
+                "url": "https://mods.to/JjUY6b15543b29827",
+                "changelog": "Compatiblity with ETS2 1.62 and West Africa 0.03-1.62"
+            },
             {
                 "label": "1.4",
                 "gameVersion": "1.61",
