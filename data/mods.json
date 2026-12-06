@@ -429,8 +429,8 @@
     {
         "title": "Sibir Map - Northern Open Spaces Connector",
         "category": "Connectors",
-        "version": "1.11",
-        "gameVersion": "1.61",
+        "version": "1.12",
+        "gameVersion": "1.62",
         "image": "assets/localmod/sibirnos/image1.webp",
         "description": "Connects Sibir Map with Northern Open Spaces",
         "images": ["assets/localmod/sibirnos/image1.webp", "assets/localmod/sibirnos/image2.webp", "assets/localmod/sibirnos/image3.webp"],
@@ -445,6 +445,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "1.12",
+                "gameVersion": "1.62",
+                "url": "https://mods.to/4nPd6b15ccd54f763",
+                "changelog": "Compatibility with ETS2 1.62, Sibir Map 2.13.2 and Northern Open Spaces 13.13"
+            },
             {
                 "label": "1.11",
                 "gameVersion": "1.61",
