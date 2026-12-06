@@ -1,6 +1,7 @@
 (() => {
   const DATA_URL = '/data/mods.json';
   const PLACEHOLDER = '/assets/images/mod-placeholder.webp';
+  const BASE_TITLE = document.title;
   const state = { mods: [], visible: [], query: '', category: 'All', activeMod: null };
 
   const els = {
@@ -96,6 +97,7 @@
     els.dialog.hidden = false;
     requestAnimationFrame(() => els.dialog.classList.add('is-open'));
     document.body.classList.add('dialog-open');
+    document.title = mod.title;
     if (updateUrl) {
       const url = new URL(location.href); url.searchParams.set('mod', mod.title); history.pushState({ mod: mod.title }, '', url);
     }
@@ -105,6 +107,7 @@
     if (els.dialog.hidden) return;
     els.dialog.classList.remove('is-open');
     document.body.classList.remove('dialog-open');
+    document.title = BASE_TITLE;
     setTimeout(() => { els.dialog.hidden = true; state.activeMod = null; }, 260);
     if (updateUrl) {
       const url = new URL(location.href); url.searchParams.delete('mod'); history.pushState({}, '', url);
