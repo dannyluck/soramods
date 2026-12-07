@@ -1730,8 +1730,8 @@
     {
         "title": "Roads of Chunghwa FIX",
         "category": "Map Patches",
-        "version": "1.5",
-        "gameVersion": "1.61",
+        "version": "1.6",
+        "gameVersion": "1.62",
         "image": "https://placehold.co/600x400?text=No+Image",
         "description": "Fixes for Roads of Chunghwa",
         "images": ["https://placehold.co/600x400?text=No+Image"],
@@ -1742,6 +1742,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "1.6",
+                "gameVersion": "1.62",
+                "url": "https://mods.to/t2k36b16d1684a9ac",
+                "changelog": "<br>Compatiblity with ETS2 1.62 and ROC 2608<br>Added bus stops"
+            },
             {
                 "label": "1.5",
                 "gameVersion": "1.61",
