@@ -1779,8 +1779,8 @@
     {
         "title": "Roads of Chunghwa - Beyond Connector",
         "category": "Connectors",
-        "version": "1.5",
-        "gameVersion": "1.61",
+        "version": "1.6",
+        "gameVersion": "1.62",
         "image": "https://placehold.co/600x400?text=No+Image",
         "description": "Connects Roads of Chunghwa with Beyond",
         "images": ["https://placehold.co/600x400?text=No+Image"],
@@ -1795,6 +1795,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "1.6",
+                "gameVersion": "1.62",
+                "url": "https://mods.to/3fWn6b16d8c62d996",
+                "changelog": "Compatiblity with ETS2 1.62, ROC 2608 and Beyond V12"
+            },
             {
                 "label": "1.5",
                 "gameVersion": "1.61",
