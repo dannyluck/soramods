@@ -1745,7 +1745,7 @@
             {
                 "label": "1.6",
                 "gameVersion": "1.62",
-                "url": "https://mods.to/t2k36b16d1684a9ac",
+                "url": "https://mods.to/EdFw6b16d315eb770",
                 "changelog": "<br>Compatiblity with ETS2 1.62 and ROC 2608<br>Added bus stops"
             },
             {
@@ -2757,8 +2757,8 @@
     {
         "title": "Beyond - Seven Rivers Map Connector",
         "category": "Connectors",
-        "version": "1.1",
-        "gameVersion": "1.61",
+        "version": "1.2",
+        "gameVersion": "1.62",
         "image": "assets/localmod/byd7rm/image1.webp",
         "description": "Connects Beyond with Seven Rivers Map",
         "images": ["assets/localmod/byd7rm/image1.webp", "assets/localmod/byd7rm/image2.webp", "assets/localmod/byd7rm/image3.webp"],
@@ -2773,6 +2773,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "1.2",
+                "gameVersion": "1.62",
+                "url": "https://mods.to/ooCt6b16d8456f602",
+                "changelog": "Compatiblity with ETS2 1.62, Beyond V12 and Seven Rivers Map 1.0.3"
+            },
             {
                 "label": "1.1",
                 "gameVersion": "1.61",
