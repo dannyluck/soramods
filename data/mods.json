@@ -983,7 +983,7 @@
                 "label": "1.6.2-1.62",
                 "gameVersion": "1.62",
                 "url": "https://mods.to/zq6m6b1c62b4f3421",
-                "changelog": "<br>Compatiblity with ETS2 1.62, ProMods Europe 2.85 and Poland Rebuilding 3.0.2<br>Replaced gas stations with newer ProMods TCP compatible variants"
+                "changelog": "<br>Compatiblity with ETS2 1.62, ProMods Europe 2.85 and Poland Rebuilding 3.0.2<br>Replaced gas stations with newer ProMods TCP compatible variants<br>Added bus stations"
             },
             {
                 "label": "1.6.2-1.61",
