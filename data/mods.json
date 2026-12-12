@@ -1517,8 +1517,8 @@
     {
         "title": "Slovensko+ - Ukraine Expansion RC",
         "category": "Connectors",
-        "version": "1.7",
-        "gameVersion": "1.61",
+        "version": "1.8",
+        "gameVersion": "1.62",
         "image": "assets/localmod/slovenskoukraine/image1.webp",
         "description": "Connects and merges Slovensko+ with Ukraine Expansion",
         "images": ["assets/localmod/slovenskoukraine/image1.webp", "assets/localmod/slovenskoukraine/image2.webp", "assets/localmod/slovenskoukraine/image3.webp"],
@@ -1533,6 +1533,12 @@
             }
         ],
         "versions": [
+            {
+                "label": "1.8",
+                "gameVersion": "1.62",
+                "url": "https://mods.to/RNt56b1d578256519",
+                "changelog": "Compatiblity with ETS2 1.62, ProMods Europe 2.85 and Slovensko+ 5.2"
+            },
             {
                 "label": "1.7",
                 "gameVersion": "1.61",
